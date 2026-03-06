@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Generator Wniosków o Dofinansowanie NCBR</title>
+    <base href="https://lsi.ncbr.gov.pl/">
+    <!--[if lte IE 9]>
+    <script type="text/javascript">
+        window.location = "ie.html";
+    </script>
+    <![endif]-->
+    <meta name="description" content="Generator Wniosków o Dofinansowanie NCBR" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="author" content="Lamers.pl Maciej Strzałkowski " />
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+
+    <!--Style-->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="assets/css/font-awesome.min.css" rel="stylesheet" />
+
+    <!--design style-->
+    <link id="beyond-link" href="assets/css/beyond.min.css" rel="stylesheet" />
+    <link href="assets/css/typicons.min.css" rel="stylesheet" />
+    <link href="assets/css/animate.min.css" rel="stylesheet" />
+    <link id="skin-link" href="assets/css/skins/green.css" rel="stylesheet" type="text/css" />
+
+
+    <script src="assets/js/skins.min.js"></script>
+    <link href="assets/css/normal.css?1770999189" rel="stylesheet" />
+    <link href="assets/css/normal_font.css?1770999189" class="fonts_style" rel="stylesheet" />
+    <link href="assets/css/ncbr.css?1770999189" rel="stylesheet" />
+    <link href="assets/css/szafirsdk-styles.css?1770999189" rel="stylesheet" />
+    <link href="assets/js/toastr/toastr.min.css" rel="stylesheet" />
+
+    <noscript><meta http-equiv="refresh" content="0; url=nojs.html"></noscript>
+    <noscript> <style type="text/css"> .navbar { display:none; } .main-container  { display:none; } </style> <div class="noscriptmsg">Aby korzystać z serwisu musisz mieć włączoną w przeglądarce obsługę skryptów javascript.</div> </noscript>
+
+</head>
+
+<body data-szafirsdk-ready="yes">
+<!-- ładowanie -->
+<div class="loading-container">
+    <div class="loader"></div>
+</div>
+<!--  /ładowanie -->
+
+<div id="informacje-kotwica_gora_strony"></div>
+<div id="uwagi-kotwica_gora_strony"></div>
+<div id="zalaczniki-kotwica_gora_strony"></div>
+<div id="umowa-kotwica_gora_strony"></div>
+<div id="korespondencja-kotwica_gora_strony"></div>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="navbar-inner">
+        <div class="navbar-container">
+            <!-- logo -->
+            <div class="navbar-header pull-left">
+                <a href="/" class="navbar-brand">
+                    <small>
+                        <img src="img/logo.png?1" alt="" />
+                    </small>
+                </a>
+            </div>
+            <!-- /logo -->
+            <!-- Sidebar Collapse -->
+            <div class="sidebar-collapse" id="sidebar-collapse">
+                <i class="collapse-icon fa fa-bars"></i>
+            </div>
+            <div class="header-flex">
+                <!-- /Sidebar Collapse -->
+                <!-- konto --->
+                <div class="navbar-header pull-right">
+                    <div class="navbar-account">
+                        <ul class="account-area">
+                            <li>
+                                <a class="login-area dropdown-toggle" data-toggle="dropdown">
+                                    <div class="avatar" title="">
+                                    </div>
+                                    <section>
+                                        <h2><span class="profile"><span>JETLABS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ</span></span></h2>
+                                    </section>
+                                </a>
+                                <!--konto Dropdown-->
+                                <ul class="pull-right dropdown-menu dropdown-arrow dropdown-login-area">
+                                    <li class="username"><a>Instytucja</a></li>
+                                    <li class="email"><a>p.pijanowski@mysite.ai</a></li>
+
+                                    <li class="edit">
+                                        <a href="profil.php" class="pull-right">Ustawienia</a>
+                                    </li>
+
+                                    <li class="dropdown-footer">
+                                        <a href="logout.php">
+                                            Wyloguj                                        </a>
+                                    </li>
+                                </ul>
+                                <!--/konto  Dropdown-->
+                            </li>
+                            <!-- / -->
+
+                        </ul>
+                    </div>
+                </div>
+                <!-- /konto -->
+            </div>
+            <div class="navbar-header-text ">
+                <span>Generator Wniosków o Dofinansowanie</span>
+                <p id="session-counter">Do końca sesji: <span id="session-counter-time">15 min</span> </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- /Navbar -->
+<!-- głowny kontener -->
+<div class="main-container container-fluid">
+    <!-- kontener tresci -->
+    <div class="page-container page-container-min-height">
+<!-- Sidebar -->
+<div class="page-sidebar page-sidebar-wide" id="sidebar">
+    <!-- naglowek menu-->
+    <div class="sidebar-header-wrapper page-sidebar-wide">
+        <div id="header_wcag">
+    <button class="btn btn-xs btn-orange"  id='contrast' onclick="setContrast('on')">wersja kontrastowa</button>
+    <button class="btn btn-xs btn-default" id="contrast_off" onclick="setContrast('off')">wersja standardowa</button>
+    <a class="btn btn-xs btn-default font_change normal_font" href="javascript:void(0);"  onclick="setFont('normal')"  title="zmniejsz rozmiar czcionki">A</a>
+    <a class="btn btn-xs btn-default font_change bigger_font" href="javascript:void(0);" onclick="setFont('bigger')" title="powiększ rozmiar czcionki">A+</a>
+    <a class="btn btn-xs btn-default font_change the_bigest_font" href="javascript:void(0);" onclick="setFont('biggest')" title="powiększ rozmiar czcionki">A++</a>
+</div>    </div>
+    <!-- /naglowek menu -->
+
+    <!-- Sidebar Menu -->
+     <ul class="nav sidebar-menu sidebar-wide">
+                 <!--panel-->
+                    <li style="margin-top: 13px;">
+                <a href="index.php">
+                    <i class="menu-icon glyphicon glyphicon-home"></i>
+                    <span class="menu-text"> Panel</span>
+                </a>
+            </li>
+                                  <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">I. PROJEKT </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=1&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">1. Podstawowe informacje o projekcie </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=2&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">2. Klasyfikacja projektu</span>
+                </a>
+            </li>
+
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=3&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">3. Okres realizacji projektu</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">II. Wnioskodawca </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+                            <li >
+                    <a href="wniosek.php?a=v&s=2&d=1&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=hCccVcfTddFV4FzMwC99_1aXhvBWv1JfdmlZdIlDFTA">
+                        <span class="menu-text">Informacje o Wnioskodawcy 1</span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=2&d=1&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=pwy79HMDwiwbrAS59n0sHjeiZidCG2uevzv4OmJ8Ccw">
+                        <span class="menu-text">Informacje o Wnioskodawcy 2</span>
+                    </a>
+                </li>
+            
+
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">III. CEL i UZASADNIENIE</span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=1&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">1. Cele i założenia projektu  </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=2&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">2. Innowacyjność rezultatów projektu</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=3&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">3. Korzyści z zastosowania wyników projektu w praktyce (wdrożenie wyników projektu)</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=4&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">4. Prawa własności intelektualnej </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=5&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">5. Efekt dyfuzji (jeśli dotyczy)</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">IV. OPIS PRAC BAD.-ROZW.</span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=1&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">1. Metodologia realizacji projektu</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=2&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">2. Opis prac badawczo-rozwojowych</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=3&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">3. Ryzyka w projekcie</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=4&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">4. Harmonogram realizacji projektu (wykres Gantta)</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li class="active open">
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">V. ZDOLNOŚĆ WNIOSKO. </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li class="active">
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">1. Doświadczenie Wnioskodawcy/Lidera konsorcjum/Konsorcjanta</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=1&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=hCccVcfTddFV4FzMwC99_1aXhvBWv1JfdmlZdIlDFTA">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=1&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=pwy79HMDwiwbrAS59n0sHjeiZidCG2uevzv4OmJ8Ccw">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=2&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">2. Kadra naukowo-badawcza zaangażowana w projekt</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=3&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">3. Kadra zarządzająca projektem</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=4&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">4. Opis sposobu zarządzania projektem</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=5&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">5. Zasoby techniczne, WNiP</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">6. Podwykonawcy (jeśli dotyczy)</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=6&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=hCccVcfTddFV4FzMwC99_1aXhvBWv1JfdmlZdIlDFTA">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=6&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=pwy79HMDwiwbrAS59n0sHjeiZidCG2uevzv4OmJ8Ccw">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">7. Analiza zdolności do finansowej realizacji projektu</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=7&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=hCccVcfTddFV4FzMwC99_1aXhvBWv1JfdmlZdIlDFTA">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=7&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=pwy79HMDwiwbrAS59n0sHjeiZidCG2uevzv4OmJ8Ccw">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                    
+                </ul>
+            </li>
+
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">8. Etyka w zakresie sztucznej inteligencji</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=8&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=hCccVcfTddFV4FzMwC99_1aXhvBWv1JfdmlZdIlDFTA">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=8&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=pwy79HMDwiwbrAS59n0sHjeiZidCG2uevzv4OmJ8Ccw">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=9&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">9. Wpływ projektu na realizację zasady równości szans</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=10&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">10. Wpływ projektu na realizację zasady zrównoważonego rozwoju</span>
+                </a>
+            </li>
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php?a=v&s=6&d=1&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VI. CZĘŚĆ FINANSOWA </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+                            <li >
+                    <a href="wniosek.php" class="menu-dropdown">
+                        <span class="menu-text">Wnioskodawca 1 </span>
+                        <i class="menu-expand"></i>
+                    </a>
+
+
+                    <ul class="submenu">
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=1&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=hCccVcfTddFV4FzMwC99_1aXhvBWv1JfdmlZdIlDFTA">
+                                <span class="menu-text">1. WYNAGRODZENIA (W)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=2&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=hCccVcfTddFV4FzMwC99_1aXhvBWv1JfdmlZdIlDFTA">
+                                <span class="menu-text">2. PODWYKONAWSTWO (E)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=3&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=hCccVcfTddFV4FzMwC99_1aXhvBWv1JfdmlZdIlDFTA">
+                                <span class="menu-text">3. POZOSTAŁE KOSZTY BEZPOŚREDNIE (Op)</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                            <li >
+                    <a href="wniosek.php" class="menu-dropdown">
+                        <span class="menu-text">Wnioskodawca 2 </span>
+                        <i class="menu-expand"></i>
+                    </a>
+
+
+                    <ul class="submenu">
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=1&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=pwy79HMDwiwbrAS59n0sHjeiZidCG2uevzv4OmJ8Ccw">
+                                <span class="menu-text">1. WYNAGRODZENIA (W)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=2&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=pwy79HMDwiwbrAS59n0sHjeiZidCG2uevzv4OmJ8Ccw">
+                                <span class="menu-text">2. PODWYKONAWSTWO (E)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=3&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=pwy79HMDwiwbrAS59n0sHjeiZidCG2uevzv4OmJ8Ccw">
+                                <span class="menu-text">3. POZOSTAŁE KOSZTY BEZPOŚREDNIE (Op)</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                        <li >
+                <a href="wniosek.php?a=v&s=6&d=6&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">Budżet projektu podsumowanie</span>
+                </a>
+            </li>
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VII. WSKAŹNIKI </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=1&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">1. WSKAŹNIKI PRODUKTU </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=2&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">2. WSKAŹNIKI REZULTATU</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=3&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">
+                    <span class="menu-text">3. WSKAŹNIKI WPŁYWU</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li  >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VIII. OŚWIADCZENIA </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+
+                            <li >
+                    <a href="wniosek.php?a=v&s=8&d=1&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=hCccVcfTddFV4FzMwC99_1aXhvBWv1JfdmlZdIlDFTA">
+                        <span class="menu-text"> Wnioskodawca 1 </span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=8&d=1&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=pwy79HMDwiwbrAS59n0sHjeiZidCG2uevzv4OmJ8Ccw">
+                        <span class="menu-text"> Wnioskodawca 2 </span>
+                    </a>
+                </li>
+            
+
+
+        </ul>
+    </li>
+    <li  >
+        <a href="wniosek.php?a=v&s=9&d=1&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">IX. ZAŁĄCZNIKI </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=1&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=hCccVcfTddFV4FzMwC99_1aXhvBWv1JfdmlZdIlDFTA">
+                        <span class="menu-text"> Wnioskodawca 1 </span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=1&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=pwy79HMDwiwbrAS59n0sHjeiZidCG2uevzv4OmJ8Ccw">
+                        <span class="menu-text"> Wnioskodawca 2 </span>
+                    </a>
+                </li>
+            
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=3&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=hCccVcfTddFV4FzMwC99_1aXhvBWv1JfdmlZdIlDFTA">
+                        <span class="menu-text"> Ewaluacja - Wnioskodawca 1</span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=3&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I&w=pwy79HMDwiwbrAS59n0sHjeiZidCG2uevzv4OmJ8Ccw">
+                        <span class="menu-text"> Ewaluacja - Wnioskodawca 2</span>
+                    </a>
+                </li>
+                    </ul>
+    </li>
+             </ul>
+    <!-- /Sidebar Menu -->
+</div>
+<!-- /Sidebar --><div class="page-content">
+    <!-- sciezka -->
+    <div class="page-breadcrumbs">
+        <ul class="breadcrumb">
+            <li>
+                <i class="fa fa-home"></i>
+                <a href="index.php">Główna</a>
+            </li>
+            <li class="active">INFOSTRATEG VIII</li>
+                            <li class="active"> <a href="wniosek.php?a=v&s=1&d=1&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I">Wniosek</a></li>
+                    </ul>
+    </div>
+    <!-- /sciezka -->
+    <!-- Page Head-->
+    <div class="page-header position-relative">
+        <div class="header-title">
+            <h1>
+                Wniosek o dofinansowanie
+            </h1>
+
+        </div>
+        <span style="padding-left: 20px">
+            <a href="pdf-ajax.php?e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I"  class="btn btn-default btn-xs" target="_blank" ><i class="fa fa-save"></i> generuj pdf</a>
+
+            <a href="wniosek_wydruk.php?a=w&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> wydruk</a>
+            <a href="ewaluacja_wydruk.php?a=w&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> wydruk ankiety ewaluacyjnej</a>                            <a href="wniosek.php?a=analiza_finansowa&e=m-IKVhYqyQK58lqTo9VsYDqPTREoMWaw4_GrwBsce1I" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> sytuacja finansowa</a>
+                                                
+
+        </span>
+        <!--Head Button-->
+        <div class="header-buttons">
+
+            <a class="sidebar-toggler" href="#">
+                <i class="fa fa-arrows-h"></i>
+            </a>
+
+            <a class="fullscreen" id="fullscreen-toggler" href="#">
+                <i class="glyphicon glyphicon-fullscreen"></i>
+            </a>
+        </div>
+        <!--/Head Button-->
+    </div>
+    <!-- /Page Head -->
+
+    <div class="page-body">
+        <div id="pdf_loading" style="display: none;" class="alert alert-info">
+        </div>
+        
+                
+                                        
+                                                        
+                                                
+                                        
+         <div class="form-title">
+    Wnioskodawca 2
+</div>
+<div class="widget">
+    <div class="widget-header bordered-bottom bordered-palegreen bg-purple">
+        <span class="widget-caption">1. Doświadczenie Wnioskodawcy/Lidera konsorcjum/Konsorcjanta</span>
+                    </div>
+    <div class="widget-body">
+        <div>
+
+            <div class="form-title">
+                Doświadczenie Wnioskodawcy/Lidera konsorcjum/Konsorcjanta w zakresie realizacji projektów B+R oraz komercjalizacji ich wyników, a także we współpracy z podmiotami systemu szkolnictwa wyższego i nauki, instytucjami rządowymi lub samorządowymi oraz otoczeniem gospodarczym
+            </div>
+            <div class="form-group">
+                <label for="tytul_pl"></label>
+                <div class="well well-sm well-wn "> Szkoła Główna Gospodarstwa Wiejskiego w Warszawie (SGGW), katedra sztucznej inteligencji, posiada ugruntowane doświadczenie w realizacji projektów badawczo-rozwojowych dotyczących systemów terytorialnych, zrównoważonego rozwoju oraz analizy przepływów przestrzennych, które są bezpośrednio transferowalne na grunt badań nad ruchem turystycznym. Katedra prowadzi również prace z wykorzystaniem danych jakościowych i ilościowych w sektorze HoReCa (m.in. badania zachowań użytkowników, ocena jakości usług, analiza opinii i danych operacyjnych), co wzmacnia jego kompetencje w zakresie analityki dla turystyki i gospodarki czasu wolnego. Projekt TRIP będzie realizowany przy udziale tego zespołu, specjalizującego się w metodach AI/ML, modelowaniu złożonych systemów przestrzenno-czasowych oraz przetwarzaniu dużych, heterogenicznych zbiorów danych, co wprost koresponduje z potrzebą opracowania ogólnokrajowego, predykcyjnego systemu analitycznego dla turystyki i zarządzania destynacjami.<br />
+<br />
+Projekty B+R realizowane przez spółkę oraz przedsiębiorstwa zależne to m. in.:<br />
+(1) Tytuł: System ekologiczny jako model zrównoważonego systemu żywnościowego w Europie i Afryce Północnej<br />
+Nazwa konkursu, programu lub przedsięwzięcia: Projekty ENIAC JU, ARTEMIS, ECSEL, Projekty w ramach partnerstw publiczno-publicznych: EDCTP2, EMPIR, EUROSTARS 2, AAL, ERA-NET, ERA-NET Plus, ERA-NET Cofund, JPI<br />
+Rola w projekcie: Konsorcjant<br />
+Okres realizacji: 01.01.2021 &ndash; 31.12.2024<br />
+Dofinansowanie: 3 747 955,40 PLN<br />
+<br />
+(2) Tytuł: Sposoby redukcji ładunków azotu i fosforu w regionie nordycko-bałtyckim w granicach dobrego stanu ekologicznego<br />
+Nazwa konkursu, programu lub przedsięwzięcia: HORYZONT EUROPA<br />
+Rola w projekcie: Konsorcjant<br />
+Okres realizacji: 01.09.2022 &ndash; 31.08.2025<br />
+Dofinansowanie: 9 347 556,63 PLN<br />
+<br />
+(3) Tytuł: Prognozowanie odpowiedzi hydrologicznej, bilansu węgla oraz emisji z naturalnych torfowisk w przekroju od Arktyki do strefy klimatu umiarkowanego w obliczu gwałtownych zmian klimatycznych.<br />
+Nazwa konkursu, programu lub przedsięwzięcia: Norweski Mechanizm Finansowy 2014-2020<br />
+Rola w projekcie: Lider<br />
+Okres realizacji: 10.12.2021-09.04.2024<br />
+Dofinansowanie: 6 765 791,00 PLN<br />
+<br />
+(4) Tytuł: Innowacyjna komórkowa terapia raka głowy i szyi<br />
+Nazwa konkursu, programu lub przedsięwzięcia: Ścieżka SMART  FENG 2021-2027<br />
+Rola w projekcie: Konsorcjant<br />
+Okres realizacji: 01.12.2024 &ndash; 30.11.2029<br />
+Dofinansowanie: 16 281 990,78 PLN<br />
+<br />
+(5) Tytuł: Komórkowa terapia raka trzustki<br />
+Nazwa konkursu, programu lub przedsięwzięcia: Ścieżka SMART  FENG 2021-2027<br />
+Rola w projekcie: Konsorcjant<br />
+Okres realizacji: 01.01.2025- 31.12.2029<br />
+Dofinansowanie: 22 343 730,25 PLN<br />
+<br />
+(6) Tytuł: Opracowanie metody biotechnologicznej do towarowego mikrorozmnażania in vitro roślin leczniczych geranium, pelargonii, rudbekii i hakone z zastosowaniem dedykowanych składów pożywek, temperatur, warunków przechowywania i doświetlania LED, w celu uzyskania wysokiej jakości materiału do zautomatyzowanej uprawy oraz poprawa efektywności energetycznej obecnego procesu produkcji<br />
+Nazwa konkursu, programu lub przedsięwzięcia: Ścieżka SMART  FENG 2021-2027<br />
+Rola w projekcie: Konsorcjant<br />
+Okres realizacji: 01.03.2025- 31.12.2027<br />
+Dofinansowanie: 5 361 596,92 PLN<br />
+<br />
+(7) Tytuł: Nano-mILF - poprawa bezpieczeństwa żywności poprzez opracowanie innowacyjnych metod osadzania nanostruktur oraz produktu opartego na modyfikowanej laktoferynie dedykowanego profilaktyce mastiti<br />
+Nazwa konkursu, programu lub przedsięwzięcia: Ścieżka SMART  FENG 2021-2027<br />
+Okres realizacji: 01.01.2026- 31.12.2029<br />
+Dofinansowanie: 10 207 675,25 PLN </div>
+
+            </div>
+            <div class="form-title">
+                Zasoby kadrowe (w tym administracyjne) Wnioskodawcy/ Lidera konsorcjum/Konsorcjanta
+            </div>
+            <div class="form-group">
+                <label for="tytul_pl"></label>
+                <div class="well well-sm well-wn "> SGGW wnosi do projektu interdyscyplinarny zespół B+R z obszarów AI/ML, NLP, modelowania predykcyjnego oraz analiz społeczno-ekonomicznych i przestrzennych z m.in. Katedra Sztucznej Inteligencji. Łączne planowane zaangażowanie po stronie SGGW to ok. 10,64 FTE (rozliczane godzinowo), co zapewnia ciągłość prac w całym horyzoncie projektu.<br />
+<br />
+Obsługa administracyjno-finansowa jest zapewniona przez stałe struktury SGGW (m.in. rozliczenia, umowy, sprawozdawczość, procedury zakupowe, wsparcie prawne), zgodnie z praktyką realizacji grantów krajowych i UE.<br />
+<br />
+Projekt będzie realizowany z wykorzystaniem dostępnej infrastruktury IT SGGW: stanowisk obliczeniowych, środowisk programistycznych i repozytoriów kodu do prac nad modelami ML/DL oraz analizą danych.<br />
+<br />
+Personel badawczo-rozwojowy (B+R):<br />
+- dr hab. inż. prof. SGGW Michał Kruk &ndash; Wiodący naukowiec badawczy, 0,5 etatu; 84 h/mies. Wieloletnie doświadczenie w B+R w AI/ML (m.in. analiza danych i metody uczenia maszynowego) oraz prowadzeniu i ewaluacji prac badawczo-rozwojowych.<br />
+- dr hab. prof. SGGW Konrad Furmańczyk &ndash; Inżynier uczenia maszynowego, 0,5 etatu; 84 h/mies. Realizował liczne prace B+R w obszarze ML i analizy danych, w tym rozwój i walidację modeli predykcyjnych na danych rzeczywistych.<br />
+- dr hab. prof. SGGW Bartosz Świderski &ndash; Inżynier NLP, 0,5 etatu; 84 h/mies. Interdyscyplinarne doświadczenie w AI, w szczególności w NLP i analizie danych (w tym szeregów czasowych) oraz wdrażaniu rozwiązań badawczo-wdrożeniowych.<br />
+- dr hab. prof. SGGW Joanna Landmesser-Rusek &ndash; Specjalista ds. sieci neuronowych grafowych, 0,5 etatu; 84 h/mies. Doświadczenie w projektach B+R wykorzystujących zaawansowane metody uczenia (w tym architektury grafowe) oraz w analizie złożonych zależności w danych.<br />
+- dr hab. inż. prof. SGGW Leszek Chmielewski &ndash; Naukowiec badawczy w dziedzinie ML, 0,5 etatu; 84 h/mies. Specjalizuje się w metodach uczenia maszynowego i budowie rozwiązań analitycznych; doświadczenie w pracach badawczych i aplikacyjnych.<br />
+- dr inż. Izabella Antoniuk &ndash; Specjalista ds. proceduralnej generacji i wizualizacji danych, 0,5 etatu; 84 h/mies. Udokumentowane doświadczenie B+R w AI, analizie danych, proceduralnej generacji treści oraz grafice/visual computing; łączy podejście badawcze z realizacją projektów aplikacyjnych.<br />
+- dr hab. prof. SGGW Marcin Choiński &ndash; Specjalista ds. ekonometrii i analiz ilościowych, 0,5 etatu; 84 h/mies. Doświadczenie w modelowaniu ilościowym, analizach statystycznych i wspieraniu procesów decyzyjnych na bazie danych.<br />
+- dr hab. prof. SGGW Michał Gostkowski &ndash; Specjalista ds. analizy danych i modeli predykcyjnych, 0,5 etatu; 84 h/mies. Praktyka w projektach badawczych z obszaru analityki i predykcji, w tym przygotowaniu i walidacji modeli na danych rzeczywistych.<br />
+- dr hab. prof. SGGW Diana Dziewa-Dawidczyk &ndash; Specjalistka ds. analiz danych i metod statystycznych, 0,5 etatu; 84 h/mies. Doświadczenie w pracach badawczych obejmujących analizę danych, interpretację wyników i wnioskowanie na potrzeby zastosowań praktycznych.<br />
+- dr hab. prof. SGGW Urszula Grzybowska &ndash; Specjalistka ds. analiz i badań ilościowych, 0,5 etatu; 84 h/mies. Kompetencje w prowadzeniu analiz danych i opracowywaniu wyników badań na potrzeby projektów B+R.<br />
+- dr hab. inż. prof. SGGW Tomasz Ząbkowski &ndash; Naukowiec badawczy w dziedzinie AI, 0,5 etatu; 84 h/mies. Doświadczenie w pracach badawczo-rozwojowych w obszarze AI oraz we wdrażaniu wyników analiz w praktyce.<br />
+- dr hab. prof. SGGW Krzysztof Gajowniczek &ndash; Naukowiec badawczy w dziedzinie AI, 0,5 etatu; 84 h/mies. Bogaty dorobek publikacyjny i doświadczenie w kierowaniu projektami; specjalizacja w ML/DL i statystyce obliczeniowej dla systemów wspierania decyzji.<br />
+- dr hab. inż. prof. SGGW Arkadiusz Orłowski &ndash; Naukowiec badawczy w dziedzinie AI, 0,33 etatu; 55 h/mies. Doświadczenie w realizacji prac B+R z zakresu AI oraz analiz danych na potrzeby rozwiązań aplikacyjnych.<br />
+- dr hab. inż. Bartłomiej Kubica &ndash; Specjalista ds. XAI, 0,33 etatu; 55 h/mies. Kompetencje w metodach wyjaśnialnej AI oraz w projektowaniu algorytmów obliczeniowych; doświadczenie w pracach badawczych i grantach B+R.<br />
+- dr hab. prof. SGGW Ihor Atamaniuk &ndash; Specjalista ds. modeli ML, 0,5 etatu; 84 h/mies. Doświadczenie w pracach badawczych i projektowych z obszaru uczenia maszynowego oraz w analizie danych na potrzeby rozwiązań wdrożeniowych.<br />
+- dr inż. Mariola Chrzanowska &ndash; Specjalistka ds. analiz społeczno-ekonomicznych i przestrzennych, 0,5 etatu; 84 h/mies. Kierowała pracami badawczymi w projektach międzynarodowych (w tym COST) oraz publikuje w renomowanych czasopismach; wnosi kompetencje w analizie danych i interpretacji wyników w kontekście decyzyjnym.<br />
+<br />
+Pozostały personel B+R:<br />
+- mgr inż. Oleksandr Fedoruk &ndash; Inżynier MLOps, 0,5 etatu (84 h/mies.).<br />
+- dr inż. Paweł Hoser &ndash; Inżynier głębokiego uczenia multimodalnego, 0,5 etatu (84 h/mies.).<br />
+- dr inż. Marcin Ziółkowski &ndash; Specjalista ds. optymalizacji hiperparametrów, 0,5 etatu (84 h/mies.).<br />
+- mgr inż. Konrad Maleńczak &ndash; Inżynier promptów, 0,24 etatu (40 h/mies.).<br />
+- dr inż. Piotr Wrzeciono &ndash; Specjalista ds. sieci neuronowych, 0,24 etatu (40 h/mies.).<br />
+<br />
+Łącznie po stronie SGGW zadeklarowano ponad 10 etatów przeliczeniowych (FTE) w obszarze B+R (kierowanie + kluczowy personel + personel uzupełniający), co zapewnia bufor na równoległą realizację zadań, testowanie wariantów rozwiązań oraz terminowe dowożenie rezultatów. Zaangażowania są zdefiniowane w ujęciu godzinowym/FTE oraz powiązane z zadaniami w projekcie, co ogranicza ryzyko braków kadrowych w krytycznych momentach prac.<br />
+<br />
+SGGW posiada adekwatne zasoby ludzkie i organizacyjne do prawidłowej realizacji prac zaplanowanych we wniosku. </div>
+            </div>
+        </div>
+    </div>
+</div>                                                                        
+                                                
+                        
+        
+                                
+                    
+    </div>
+
+</div>
+<!-- footer --->
+</div>
+<!-- /kontener treci -->
+<!-- glowny kontner -->
+</div>
+
+<script src="../assets/js/jquery-3.6.0.min.js?1770999189"></script>
+<script src="../assets/js/jquery-migrate-3.3.2.min.js?1770999189"></script>
+<script src="../assets/js/bootstrap.min.js?1770999189"></script>
+<script src="../assets/js/slimscroll/jquery.slimscroll.min.js?1770999189"></script>
+<script src="../assets/js/szafirsdk-module.js?1770999189"></script>
+
+<script src="../assets/js/beyond.js?1770999189"></script>
+<script src="../assets/js/logoutonclose.js?1770999189"></script>
+<script src="../assets/js/sessionUpdater.js?1770999189"></script>
+<script src="../assets/js/jquery.cookie.js?1770999189"></script>
+<script type="text/javascript" src="../assets/js/wcag.js?1770999189"></script>
+
+
+
+
+<script src="assets/js/ncbr.js"></script>
+<script>
+
+    $(document).ready(function () {
+
+        $("#odswiezAlokacje").click(function () {
+            $.getJSON('wniosek_ajax.php?a=get_uzyta_alokacja&id=1099', function (data) {
+                if(data.alokacja.length){
+                    $('#uzytaAlokacja').html(data.alokacja);
+                    $('#limitAlokacji').html(data.procent_limitu);
+                    $('#czasNaZlozenie').html(data.czas_do_konca);
+                }
+            });
+        });
+    });
+</script>
+</div>
+</div>
+ <div class="modal fade bs-example-modal-sm"
+     tabindex="-1"
+     role="dialog"
+     aria-labelledby="mySmallModalLabel"
+     aria-hidden="true"
+     id="session-destroyed-modal">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+
+            <div class="modal-header bordered-blue">
+                <h4 class="modal-title" id="mySmallModalLabel">Sesja</h4>
+            </div>
+            <div class="modal-body">
+                <p>
+                    Twoja sesja wygasła.</br>
+                    Zaloguj się ponownie.                </p>
+            </div>
+            <div class="modal-footer">
+                <a href="/login.php" class="btn btn-success">Ok</a>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div> <div class="modal fade bs-example-modal-sm"
+     tabindex="-1"
+     role="dialog"
+     aria-labelledby="mySmallModalLabel"
+     aria-hidden="true"
+     id="session-timeout-modal">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+
+            <div class="modal-header bordered-blue">
+                <h4 class="modal-title" id="mySmallModalLabel">Sesja</h4>
+            </div>
+            <div class="modal-body">
+                <p>
+                    Twoja sesja wygaśnie.<br>
+                    Niezapisane dane zostaną utracone.                </p>
+            </div>
+            <div class="modal-footer">
+                <a href="/logout.php" class="btn btn-success">Wyloguj</a>
+                <button type="button" class="btn btn-info" data-dismiss="modal">OK</button>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div>
+ <script type="text/javascript">
+  $('#session-counter').hide();
+  let documentTitle = document.title;
+    var sessionUpdater = new sessionUpdater('applicant');
+  sessionUpdater
+          .onInit(function() {
+           $('#session-counter').css('display', 'inline-block');
+           console.log('init called');
+          })
+          .onSessionDestroy(function() {
+           $('#session-timeout-modal').modal('hide');
+           $('#session-destroyed-modal').modal({
+            keyboard: false,
+            backdrop: 'static'
+           });
+          })
+          .onCountDown(function(updater) {
+           let counter = $('#session-counter-time');
+           let min = Math.floor(parseInt(updater.sessionLifeTime) / 60);
+           let sec = parseInt(updater.sessionLifeTime) % 60;
+           let text = min + ':' + (sec < 10 ? '0' : '') + sec;
+           counter.text(text);
+           if (min >= 1) {
+            counter.css('color', 'white');
+            document.title = documentTitle;
+           } else {
+            counter.css('color', 'red');
+            counter.css('font-size', '17px');
+            document.title = text;
+            $('#session-timeout-modal').modal({
+             keyboard: false,
+             backdrop: 'static'
+            });
+           }
+
+          })
+          .listen();
+   </script>
+<footer class="footer bg-white padding-10" style="position: relative; bottom: 0; width: 100%">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Przydatne linki</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <a href="dokumenty/Instrukcja_uzytkownika_systemuLSI_2025.pdf" target="_blank">
+                            Instrukcja użytkownika
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Regulamin_Uzytkownika_Systemu_LSI_w_NCBR.pdf?20250124" target="_blank">
+                            Regulamin użytkownika
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Deklaracja_dostepnosci_serwisu_LSI1.pdf" target="_blank">
+                            Deklaracja dostępności
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Polityka_cookies_LSI1_2025.pdf" target="_blank">
+                            Polityka cookies
+                        </a>
+                    </li>
+                </ul>
+                <div class="row social-icons text-center">
+                    <div class="col-xs-2">
+                        <a href="https://x.com/NCBR_pl" target="_blank" aria-label="Platforma X" title="Platforma X">
+                            <img src="img/social-media/twitter-24x24.svg" alt="Platforma X">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://www.linkedin.com/company/ncbr" target="_blank" aria-label="LinkedIn" title="LinkedIn">
+                            <img src="img/social-media/linkedin-24x24.svg" alt="LinkedIn">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://facebook.com/NCBiR" target="_blank" aria-label="Facebook" title="Facebook">
+                            <img src="img/social-media/facebook-24x24.svg" alt="Facebook">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://www.youtube.com/channel/UCSwYM51VWLABKpUooM-enMg" target="_blank" aria-label="Youtube" title="Youtube">
+                            <img src="img/social-media/youtube-24x24.svg" alt="Youtube">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Punkt Kontaktowy</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <i class="fa fa-envelope-o"></i>
+                        <a href="mailto:info@ncbr.gov.pl">info@ncbr.gov.pl</a>
+                    </li>
+                    <li>
+                        <i class="fa fa-phone"></i>
+                        <a href="tel:+48 22 39 07 170">
+                            +48 22 39 07 170
+                        </a>
+                    </li>
+                    <li>
+                        <i class="fa fa-phone"></i>
+                        <a href="tel:+48 22 39 07 191">
+                            +48 22 39 07 191
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Obsługa generatora</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <i class="fa fa-envelope-o"></i>
+                        <a href="mailto:generator@ncbr.gov.pl">generator@ncbr.gov.pl</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <img src="img/ncbr_logo_nowe.png" alt="NCBR" class="img-responsive margin-top-10">
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const sideMenu = document.querySelector('.page-sidebar');
+    if (sideMenu) {
+        const footerRow = document.querySelector('footer');
+
+        function updateFooterWidth() {
+            const menuW = sideMenu.offsetWidth;
+            if (menuW > 0) {
+                footerRow.style.marginLeft = menuW + 'px';
+                footerRow.style.width = `calc(100% - ${ menuW }px)`;
+            } else {
+                footerRow.style.marginLeft = '0';
+                footerRow.style.width = '100%';
+            }
+        }
+
+        const ro = new ResizeObserver(updateFooterWidth);
+        ro.observe(sideMenu);
+
+        updateFooterWidth();
+    }
+</script>
+
+<a href="/botdeception.html" style='display:none'>login</a></body>
+</html>

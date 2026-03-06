@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Generator Wniosków o Dofinansowanie NCBR</title>
+    <base href="https://lsi.ncbr.gov.pl/">
+    <!--[if lte IE 9]>
+    <script type="text/javascript">
+        window.location = "ie.html";
+    </script>
+    <![endif]-->
+    <meta name="description" content="Generator Wniosków o Dofinansowanie NCBR" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="author" content="Lamers.pl Maciej Strzałkowski " />
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+
+    <!--Style-->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="assets/css/font-awesome.min.css" rel="stylesheet" />
+
+    <!--design style-->
+    <link id="beyond-link" href="assets/css/beyond.min.css" rel="stylesheet" />
+    <link href="assets/css/typicons.min.css" rel="stylesheet" />
+    <link href="assets/css/animate.min.css" rel="stylesheet" />
+    <link id="skin-link" href="assets/css/skins/green.css" rel="stylesheet" type="text/css" />
+
+
+    <script src="assets/js/skins.min.js"></script>
+    <link href="assets/css/normal.css?1770999189" rel="stylesheet" />
+    <link href="assets/css/normal_font.css?1770999189" class="fonts_style" rel="stylesheet" />
+    <link href="assets/css/ncbr.css?1770999189" rel="stylesheet" />
+    <link href="assets/css/szafirsdk-styles.css?1770999189" rel="stylesheet" />
+    <link href="assets/js/toastr/toastr.min.css" rel="stylesheet" />
+
+    <noscript><meta http-equiv="refresh" content="0; url=nojs.html"></noscript>
+    <noscript> <style type="text/css"> .navbar { display:none; } .main-container  { display:none; } </style> <div class="noscriptmsg">Aby korzystać z serwisu musisz mieć włączoną w przeglądarce obsługę skryptów javascript.</div> </noscript>
+
+</head>
+
+<body data-szafirsdk-ready="yes">
+<!-- ładowanie -->
+<div class="loading-container">
+    <div class="loader"></div>
+</div>
+<!--  /ładowanie -->
+
+<div id="informacje-kotwica_gora_strony"></div>
+<div id="uwagi-kotwica_gora_strony"></div>
+<div id="zalaczniki-kotwica_gora_strony"></div>
+<div id="umowa-kotwica_gora_strony"></div>
+<div id="korespondencja-kotwica_gora_strony"></div>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="navbar-inner">
+        <div class="navbar-container">
+            <!-- logo -->
+            <div class="navbar-header pull-left">
+                <a href="/" class="navbar-brand">
+                    <small>
+                        <img src="img/logo.png?1" alt="" />
+                    </small>
+                </a>
+            </div>
+            <!-- /logo -->
+            <!-- Sidebar Collapse -->
+            <div class="sidebar-collapse" id="sidebar-collapse">
+                <i class="collapse-icon fa fa-bars"></i>
+            </div>
+            <div class="header-flex">
+                <!-- /Sidebar Collapse -->
+                <!-- konto --->
+                <div class="navbar-header pull-right">
+                    <div class="navbar-account">
+                        <ul class="account-area">
+                            <li>
+                                <a class="login-area dropdown-toggle" data-toggle="dropdown">
+                                    <div class="avatar" title="">
+                                    </div>
+                                    <section>
+                                        <h2><span class="profile"><span>JETLABS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ</span></span></h2>
+                                    </section>
+                                </a>
+                                <!--konto Dropdown-->
+                                <ul class="pull-right dropdown-menu dropdown-arrow dropdown-login-area">
+                                    <li class="username"><a>Instytucja</a></li>
+                                    <li class="email"><a>p.pijanowski@mysite.ai</a></li>
+
+                                    <li class="edit">
+                                        <a href="profil.php" class="pull-right">Ustawienia</a>
+                                    </li>
+
+                                    <li class="dropdown-footer">
+                                        <a href="logout.php">
+                                            Wyloguj                                        </a>
+                                    </li>
+                                </ul>
+                                <!--/konto  Dropdown-->
+                            </li>
+                            <!-- / -->
+
+                        </ul>
+                    </div>
+                </div>
+                <!-- /konto -->
+            </div>
+            <div class="navbar-header-text ">
+                <span>Generator Wniosków o Dofinansowanie</span>
+                <p id="session-counter">Do końca sesji: <span id="session-counter-time">15 min</span> </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- /Navbar -->
+<!-- głowny kontener -->
+<div class="main-container container-fluid">
+    <!-- kontener tresci -->
+    <div class="page-container page-container-min-height">
+<!-- Sidebar -->
+<div class="page-sidebar page-sidebar-wide" id="sidebar">
+    <!-- naglowek menu-->
+    <div class="sidebar-header-wrapper page-sidebar-wide">
+        <div id="header_wcag">
+    <button class="btn btn-xs btn-orange"  id='contrast' onclick="setContrast('on')">wersja kontrastowa</button>
+    <button class="btn btn-xs btn-default" id="contrast_off" onclick="setContrast('off')">wersja standardowa</button>
+    <a class="btn btn-xs btn-default font_change normal_font" href="javascript:void(0);"  onclick="setFont('normal')"  title="zmniejsz rozmiar czcionki">A</a>
+    <a class="btn btn-xs btn-default font_change bigger_font" href="javascript:void(0);" onclick="setFont('bigger')" title="powiększ rozmiar czcionki">A+</a>
+    <a class="btn btn-xs btn-default font_change the_bigest_font" href="javascript:void(0);" onclick="setFont('biggest')" title="powiększ rozmiar czcionki">A++</a>
+</div>    </div>
+    <!-- /naglowek menu -->
+
+    <!-- Sidebar Menu -->
+     <ul class="nav sidebar-menu sidebar-wide">
+                 <!--panel-->
+                    <li style="margin-top: 13px;">
+                <a href="index.php">
+                    <i class="menu-icon glyphicon glyphicon-home"></i>
+                    <span class="menu-text"> Panel</span>
+                </a>
+            </li>
+                                  <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">I. PROJEKT </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=1&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">1. Podstawowe informacje o projekcie </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=2&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">2. Klasyfikacja projektu</span>
+                </a>
+            </li>
+
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=3&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">3. Okres realizacji projektu</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">II. Wnioskodawca </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+                            <li >
+                    <a href="wniosek.php?a=v&s=2&d=1&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=l3kOkdbbOopgW1ucad5P4i1gt6l4akJfyFoWS0HFhsM">
+                        <span class="menu-text">Informacje o Wnioskodawcy 1</span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=2&d=1&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=96gL-24ex8JVzD3PiBJSsQa9B1J5yR3meriVP5xE684">
+                        <span class="menu-text">Informacje o Wnioskodawcy 2</span>
+                    </a>
+                </li>
+            
+
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">III. CEL i UZASADNIENIE</span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=1&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">1. Cele i założenia projektu  </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=2&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">2. Innowacyjność rezultatów projektu</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=3&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">3. Korzyści z zastosowania wyników projektu w praktyce (wdrożenie wyników projektu)</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=4&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">4. Prawa własności intelektualnej </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=5&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">5. Efekt dyfuzji (jeśli dotyczy)</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">IV. OPIS PRAC BAD.-ROZW.</span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=1&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">1. Metodologia realizacji projektu</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=2&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">2. Opis prac badawczo-rozwojowych</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=3&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">3. Ryzyka w projekcie</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=4&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">4. Harmonogram realizacji projektu (wykres Gantta)</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li class="active open">
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">V. ZDOLNOŚĆ WNIOSKO. </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">1. Doświadczenie Wnioskodawcy/Lidera konsorcjum/Konsorcjanta</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=1&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=l3kOkdbbOopgW1ucad5P4i1gt6l4akJfyFoWS0HFhsM">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=1&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=96gL-24ex8JVzD3PiBJSsQa9B1J5yR3meriVP5xE684">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=2&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">2. Kadra naukowo-badawcza zaangażowana w projekt</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=3&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">3. Kadra zarządzająca projektem</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=4&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">4. Opis sposobu zarządzania projektem</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=5&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">5. Zasoby techniczne, WNiP</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">6. Podwykonawcy (jeśli dotyczy)</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=6&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=l3kOkdbbOopgW1ucad5P4i1gt6l4akJfyFoWS0HFhsM">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=6&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=96gL-24ex8JVzD3PiBJSsQa9B1J5yR3meriVP5xE684">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">7. Analiza zdolności do finansowej realizacji projektu</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=7&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=l3kOkdbbOopgW1ucad5P4i1gt6l4akJfyFoWS0HFhsM">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=7&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=96gL-24ex8JVzD3PiBJSsQa9B1J5yR3meriVP5xE684">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                    
+                </ul>
+            </li>
+
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">8. Etyka w zakresie sztucznej inteligencji</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=8&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=l3kOkdbbOopgW1ucad5P4i1gt6l4akJfyFoWS0HFhsM">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=8&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=96gL-24ex8JVzD3PiBJSsQa9B1J5yR3meriVP5xE684">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=9&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">9. Wpływ projektu na realizację zasady równości szans</span>
+                </a>
+            </li>
+            <li class="active">
+                <a href="wniosek.php?a=v&s=5&d=10&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">10. Wpływ projektu na realizację zasady zrównoważonego rozwoju</span>
+                </a>
+            </li>
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php?a=v&s=6&d=1&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VI. CZĘŚĆ FINANSOWA </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+                            <li >
+                    <a href="wniosek.php" class="menu-dropdown">
+                        <span class="menu-text">Wnioskodawca 1 </span>
+                        <i class="menu-expand"></i>
+                    </a>
+
+
+                    <ul class="submenu">
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=1&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=l3kOkdbbOopgW1ucad5P4i1gt6l4akJfyFoWS0HFhsM">
+                                <span class="menu-text">1. WYNAGRODZENIA (W)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=2&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=l3kOkdbbOopgW1ucad5P4i1gt6l4akJfyFoWS0HFhsM">
+                                <span class="menu-text">2. PODWYKONAWSTWO (E)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=3&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=l3kOkdbbOopgW1ucad5P4i1gt6l4akJfyFoWS0HFhsM">
+                                <span class="menu-text">3. POZOSTAŁE KOSZTY BEZPOŚREDNIE (Op)</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                            <li >
+                    <a href="wniosek.php" class="menu-dropdown">
+                        <span class="menu-text">Wnioskodawca 2 </span>
+                        <i class="menu-expand"></i>
+                    </a>
+
+
+                    <ul class="submenu">
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=1&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=96gL-24ex8JVzD3PiBJSsQa9B1J5yR3meriVP5xE684">
+                                <span class="menu-text">1. WYNAGRODZENIA (W)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=2&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=96gL-24ex8JVzD3PiBJSsQa9B1J5yR3meriVP5xE684">
+                                <span class="menu-text">2. PODWYKONAWSTWO (E)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=3&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=96gL-24ex8JVzD3PiBJSsQa9B1J5yR3meriVP5xE684">
+                                <span class="menu-text">3. POZOSTAŁE KOSZTY BEZPOŚREDNIE (Op)</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                        <li >
+                <a href="wniosek.php?a=v&s=6&d=6&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">Budżet projektu podsumowanie</span>
+                </a>
+            </li>
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VII. WSKAŹNIKI </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=1&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">1. WSKAŹNIKI PRODUKTU </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=2&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">2. WSKAŹNIKI REZULTATU</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=3&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">
+                    <span class="menu-text">3. WSKAŹNIKI WPŁYWU</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li  >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VIII. OŚWIADCZENIA </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+
+                            <li >
+                    <a href="wniosek.php?a=v&s=8&d=1&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=l3kOkdbbOopgW1ucad5P4i1gt6l4akJfyFoWS0HFhsM">
+                        <span class="menu-text"> Wnioskodawca 1 </span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=8&d=1&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=96gL-24ex8JVzD3PiBJSsQa9B1J5yR3meriVP5xE684">
+                        <span class="menu-text"> Wnioskodawca 2 </span>
+                    </a>
+                </li>
+            
+
+
+        </ul>
+    </li>
+    <li  >
+        <a href="wniosek.php?a=v&s=9&d=1&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">IX. ZAŁĄCZNIKI </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=1&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=l3kOkdbbOopgW1ucad5P4i1gt6l4akJfyFoWS0HFhsM">
+                        <span class="menu-text"> Wnioskodawca 1 </span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=1&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=96gL-24ex8JVzD3PiBJSsQa9B1J5yR3meriVP5xE684">
+                        <span class="menu-text"> Wnioskodawca 2 </span>
+                    </a>
+                </li>
+            
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=3&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=l3kOkdbbOopgW1ucad5P4i1gt6l4akJfyFoWS0HFhsM">
+                        <span class="menu-text"> Ewaluacja - Wnioskodawca 1</span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=3&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs&w=96gL-24ex8JVzD3PiBJSsQa9B1J5yR3meriVP5xE684">
+                        <span class="menu-text"> Ewaluacja - Wnioskodawca 2</span>
+                    </a>
+                </li>
+                    </ul>
+    </li>
+             </ul>
+    <!-- /Sidebar Menu -->
+</div>
+<!-- /Sidebar --><div class="page-content">
+    <!-- sciezka -->
+    <div class="page-breadcrumbs">
+        <ul class="breadcrumb">
+            <li>
+                <i class="fa fa-home"></i>
+                <a href="index.php">Główna</a>
+            </li>
+            <li class="active">INFOSTRATEG VIII</li>
+                            <li class="active"> <a href="wniosek.php?a=v&s=1&d=1&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs">Wniosek</a></li>
+                    </ul>
+    </div>
+    <!-- /sciezka -->
+    <!-- Page Head-->
+    <div class="page-header position-relative">
+        <div class="header-title">
+            <h1>
+                Wniosek o dofinansowanie
+            </h1>
+
+        </div>
+        <span style="padding-left: 20px">
+            <a href="pdf-ajax.php?e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs"  class="btn btn-default btn-xs" target="_blank" ><i class="fa fa-save"></i> generuj pdf</a>
+
+            <a href="wniosek_wydruk.php?a=w&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> wydruk</a>
+            <a href="ewaluacja_wydruk.php?a=w&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> wydruk ankiety ewaluacyjnej</a>                            <a href="wniosek.php?a=analiza_finansowa&e=Vfv3gCHVfhuxw6DBnV3YD2NwZh1sGXaMuhHGR45sQBs" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> sytuacja finansowa</a>
+                                                
+
+        </span>
+        <!--Head Button-->
+        <div class="header-buttons">
+
+            <a class="sidebar-toggler" href="#">
+                <i class="fa fa-arrows-h"></i>
+            </a>
+
+            <a class="fullscreen" id="fullscreen-toggler" href="#">
+                <i class="glyphicon glyphicon-fullscreen"></i>
+            </a>
+        </div>
+        <!--/Head Button-->
+    </div>
+    <!-- /Page Head -->
+
+    <div class="page-body">
+        <div id="pdf_loading" style="display: none;" class="alert alert-info">
+        </div>
+        
+                
+                                        
+                                                        
+                                                
+                                        
+                                                                                 <div class="widget">
+    <div class="widget-header bordered-bottom bordered-palegreen bg-purple">
+        <span class="widget-caption">10.	Wpływ projektu na realizację zasady zrównoważonego rozwoju  </span>
+                    </div>
+    <div class="widget-body">
+        <div>
+            <div class="">
+                Projekt będzie miał pozytywny wpływ na realizację zasady zrównoważonego rozwoju
+            </div>
+            <div class="well well-sm  well-wn">
+                                    <i class="glyphicon glyphicon-unchecked"></i>
+                                <span class="text">NIE</span>
+                                    <i class="glyphicon glyphicon-check"></i>
+                                <span class="text">TAK</span>
+            </div>
+
+            <div class="form-group">
+                <div class="">Uzasadnienie</div>
+                <div class="well well-sm  well-wn">
+                    Projekt będzie miał pozytywny wpływ na realizację zasady zrównoważonego rozwoju poprzez opracowanie produktu, który będzie pozytywnie oddziaływał na środowisko. Rezultatem projektu będzie ogólnopolski system TRIP &ndash; Turystyczny Radar Informacji i Prognoz, czyli krajowa platforma łącząca dane, analitykę i AI do ciągłego monitorowania i prognozowania ruchu turystycznego w Polsce.<br />
+<br />
+To rozwiązanie będzie miało pozytywny wpływ na środowisko, poprzez:<br />
+(1) Optymalizację wykorzystania zasobów &ndash; dzięki prognozom i analizom podmioty turystyczne (hotele, restauracje, atrakcje turystyczne) będą mogły lepiej planować zaopatrzenie i wykorzystanie personelu, co pozwoli ograniczyć marnotrawstwo żywności, energii i innych zasobów.<br />
+TRIP FORECAST umożliwi prognozy natężenia ruchu (np. 7/14/30 dni oraz sezon) oraz analizy scenariuszowe &bdquo;co-jeśli&rdquo;, co przełoży się na lepsze dopasowanie podaży do przewidywanego popytu. <br />
+&bull;  dla gastronomii i obiektów noclegowych oznacza to bardziej precyzyjne zakupy i przygotowanie oferty do przewidywanego obłożenia (mniej nadprodukcji, mniej utylizacji i odpadów),<br />
+&bull;  dla atrakcji i zarządców infrastruktury: lepsze planowanie obsady, serwisu i godzin funkcjonowania, co ogranicza zużycie energii i materiałów eksploatacyjnych,<br />
+&bull;   dla administracji: możliwość testowania wariantów działań przed wydatkowaniem środków (np. wpływ kampanii, nowych połączeń transportowych czy terminu wydarzeń na ruch), co zmniejsza ryzyko nieefektywnych interwencji i ich kosztów środowiskowych. <br />
+<br />
+(2) Redukcję nadmiernego obciążenia środowiska &ndash; platforma umożliwi rozłożenie ruchu turystycznego w czasie i przestrzeni, co zmniejsza presję na najbardziej oblegane miejsca i pozwala chronić lokalne ekosystemy.<br />
+TRIP MAP będzie prezentował mapę ciepła natężenia ruchu oraz warstwy indeksu jakości pobytu w trybach &bdquo;dziś / historia / prognoza&rdquo;, z możliwością zejścia od poziomu kraju do województw, powiatów, gmin i destynacji oraz z czytelną metodologią interpretacji wskaźników. <br />
+&bull;  efekt środowiskowy polega na ograniczeniu degradacji w wąskich &bdquo;hotspotach&rdquo; (m.in. erozja, zaśmiecanie, presja na siedliska) poprzez świadome kierowanie części ruchu do lokalizacji o większej chłonności,<br />
+&bull;  równoważenie szczytów (weekendy, długie weekendy, sezon wysoki) zmniejsza presję na lokalne systemy wodno-kanalizacyjne, gospodarkę odpadami i infrastrukturę transportową w najbardziej obciążonych gminach,<br />
+&bull;  ujednolicony indeks jakości pobytu (skala 0&ndash;100) pozwoli uwzględniać w zarządzaniu ruchem nie tylko &bdquo;liczbę osób&rdquo;, ale także ryzyko przeciążenia i spadku jakości/bezpieczeństwa, co jest kluczowe dla ochrony wrażliwych obszarów.<br />
+<br />
+(3) Wspieranie zrównoważonego rozwoju &ndash; dzięki alertom i scenariuszom &bdquo;co-jeśli&rdquo; (np. zmiany pogody, wydarzenia, długie weekendy) przedsiębiorcy i administracja mogą reagować szybciej, minimalizując skutki przeciążeń i ryzyk.<br />
+TRIP ALERTS będzie wykorzystywał dane bieżące, prognozy TRIP FORECAST oraz wskaźniki TRIP INDEX do wskazywania obszarów i okresów podwyższonego ryzyka (np. przeciążenie ruchem, spadek jakości pobytu, &bdquo;korki turystyczne&rdquo;, niedoszacowanie infrastruktury) oraz do prezentacji rekomendowanych działań w TRIP APP i TRIP MAP (a także do udostępniania przez TRIP API i TRIP ASYSTENT).<br />
+&bull;  administracja (MSiT/JST) może wdrażać działania wyprzedzające (np. wzmocnienie transportu, służb, informacji dla turystów, organizacja ruchu i parkowania), zamiast reagować dopiero po wystąpieniu szkód,<br />
+&bull;  dzięki integracji alertów z mapą możliwe jest szybkie przekierowywanie ruchu do alternatywnych lokalizacji, co zwiększa odporność destynacji na przeciążenia środowiskowe i ogranicza sytuacje kryzysowe,<br />
+&bull;  spójne wskaźniki i widoki w web i mobile ograniczają rozbieżności interpretacyjne między poziomami administracji i branżą, co ułatwia koordynację działań prośrodowiskowych. <br />
+<br />
+(4) Graniczenie emisji i strat &ndash; lepsze planowanie transportu, logistyki i usług zmniejsza niepotrzebne przejazdy, nadprodukcję i odpady.<br />
+Dzięki prognozom, mapie i alertom TRIP będzie wspierał ograniczanie &bdquo;korków turystycznych&rdquo; (mniej emisji z postoju i objazdów) oraz bardziej równomierne rozłożenie popytu w czasie, co zmniejsza skokowe zapotrzebowanie na energię, usługi i dostawy. <br />
+&bull;  w warstwie instytucjonalnej TRIP APP zapewni jedno &bdquo;źródło prawdy&rdquo; w oparciu o wieloźródłowe dane i ujednolicone wskaźniki, co skraca procesy decyzyjne i zmniejsza ryzyko działań doraźnych generujących koszty środowiskowe,<br />
+&bull;  w warstwie obywatelskiej TRIP Mobile zwiększy zasięg oddziaływania (mapa tłoku, prognozy i rekomendacje), co ułatwi zmianę zachowań użytkowników i wybór mniej obciążonych kierunków oraz godzin. <br />
+<br />
+Dodatkowo, TRIP umożliwi standaryzację podejścia do zarządzania ruchem w skali kraju: te same definicje wskaźników, ta sama metodologia i te same widoki (web + mobile) ułatwią komunikację MSiT &harr; JST &harr; branża &harr; obywatele oraz wdrażanie praktyk ograniczających presję na środowisko w sposób ciągły, a nie incydentalny.  <br />
+ </div>
+            </div>
+        </div>
+    </div>
+</div>
+                                                
+                        
+        
+                                
+                    
+    </div>
+
+</div>
+<!-- footer --->
+</div>
+<!-- /kontener treci -->
+<!-- glowny kontner -->
+</div>
+
+<script src="../assets/js/jquery-3.6.0.min.js?1770999189"></script>
+<script src="../assets/js/jquery-migrate-3.3.2.min.js?1770999189"></script>
+<script src="../assets/js/bootstrap.min.js?1770999189"></script>
+<script src="../assets/js/slimscroll/jquery.slimscroll.min.js?1770999189"></script>
+<script src="../assets/js/szafirsdk-module.js?1770999189"></script>
+
+<script src="../assets/js/beyond.js?1770999189"></script>
+<script src="../assets/js/logoutonclose.js?1770999189"></script>
+<script src="../assets/js/sessionUpdater.js?1770999189"></script>
+<script src="../assets/js/jquery.cookie.js?1770999189"></script>
+<script type="text/javascript" src="../assets/js/wcag.js?1770999189"></script>
+
+
+
+
+<script src="assets/js/ncbr.js"></script>
+<script>
+
+    $(document).ready(function () {
+
+        $("#odswiezAlokacje").click(function () {
+            $.getJSON('wniosek_ajax.php?a=get_uzyta_alokacja&id=1099', function (data) {
+                if(data.alokacja.length){
+                    $('#uzytaAlokacja').html(data.alokacja);
+                    $('#limitAlokacji').html(data.procent_limitu);
+                    $('#czasNaZlozenie').html(data.czas_do_konca);
+                }
+            });
+        });
+    });
+</script>
+</div>
+</div>
+ <div class="modal fade bs-example-modal-sm"
+     tabindex="-1"
+     role="dialog"
+     aria-labelledby="mySmallModalLabel"
+     aria-hidden="true"
+     id="session-destroyed-modal">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+
+            <div class="modal-header bordered-blue">
+                <h4 class="modal-title" id="mySmallModalLabel">Sesja</h4>
+            </div>
+            <div class="modal-body">
+                <p>
+                    Twoja sesja wygasła.</br>
+                    Zaloguj się ponownie.                </p>
+            </div>
+            <div class="modal-footer">
+                <a href="/login.php" class="btn btn-success">Ok</a>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div> <div class="modal fade bs-example-modal-sm"
+     tabindex="-1"
+     role="dialog"
+     aria-labelledby="mySmallModalLabel"
+     aria-hidden="true"
+     id="session-timeout-modal">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+
+            <div class="modal-header bordered-blue">
+                <h4 class="modal-title" id="mySmallModalLabel">Sesja</h4>
+            </div>
+            <div class="modal-body">
+                <p>
+                    Twoja sesja wygaśnie.<br>
+                    Niezapisane dane zostaną utracone.                </p>
+            </div>
+            <div class="modal-footer">
+                <a href="/logout.php" class="btn btn-success">Wyloguj</a>
+                <button type="button" class="btn btn-info" data-dismiss="modal">OK</button>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div>
+ <script type="text/javascript">
+  $('#session-counter').hide();
+  let documentTitle = document.title;
+    var sessionUpdater = new sessionUpdater('applicant');
+  sessionUpdater
+          .onInit(function() {
+           $('#session-counter').css('display', 'inline-block');
+           console.log('init called');
+          })
+          .onSessionDestroy(function() {
+           $('#session-timeout-modal').modal('hide');
+           $('#session-destroyed-modal').modal({
+            keyboard: false,
+            backdrop: 'static'
+           });
+          })
+          .onCountDown(function(updater) {
+           let counter = $('#session-counter-time');
+           let min = Math.floor(parseInt(updater.sessionLifeTime) / 60);
+           let sec = parseInt(updater.sessionLifeTime) % 60;
+           let text = min + ':' + (sec < 10 ? '0' : '') + sec;
+           counter.text(text);
+           if (min >= 1) {
+            counter.css('color', 'white');
+            document.title = documentTitle;
+           } else {
+            counter.css('color', 'red');
+            counter.css('font-size', '17px');
+            document.title = text;
+            $('#session-timeout-modal').modal({
+             keyboard: false,
+             backdrop: 'static'
+            });
+           }
+
+          })
+          .listen();
+   </script>
+<footer class="footer bg-white padding-10" style="position: relative; bottom: 0; width: 100%">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Przydatne linki</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <a href="dokumenty/Instrukcja_uzytkownika_systemuLSI_2025.pdf" target="_blank">
+                            Instrukcja użytkownika
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Regulamin_Uzytkownika_Systemu_LSI_w_NCBR.pdf?20250124" target="_blank">
+                            Regulamin użytkownika
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Deklaracja_dostepnosci_serwisu_LSI1.pdf" target="_blank">
+                            Deklaracja dostępności
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Polityka_cookies_LSI1_2025.pdf" target="_blank">
+                            Polityka cookies
+                        </a>
+                    </li>
+                </ul>
+                <div class="row social-icons text-center">
+                    <div class="col-xs-2">
+                        <a href="https://x.com/NCBR_pl" target="_blank" aria-label="Platforma X" title="Platforma X">
+                            <img src="img/social-media/twitter-24x24.svg" alt="Platforma X">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://www.linkedin.com/company/ncbr" target="_blank" aria-label="LinkedIn" title="LinkedIn">
+                            <img src="img/social-media/linkedin-24x24.svg" alt="LinkedIn">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://facebook.com/NCBiR" target="_blank" aria-label="Facebook" title="Facebook">
+                            <img src="img/social-media/facebook-24x24.svg" alt="Facebook">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://www.youtube.com/channel/UCSwYM51VWLABKpUooM-enMg" target="_blank" aria-label="Youtube" title="Youtube">
+                            <img src="img/social-media/youtube-24x24.svg" alt="Youtube">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Punkt Kontaktowy</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <i class="fa fa-envelope-o"></i>
+                        <a href="mailto:info@ncbr.gov.pl">info@ncbr.gov.pl</a>
+                    </li>
+                    <li>
+                        <i class="fa fa-phone"></i>
+                        <a href="tel:+48 22 39 07 170">
+                            +48 22 39 07 170
+                        </a>
+                    </li>
+                    <li>
+                        <i class="fa fa-phone"></i>
+                        <a href="tel:+48 22 39 07 191">
+                            +48 22 39 07 191
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Obsługa generatora</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <i class="fa fa-envelope-o"></i>
+                        <a href="mailto:generator@ncbr.gov.pl">generator@ncbr.gov.pl</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <img src="img/ncbr_logo_nowe.png" alt="NCBR" class="img-responsive margin-top-10">
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const sideMenu = document.querySelector('.page-sidebar');
+    if (sideMenu) {
+        const footerRow = document.querySelector('footer');
+
+        function updateFooterWidth() {
+            const menuW = sideMenu.offsetWidth;
+            if (menuW > 0) {
+                footerRow.style.marginLeft = menuW + 'px';
+                footerRow.style.width = `calc(100% - ${ menuW }px)`;
+            } else {
+                footerRow.style.marginLeft = '0';
+                footerRow.style.width = '100%';
+            }
+        }
+
+        const ro = new ResizeObserver(updateFooterWidth);
+        ro.observe(sideMenu);
+
+        updateFooterWidth();
+    }
+</script>
+
+<a href="/botdeception.html" style='display:none'>login</a></body>
+</html>

@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Generator Wniosków o Dofinansowanie NCBR</title>
+    <base href="https://lsi.ncbr.gov.pl/">
+    <!--[if lte IE 9]>
+    <script type="text/javascript">
+        window.location = "ie.html";
+    </script>
+    <![endif]-->
+    <meta name="description" content="Generator Wniosków o Dofinansowanie NCBR" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="author" content="Lamers.pl Maciej Strzałkowski " />
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+
+    <!--Style-->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="assets/css/font-awesome.min.css" rel="stylesheet" />
+
+    <!--design style-->
+    <link id="beyond-link" href="assets/css/beyond.min.css" rel="stylesheet" />
+    <link href="assets/css/typicons.min.css" rel="stylesheet" />
+    <link href="assets/css/animate.min.css" rel="stylesheet" />
+    <link id="skin-link" href="assets/css/skins/green.css" rel="stylesheet" type="text/css" />
+
+
+    <script src="assets/js/skins.min.js"></script>
+    <link href="assets/css/normal.css?1770999189" rel="stylesheet" />
+    <link href="assets/css/normal_font.css?1770999189" class="fonts_style" rel="stylesheet" />
+    <link href="assets/css/ncbr.css?1770999189" rel="stylesheet" />
+    <link href="assets/css/szafirsdk-styles.css?1770999189" rel="stylesheet" />
+    <link href="assets/js/toastr/toastr.min.css" rel="stylesheet" />
+
+    <noscript><meta http-equiv="refresh" content="0; url=nojs.html"></noscript>
+    <noscript> <style type="text/css"> .navbar { display:none; } .main-container  { display:none; } </style> <div class="noscriptmsg">Aby korzystać z serwisu musisz mieć włączoną w przeglądarce obsługę skryptów javascript.</div> </noscript>
+
+</head>
+
+<body data-szafirsdk-ready="yes">
+<!-- ładowanie -->
+<div class="loading-container">
+    <div class="loader"></div>
+</div>
+<!--  /ładowanie -->
+
+<div id="informacje-kotwica_gora_strony"></div>
+<div id="uwagi-kotwica_gora_strony"></div>
+<div id="zalaczniki-kotwica_gora_strony"></div>
+<div id="umowa-kotwica_gora_strony"></div>
+<div id="korespondencja-kotwica_gora_strony"></div>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="navbar-inner">
+        <div class="navbar-container">
+            <!-- logo -->
+            <div class="navbar-header pull-left">
+                <a href="/" class="navbar-brand">
+                    <small>
+                        <img src="img/logo.png?1" alt="" />
+                    </small>
+                </a>
+            </div>
+            <!-- /logo -->
+            <!-- Sidebar Collapse -->
+            <div class="sidebar-collapse" id="sidebar-collapse">
+                <i class="collapse-icon fa fa-bars"></i>
+            </div>
+            <div class="header-flex">
+                <!-- /Sidebar Collapse -->
+                <!-- konto --->
+                <div class="navbar-header pull-right">
+                    <div class="navbar-account">
+                        <ul class="account-area">
+                            <li>
+                                <a class="login-area dropdown-toggle" data-toggle="dropdown">
+                                    <div class="avatar" title="">
+                                    </div>
+                                    <section>
+                                        <h2><span class="profile"><span>JETLABS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ</span></span></h2>
+                                    </section>
+                                </a>
+                                <!--konto Dropdown-->
+                                <ul class="pull-right dropdown-menu dropdown-arrow dropdown-login-area">
+                                    <li class="username"><a>Instytucja</a></li>
+                                    <li class="email"><a>p.pijanowski@mysite.ai</a></li>
+
+                                    <li class="edit">
+                                        <a href="profil.php" class="pull-right">Ustawienia</a>
+                                    </li>
+
+                                    <li class="dropdown-footer">
+                                        <a href="logout.php">
+                                            Wyloguj                                        </a>
+                                    </li>
+                                </ul>
+                                <!--/konto  Dropdown-->
+                            </li>
+                            <!-- / -->
+
+                        </ul>
+                    </div>
+                </div>
+                <!-- /konto -->
+            </div>
+            <div class="navbar-header-text ">
+                <span>Generator Wniosków o Dofinansowanie</span>
+                <p id="session-counter">Do końca sesji: <span id="session-counter-time">15 min</span> </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- /Navbar -->
+<!-- głowny kontener -->
+<div class="main-container container-fluid">
+    <!-- kontener tresci -->
+    <div class="page-container page-container-min-height">
+<!-- Sidebar -->
+<div class="page-sidebar page-sidebar-wide" id="sidebar">
+    <!-- naglowek menu-->
+    <div class="sidebar-header-wrapper page-sidebar-wide">
+        <div id="header_wcag">
+    <button class="btn btn-xs btn-orange"  id='contrast' onclick="setContrast('on')">wersja kontrastowa</button>
+    <button class="btn btn-xs btn-default" id="contrast_off" onclick="setContrast('off')">wersja standardowa</button>
+    <a class="btn btn-xs btn-default font_change normal_font" href="javascript:void(0);"  onclick="setFont('normal')"  title="zmniejsz rozmiar czcionki">A</a>
+    <a class="btn btn-xs btn-default font_change bigger_font" href="javascript:void(0);" onclick="setFont('bigger')" title="powiększ rozmiar czcionki">A+</a>
+    <a class="btn btn-xs btn-default font_change the_bigest_font" href="javascript:void(0);" onclick="setFont('biggest')" title="powiększ rozmiar czcionki">A++</a>
+</div>    </div>
+    <!-- /naglowek menu -->
+
+    <!-- Sidebar Menu -->
+     <ul class="nav sidebar-menu sidebar-wide">
+                 <!--panel-->
+                    <li style="margin-top: 13px;">
+                <a href="index.php">
+                    <i class="menu-icon glyphicon glyphicon-home"></i>
+                    <span class="menu-text"> Panel</span>
+                </a>
+            </li>
+                                  <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">I. PROJEKT </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=1&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">1. Podstawowe informacje o projekcie </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=2&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">2. Klasyfikacja projektu</span>
+                </a>
+            </li>
+
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=3&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">3. Okres realizacji projektu</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">II. Wnioskodawca </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+                            <li >
+                    <a href="wniosek.php?a=v&s=2&d=1&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=pxz8x66Ir5nmHWXCP9ht9TzQCdV-nv9WgSQPSLgHtpw">
+                        <span class="menu-text">Informacje o Wnioskodawcy 1</span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=2&d=1&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=4qln2b3wuPbmLin_Yli3FedHt8b7nWoSmyMRC_-v1SA">
+                        <span class="menu-text">Informacje o Wnioskodawcy 2</span>
+                    </a>
+                </li>
+            
+
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">III. CEL i UZASADNIENIE</span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=1&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">1. Cele i założenia projektu  </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=2&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">2. Innowacyjność rezultatów projektu</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=3&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">3. Korzyści z zastosowania wyników projektu w praktyce (wdrożenie wyników projektu)</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=4&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">4. Prawa własności intelektualnej </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=5&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">5. Efekt dyfuzji (jeśli dotyczy)</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">IV. OPIS PRAC BAD.-ROZW.</span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=1&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">1. Metodologia realizacji projektu</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=2&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">2. Opis prac badawczo-rozwojowych</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=3&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">3. Ryzyka w projekcie</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=4&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">4. Harmonogram realizacji projektu (wykres Gantta)</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li class="active open">
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">V. ZDOLNOŚĆ WNIOSKO. </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">1. Doświadczenie Wnioskodawcy/Lidera konsorcjum/Konsorcjanta</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=1&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=pxz8x66Ir5nmHWXCP9ht9TzQCdV-nv9WgSQPSLgHtpw">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=1&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=4qln2b3wuPbmLin_Yli3FedHt8b7nWoSmyMRC_-v1SA">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=2&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">2. Kadra naukowo-badawcza zaangażowana w projekt</span>
+                </a>
+            </li>
+            <li class="active">
+                <a href="wniosek.php?a=v&s=5&d=3&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">3. Kadra zarządzająca projektem</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=4&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">4. Opis sposobu zarządzania projektem</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=5&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">5. Zasoby techniczne, WNiP</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">6. Podwykonawcy (jeśli dotyczy)</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=6&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=pxz8x66Ir5nmHWXCP9ht9TzQCdV-nv9WgSQPSLgHtpw">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=6&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=4qln2b3wuPbmLin_Yli3FedHt8b7nWoSmyMRC_-v1SA">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">7. Analiza zdolności do finansowej realizacji projektu</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=7&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=pxz8x66Ir5nmHWXCP9ht9TzQCdV-nv9WgSQPSLgHtpw">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=7&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=4qln2b3wuPbmLin_Yli3FedHt8b7nWoSmyMRC_-v1SA">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                    
+                </ul>
+            </li>
+
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">8. Etyka w zakresie sztucznej inteligencji</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=8&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=pxz8x66Ir5nmHWXCP9ht9TzQCdV-nv9WgSQPSLgHtpw">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=8&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=4qln2b3wuPbmLin_Yli3FedHt8b7nWoSmyMRC_-v1SA">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=9&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">9. Wpływ projektu na realizację zasady równości szans</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=10&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">10. Wpływ projektu na realizację zasady zrównoważonego rozwoju</span>
+                </a>
+            </li>
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php?a=v&s=6&d=1&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VI. CZĘŚĆ FINANSOWA </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+                            <li >
+                    <a href="wniosek.php" class="menu-dropdown">
+                        <span class="menu-text">Wnioskodawca 1 </span>
+                        <i class="menu-expand"></i>
+                    </a>
+
+
+                    <ul class="submenu">
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=1&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=pxz8x66Ir5nmHWXCP9ht9TzQCdV-nv9WgSQPSLgHtpw">
+                                <span class="menu-text">1. WYNAGRODZENIA (W)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=2&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=pxz8x66Ir5nmHWXCP9ht9TzQCdV-nv9WgSQPSLgHtpw">
+                                <span class="menu-text">2. PODWYKONAWSTWO (E)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=3&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=pxz8x66Ir5nmHWXCP9ht9TzQCdV-nv9WgSQPSLgHtpw">
+                                <span class="menu-text">3. POZOSTAŁE KOSZTY BEZPOŚREDNIE (Op)</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                            <li >
+                    <a href="wniosek.php" class="menu-dropdown">
+                        <span class="menu-text">Wnioskodawca 2 </span>
+                        <i class="menu-expand"></i>
+                    </a>
+
+
+                    <ul class="submenu">
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=1&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=4qln2b3wuPbmLin_Yli3FedHt8b7nWoSmyMRC_-v1SA">
+                                <span class="menu-text">1. WYNAGRODZENIA (W)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=2&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=4qln2b3wuPbmLin_Yli3FedHt8b7nWoSmyMRC_-v1SA">
+                                <span class="menu-text">2. PODWYKONAWSTWO (E)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=3&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=4qln2b3wuPbmLin_Yli3FedHt8b7nWoSmyMRC_-v1SA">
+                                <span class="menu-text">3. POZOSTAŁE KOSZTY BEZPOŚREDNIE (Op)</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                        <li >
+                <a href="wniosek.php?a=v&s=6&d=6&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">Budżet projektu podsumowanie</span>
+                </a>
+            </li>
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VII. WSKAŹNIKI </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=1&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">1. WSKAŹNIKI PRODUKTU </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=2&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">2. WSKAŹNIKI REZULTATU</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=3&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">
+                    <span class="menu-text">3. WSKAŹNIKI WPŁYWU</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li  >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VIII. OŚWIADCZENIA </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+
+                            <li >
+                    <a href="wniosek.php?a=v&s=8&d=1&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=pxz8x66Ir5nmHWXCP9ht9TzQCdV-nv9WgSQPSLgHtpw">
+                        <span class="menu-text"> Wnioskodawca 1 </span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=8&d=1&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=4qln2b3wuPbmLin_Yli3FedHt8b7nWoSmyMRC_-v1SA">
+                        <span class="menu-text"> Wnioskodawca 2 </span>
+                    </a>
+                </li>
+            
+
+
+        </ul>
+    </li>
+    <li  >
+        <a href="wniosek.php?a=v&s=9&d=1&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">IX. ZAŁĄCZNIKI </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=1&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=pxz8x66Ir5nmHWXCP9ht9TzQCdV-nv9WgSQPSLgHtpw">
+                        <span class="menu-text"> Wnioskodawca 1 </span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=1&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=4qln2b3wuPbmLin_Yli3FedHt8b7nWoSmyMRC_-v1SA">
+                        <span class="menu-text"> Wnioskodawca 2 </span>
+                    </a>
+                </li>
+            
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=3&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=pxz8x66Ir5nmHWXCP9ht9TzQCdV-nv9WgSQPSLgHtpw">
+                        <span class="menu-text"> Ewaluacja - Wnioskodawca 1</span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=3&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU&w=4qln2b3wuPbmLin_Yli3FedHt8b7nWoSmyMRC_-v1SA">
+                        <span class="menu-text"> Ewaluacja - Wnioskodawca 2</span>
+                    </a>
+                </li>
+                    </ul>
+    </li>
+             </ul>
+    <!-- /Sidebar Menu -->
+</div>
+<!-- /Sidebar --><div class="page-content">
+    <!-- sciezka -->
+    <div class="page-breadcrumbs">
+        <ul class="breadcrumb">
+            <li>
+                <i class="fa fa-home"></i>
+                <a href="index.php">Główna</a>
+            </li>
+            <li class="active">INFOSTRATEG VIII</li>
+                            <li class="active"> <a href="wniosek.php?a=v&s=1&d=1&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU">Wniosek</a></li>
+                    </ul>
+    </div>
+    <!-- /sciezka -->
+    <!-- Page Head-->
+    <div class="page-header position-relative">
+        <div class="header-title">
+            <h1>
+                Wniosek o dofinansowanie
+            </h1>
+
+        </div>
+        <span style="padding-left: 20px">
+            <a href="pdf-ajax.php?e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU"  class="btn btn-default btn-xs" target="_blank" ><i class="fa fa-save"></i> generuj pdf</a>
+
+            <a href="wniosek_wydruk.php?a=w&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> wydruk</a>
+            <a href="ewaluacja_wydruk.php?a=w&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> wydruk ankiety ewaluacyjnej</a>                            <a href="wniosek.php?a=analiza_finansowa&e=_d1QtLzpYs5vcGnwF1RTYFrrWYhE93BhiVixCWSDKgU" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> sytuacja finansowa</a>
+                                                
+
+        </span>
+        <!--Head Button-->
+        <div class="header-buttons">
+
+            <a class="sidebar-toggler" href="#">
+                <i class="fa fa-arrows-h"></i>
+            </a>
+
+            <a class="fullscreen" id="fullscreen-toggler" href="#">
+                <i class="glyphicon glyphicon-fullscreen"></i>
+            </a>
+        </div>
+        <!--/Head Button-->
+    </div>
+    <!-- /Page Head -->
+
+    <div class="page-body">
+        <div id="pdf_loading" style="display: none;" class="alert alert-info">
+        </div>
+        
+                
+                                        
+                                                        
+                                                
+                                        
+                         <div class="widget">
+    <div class="widget-header bordered-bottom bordered-palegreen bg-purple">
+        <span class="widget-caption">3.	Kadra zarządzająca projektem </span>
+                    </div>
+    <div class="widget-body">
+        <div>
+
+            <div class="form-title">
+                Kierownik zarządzający projektem
+            </div>
+            <div id="kadra_kier">
+                                    <div class="well bordered-bottom bordered-top bordered-palegreen" id="nowa_kier_139237">
+                        <div  id="sub_139237">
+                            <div  id="nowosc_en_e">
+                                <br>
+                                <div class="row">
+                                    <div class="col-md-2">
+                                        <label>Imię</label>
+                                        <div class="well well-sm well-wn">Patryk</div>
+                                    </div>
+                                    <div class="col-md-2">
+                                        <label>Nazwisko</label>
+                                        <div class="well well-sm well-wn">Pijanowski</div>
+                                    </div>
+                                    <div class="col-md-2">
+                                        <label>Wykształcenie</label>
+                                        <div class="well well-sm well-wn">średnie</div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label>Tytuł naukowy/stopień naukowy (jeśli dotyczy)</label>
+                                        <div class="well well-sm well-wn"></div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <label>Adres e-mail</label>
+                                        <div class="well well-sm well-wn">p.pijanowski@mysite.ai</div>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <label>Nr telefonu</label>
+                                        <div class="well well-sm well-wn">+48797743390</div>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Doświadczenie zawodowe </label>
+                                    <div class="well well-sm well-wn">Patryk Pijanowski jest laureatem Forbes 30 Under 30 oraz menedżerem i twórcą produktów technologicznych opartych o AI i zaawansowaną analitykę danych, projektowanych pod wdrożenia produkcyjne. Koncentruje się na rozwiązaniach dla HO-GA-TUR oraz na systemach predykcyjno-decyzyjnych wykorzystywanych w skali publicznej.
+
+(1) od 2020 &ndash; Nebucode Sp. z o.o. (Prezes / lider produktu i B+R)  
+Zarządza firmą oraz realizacją projektów technologicznych dla klientów międzynarodowych (m.in. Sixt, IKEA, Cisco) oraz prowadzi prace B+R. W Nebucode realizowany jest projekt WaterSense (watermap.pl) finansowany przez NCBR w programie HYDROSTRATEG (2024&ndash;2027): budżet konsorcjum 25 085 394,93 zł, dofinansowanie 22 178 017,24 zł.
+
+(2) od 2022 &ndash; Jetlabs Sp. z o.o. (pomysłodawca, lider techniczny/architekt)  
+Inicjator i współtwórca mysite.ai oraz lider techniczny odpowiedzialny za architekturę i jakość wytwarzania. Jetlabs posiada doświadczenie w realizacji i rozliczaniu projektów B+R oraz wdrożeniowych finansowanych ze środków publicznych, w tym m.in.: Ścieżka SMART (FENG.01.01-IP.02-3704/23; FENG.01.01-IP.02-1098/24), Bridge Alpha oraz Platformy startowe (FEPW.01.01-IP.01-0175/23).
+
+Wybrane osiągnięcia i wyróżnienia: Forbes 30 Under 30; CEO Roku &ndash; Diamenty Innowacji 2022 (Executive Club); stypendium SOFIA 2022; wygrana &bdquo;Kopalnia Start-upów&rdquo; 2021 (100 tys. zł); finalista Mentors4Teens 2017.
+
+Publikacje/wywiady:
+&bull; https://pytanienasniadanie.tvp.pl/89498353/amerykanski-sen-mlodego-polaka-stworzyc-biznes-wart-miliony
+&bull; https://biznes.pap.pl/wiadomosci/firmy/polski-startup-mysiteai-pozyskal-925-mln-zl-w-rundzie-pre-seed-prowadzonej-przez
+&bull; https://www.parp.gov.pl/component/content/article/89420:historie-sukcesu-ai-zamiast-freelancera-jak-mysite-ai-przyspiesza-cyfryzacje-malych-firm
+&bull; https://www.forbes.pl/lista-30-przed-30-forbesa-zdolni-ambitni-odwazni-mlodzi-zmieniaja-swiat/mdnhtlg</div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Osiągnięcia w zakresie praw własności przemysłowej
+                                    </label>
+                                    <div class="well well-sm well-wn">n/d</div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Wymiar zaangażowania w projekcie </label>
+                                    <div class="well well-sm well-wn">100% etatu - przez cały okres realizacji projektu, umowa zlecenie</div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Czy jest pracownikiem Wnioskodawcy/Lidera Konsorcjum/ Konsorcjanta?</label>
+                                    <div class="well well-sm well-wn">Tak</div>
+                                </div>
+                                                                                                    <div class="form-group">
+                                        <label>Nazwa Wnioskodawcy/Lidera konsorcjum/Konsorcjanta</label>
+                                        <div class="well well-sm well-wn">Wnioskodawca 1</div>
+                                    </div>
+                                                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Wykaz realizowanych projektów </label>
+                        </div>
+                        <table class="table table-bordered table-hover">
+                            <thead>
+                            <tr>
+                                <th class="col-md-2 bg-success white">Tytuł projektu</th>
+                                <th class="col-md-1 bg-success white">Budżet (PLN)</th>
+                                <th class="col-md-2 bg-success white">Źródło finansowania</th>
+                                <th class="col-md-2 bg-success white">Okres realizacji </th>
+                                <th class="col-md-1 bg-success white">Projekt realizowany w ramach konsorcjum? </th>
+                                <th class="col-md-2 bg-success white">Rola w projekcie </th>
+                                <th class="col-md-2 bg-success white">Główne efekty projektu </th>
+                            </tr>
+                            </thead>
+                            <tbody id="doswiadczenie_zawodowe_139237">
+                                                                                                <tr id="nowedosw_90891">
+                                        <td>Autonomiczny system Internetu Rzeczy (IoT) do monitorowania jakości wody i wsparcia operacyjnego w identyfikacji zagrożeń (https://watermap.pl/) (HYDROSTRATEG-II/0007/2023)</td>
+                                        <td>25085394.93</td>
+                                        <td>NCBR - HYDROSTRATEG-II</td>
+                                        <td>2024 <br>2027</td>
+                                        <td>TAK</td>
+                                        <td>Kierownik ds. inżynierii oprogramowania</td>
+                                        <td>Celem projektu jest opracowanie i wprowadzenie na rynek innowacyjnego, dostosowanego do warunków środowiska rzecznego, autonomicznego systemu Internetu Rzeczy (IoT) do monitorowania jakości wody i operacyjnego wsparcia identyfikacji zagrożeń, działającego w trybie ciągłym.</td>
+                                    </tr>
+                                                                    <tr id="nowedosw_90893">
+                                        <td>Codejetapp &ndash; platforma automatyzacji dla MŚP (FEPW.01.01-IP.01-0175/23)</td>
+                                        <td>669639.75</td>
+                                        <td>PARP &ndash; Fundusze Europejskie dla Polski Wschodniej 2021&ndash;2027 (Platformy startowe)</td>
+                                        <td>2024 <br>2025</td>
+                                        <td>NIE</td>
+                                        <td>Kierownik zarządzający</td>
+                                        <td>Platforma SaaS no-code ukierunkowana na MŚP do szybkiej digitalizacji i automatyzacji procesów: generowanie stron i aplikacji, modułowa logika &bdquo;puzzle&rdquo;, eksport kodu, szybkie wdrożenia bez zasobów IT</td>
+                                    </tr>
+                                                                    <tr id="nowedosw_90895">
+                                        <td>Codejet Smart Builder &ndash; automatyzacja tworzenia narzędzi cyfrowych dla MŚP (FENG.01.01-IP.02-3704/23)</td>
+                                        <td>2122600</td>
+                                        <td>PARP &ndash; FENG (Ścieżka SMART)</td>
+                                        <td>2024 <br>2025</td>
+                                        <td>NIE</td>
+                                        <td>Kierownik zarządzający modułem</td>
+                                        <td>Technologia generowania aplikacji web/mobile i stron dla MŚP z naciskiem na automatyzację (marketing/obsługa klienta/rezerwacje/oferty) możliwość pobrania kodu źródłowego i dalszego rozwoju</td>
+                                    </tr>
+                                                                    <tr id="nowedosw_90897">
+                                        <td>Codejet Content Agent (CCA) &ndash; Ścieżka SMART (FENG.01.01-IP.02-1098/24)</td>
+                                        <td>4358550</td>
+                                        <td>PARP &ndash; FENG (Ścieżka SMART)</td>
+                                        <td>2025 <br>2026</td>
+                                        <td>NIE</td>
+                                        <td>Kierownik zarządzający modułem</td>
+                                        <td>Agentic AI do automatycznego generowania i zarządzania treścią/wyglądem stron (CMS) oraz personalizacji pod grupy docelowe; automatyzacja utrzymania i optymalizacji treści</td>
+                                    </tr>
+                                                                    <tr id="nowedosw_90899">
+                                        <td>Nrzędzie do budowania automatyzacji dla MŚP (modułowy builder + automatyczne stylowanie UI)</td>
+                                        <td>1100000</td>
+                                        <td>NCBR - Bridge Alpha</td>
+                                        <td>2023 <br>2024</td>
+                                        <td>NIE</td>
+                                        <td>Kierownik zarządzający</td>
+                                        <td>Opracowanie prototypu narzędzia umożliwiającego MŚP budowanie automatyzacji i prostych rozwiązań cyfrowych w modelu modułowym. Kluczowym elementem B+R była technologia automatycznego generowania stylów i CSS dla komponentów UI na podstawie przykładów (referencji), co standaryzowało wygląd, skracało czas wdrożeń i ułatwiało dostarczanie spójnych interfejsów bez angażowania zasobów front-end</td>
+                                    </tr>
+                                                                    <tr id="nowedosw_90901">
+                                        <td>lendidea.com - bezpieczny marketplace dla krótkoterminowych inwestycji online (POPW.01.01.02-20-0047/21)</td>
+                                        <td>1252499.2</td>
+                                        <td>PARP &ndash; Program Operacyjny Polska Wschodnia</td>
+                                        <td>2021 <br>2022</td>
+                                        <td>NIE</td>
+                                        <td>Kierownik zespołu programistów</td>
+                                        <td>Opracowano platformę dla bezpiecznych inwestycji online zabezpieczonych na nieruchomościach - Lendidea.com (nowoczesny marketplace dla osób poszukujących kapitału i inwestorów zainteresowanych bezpiecznymi formami lokowania kapitału). Stworzono infrastrukturę na blockchain, zgody dla KNF itd.</td>
+                                    </tr>
+                                                                                        </tbody>
+                        </table>
+                    </div>
+                            </div>
+
+            <div class="form-title">
+                Kluczowy personel zarządzający projektem (jeśli dotyczy)
+            </div>
+            <div id="kadra_dysp">
+                                    <div class="well bordered-bottom bordered-top bordered-palegreen" id="nowa_139239">
+                        <div  id="sub_139239">
+                            <div class="form-group" id="nowosc_en_e">
+                                <div class="row">
+                                    <div class="col-md-2">
+                                        <label>Imię</label>
+                                        <div class="well well-sm well-wn">Mateusz</div>
+                                    </div>
+                                    <div class="col-md-2">
+                                        <label>Nazwisko</label>
+                                        <div class="well well-sm well-wn">Rafał</div>
+                                    </div>
+                                    <div class="col-md-2">
+                                        <label>Wykształcenie</label>
+                                        <div class="well well-sm well-wn">wyższe</div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-5">
+                                        <label>Tytuł naukowy/stopień naukowy (jeśli dotyczy)</label>
+                                        <div class="well well-sm well-wn">mgr.</div>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label>Doświadczenie zawodowe
+                                    </label>
+                                    <div class="well well-sm well-wn">Mateusz Rafał jest menedżerem i Product Ownerem łączącym kompetencje prawno-regulacyjne, ekonomiczne oraz produktowe, szczególnie w projektach data/AI realizowanych w środowisku instytucjonalnym i rynkach regulowanych. Magister prawa (Uniwersytet Warszawski), doktorat w toku (SGH &ndash; ekonomia) oraz MBA Candidate (Universidad Europea, Madrid &ndash; w toku).<br />
+<br />
+(1) 12.2021&ndash;02.2024 &ndash; Ministerstwo Edukacji i Nauki (Zastępca Dyrektora; następnie Dyrektor)  <br />
+Funkcje kierownicze w obszarze transformacji cyfrowej w skali krajowej: zarządzanie interesariuszami, nadzór merytoryczny i organizacyjny, standardy wdrożeniowe i raportowanie oraz współpraca z partnerami technologicznymi i międzynarodowymi, w tym budowa ram dla wykorzystania AI.<br />
+<br />
+(2) 07.2020&ndash;05.2022 &ndash; 300GOSPODARKA (Business Development Manager)  <br />
+Rozwój współpracy i partnerstw oraz praca z interesariuszami po stronie instytucji i biznesu; wsparcie działań analitycznych i komunikacyjnych.<br />
+<br />
+(3) 07.2018&ndash;10.2018 &ndash; RBS (Analyst)  <br />
+Prace analityczne i raportowe, przygotowanie opracowań wspierających procesy decyzyjne.<br />
+<br />
+(4) 01.2018&ndash;07.2018 &ndash; Instytut Nauk Prawnych Polskiej Akademii Nauk (Project Specialist)  <br />
+Wsparcie projektów badawczych i regulacyjnych: praca na materiałach źródłowych, analizy i opracowania.<br />
+<br />
+(5) 09.2014&ndash;07.2015 &ndash; Wydawnictwo C.H.Beck (Specjalista ds. programu Legalis)  <br />
+Obsługa klientów i rozwój produktu: umawianie szkoleń, współpraca z redakcją w zakresie rozwoju programu, wsparcie wdrożeń po stronie użytkowników.<br />
+<br />
+Pozostałe doświadczenia (bez dat):<br />
+(1) Tussis (CEO / lider produktu i B+R; CoughAPP)  <br />
+(2) Badania ruchu turystycznego dla Ministerstwa Sportu i Turystyki (MSiT) <br />
+(3) KPRM &ndash; członek zespołu eksperckiego  <br />
+(4) Członek Rady Nowych Technologii i Cyfryzacji przy Prezydencie RP  </div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Osiągnięcia w zakresie praw własności przemysłowej (jeśli dotyczy)
+                                    </label>
+                                    <div class="well well-sm well-wn"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Rola w projekcie
+                                    </label>
+                                    <div class="well well-sm well-wn">Koordynator (JETLABS) - ds. realizacji projektu (product owner)</div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label>Wymiar zaangażowania w projekcie </label>
+                                    <div class="well well-sm well-wn">84h miesięcznie, 0.5 FTE - przez cały okres realizacji projektu, umowa zlecenie</div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Czy jest pracownikiem Wnioskodawcy/Lidera Konsorcjum/ Konsorcjanta?</label>
+                                    <div class="well well-sm well-wn">Nie</div>
+                                </div>
+                                                                    <div class="form-group">
+                                        <label>Oświadczam, że została zawarta umowa warunkowa o współpracy   </label>
+                                        <div class="well well-sm well-wn">Tak</div>
+                                    </div>
+                                                                                                    <div class="form-group">
+                                        <label>Nazwa Wnioskodawcy/Lidera konsorcjum/Konsorcjanta </label>
+                                        <div class="well well-sm well-wn">Wnioskodawca 1</div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </div>
+                                    <div class="well bordered-bottom bordered-top bordered-palegreen" id="nowa_139241">
+                        <div  id="sub_139241">
+                            <div class="form-group" id="nowosc_en_e">
+                                <div class="row">
+                                    <div class="col-md-2">
+                                        <label>Imię</label>
+                                        <div class="well well-sm well-wn">Antoni</div>
+                                    </div>
+                                    <div class="col-md-2">
+                                        <label>Nazwisko</label>
+                                        <div class="well well-sm well-wn">Rytel</div>
+                                    </div>
+                                    <div class="col-md-2">
+                                        <label>Wykształcenie</label>
+                                        <div class="well well-sm well-wn">wyższe</div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-5">
+                                        <label>Tytuł naukowy/stopień naukowy (jeśli dotyczy)</label>
+                                        <div class="well well-sm well-wn">mgr.</div>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label>Doświadczenie zawodowe
+                                    </label>
+                                    <div class="well well-sm well-wn">Antoni Rytel jest ekspertem technologicznym z wieloletnim doświadczeniem w projektowaniu i wdrażaniu zaawansowanych systemów informatycznych, w szczególności w obszarach zdrowia, edukacji oraz sztucznej inteligencji. Jest informatykiem i ekonomistą oraz alumnem kierunku Computer Science na Uniwersytecie Stanforda. W środowisku akademickim Stanforda realizował prace badawczo-rozwojowe, w tym projekty we współpracy z organizacjami takimi jak NASA, Google oraz Hoover Institution. <br />
+<br />
+(1) Stanford University &ndash; alumn / badacz  <br />
+Udział w projektach B+R oraz opracowaniach na styku AI, danych i wdrożeń, w środowisku międzynarodowym, z naciskiem na praktyczne zastosowania technologii.<br />
+<br />
+(2) administracja publiczna &ndash; KPRM / GovTech Polska; MEiN  <br />
+Przez wiele lat pełnił funkcję Zastępcy Dyrektora programu GovTech Polska w Kancelarii Prezesa Rady Ministrów (pion cyfryzacja), a następnie Pełnomocnika Ministra Edukacji i Nauki ds. Transformacji Cyfrowej. Nadzorował projekty cyfryzacyjne o łącznej wartości ok. 1 mld USD oraz kluczowe e-usługi o skali dziesiątek milionów użytkowników. Prowadzone inicjatywy zdobywały międzynarodowe nagrody (m.in. United Nations Public Service Award, World Summit on Information Society Prize) oraz obejmowały projekty współfinansowane ze środków UE.<br />
+<br />
+(3) doradztwo strategiczne / polityki publiczne / sektor prywatny  <br />
+Autor raportów naukowych oraz dokumentów strategicznych z obszaru AI, prawa i edukacji. Doświadczenie zdobywał również w instytucjach finansowych i firmach technologicznych, a także jako stypendysta w Kongresie Stanów Zjednoczonych.<br />
+<br />
+(4) funkcje eksperckie i wyróżnienia  <br />
+Zastępca Przewodniczącego Rady Nowych Technologii i Cyfryzacji przy Prezydencie Rzeczypospolitej Polskiej. Kawaler medalu &bdquo;Zasłużony dla Nauki Polskiej &ndash; Sapientia et Veritas&rdquo; oraz laureat nagród branżowych.</div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Osiągnięcia w zakresie praw własności przemysłowej (jeśli dotyczy)
+                                    </label>
+                                    <div class="well well-sm well-wn"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Rola w projekcie
+                                    </label>
+                                    <div class="well well-sm well-wn">Koordynator (JETLABS) - ds. zarządzania ładem danych (data governance)</div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label>Wymiar zaangażowania w projekcie </label>
+                                    <div class="well well-sm well-wn">84h miesięcznie, 0.5 FTE - przez cały okres realizacji projektu, umowa zlecenie</div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Czy jest pracownikiem Wnioskodawcy/Lidera Konsorcjum/ Konsorcjanta?</label>
+                                    <div class="well well-sm well-wn">Nie</div>
+                                </div>
+                                                                    <div class="form-group">
+                                        <label>Oświadczam, że została zawarta umowa warunkowa o współpracy   </label>
+                                        <div class="well well-sm well-wn">Tak</div>
+                                    </div>
+                                                                                                    <div class="form-group">
+                                        <label>Nazwa Wnioskodawcy/Lidera konsorcjum/Konsorcjanta </label>
+                                        <div class="well well-sm well-wn">Wnioskodawca 1</div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </div>
+                                    <div class="well bordered-bottom bordered-top bordered-palegreen" id="nowa_139257">
+                        <div  id="sub_139257">
+                            <div class="form-group" id="nowosc_en_e">
+                                <div class="row">
+                                    <div class="col-md-2">
+                                        <label>Imię</label>
+                                        <div class="well well-sm well-wn">Dayana</div>
+                                    </div>
+                                    <div class="col-md-2">
+                                        <label>Nazwisko</label>
+                                        <div class="well well-sm well-wn">N&aacute;poles Grabek</div>
+                                    </div>
+                                    <div class="col-md-2">
+                                        <label>Wykształcenie</label>
+                                        <div class="well well-sm well-wn">wyższe</div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-5">
+                                        <label>Tytuł naukowy/stopień naukowy (jeśli dotyczy)</label>
+                                        <div class="well well-sm well-wn">mgr.</div>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label>Doświadczenie zawodowe
+                                    </label>
+                                    <div class="well well-sm well-wn">Dayana N&aacute;poles Grabek jest doświadczoną menedżerką realizacji projektów współfinansowanych ze środków UE oraz projektów B+R, specjalizującą się w prowadzeniu przedsięwzięć w reżimie harmonogramu, budżetu i zgodności. Posiada praktykę zarządczą w koordynacji interesariuszy (także w konsorcjach), organizacji pracy i obiegu dokumentów, nadzorze nad postępem oraz przygotowaniu raportowania i rozliczeń &ndash; w pełnym cyklu życia projektu: od etapu wniosku, przez realizację, po zamknięcie.<br />
+<br />
+Wykształcenie:<br />
+Magister prawa (Europejska Wyższa Szkoła Prawa i Administracji w Warszawie) oraz studia podyplomowe SGH w obszarze europejskich stosunków finansowo-ekonomiczno-prawnych; autorka pracy badawczej dot. metodologii zarządzania projektem dofinansowanym z Funduszy Europejskich.<br />
+<br />
+Doświadczenie zawodowe (wybrane):<br />
+(1) 07.2021&ndash;obecnie &ndash; Szkoła Główna Gospodarstwa Wiejskiego w Warszawie  <br />
+Zarządzanie realizacją i rozliczaniem projektów, w tym koordynacja obiegu dokumentów i uzgodnień w konsorcjach, przygotowanie analiz i materiałów projektowych, praca na wytycznych/regulaminach programów oraz wsparcie procesów oceny/negocjacji/odwołań.<br />
+(2) 04.2019&ndash;07.2021 &ndash; C&amp;K Kancelaria Doradztwa Gospodarczego  <br />
+Prowadzenie i rozliczanie projektów (POIR/RPO), w tym informatyzacja i projekty wdrożeniowe.<br />
+(3) 09.2008&ndash;07.2010 &ndash; Ośrodek Przetwarzania Informacji  <br />
+Kontrola projektów PO IG &ndash; weryfikacja zgodności i ryzyk.<br />
+<br />
+Kompetencje:<br />
+PRINCE2 Foundation, AgilePM&reg; oraz szkolenia dot. przygotowania i rozliczania projektów 2021&ndash;2027 (w tym Ścieżka SMART/FENG).</div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Osiągnięcia w zakresie praw własności przemysłowej (jeśli dotyczy)
+                                    </label>
+                                    <div class="well well-sm well-wn"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Rola w projekcie
+                                    </label>
+                                    <div class="well well-sm well-wn">Koordynator (SGGW) - ds. realizacji projektu (product owner)<br />
+</div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label>Wymiar zaangażowania w projekcie </label>
+                                    <div class="well well-sm well-wn">84h miesięcznie, 0.5 FTE - przez cały okres realizacji projektu, umowa zlecenie</div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Czy jest pracownikiem Wnioskodawcy/Lidera Konsorcjum/ Konsorcjanta?</label>
+                                    <div class="well well-sm well-wn">Tak</div>
+                                </div>
+                                                                                                    <div class="form-group">
+                                        <label>Nazwa Wnioskodawcy/Lidera konsorcjum/Konsorcjanta </label>
+                                        <div class="well well-sm well-wn">Wnioskodawca 2</div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </div>
+                            </div>
+
+        </div>
+    </div>
+</div>                                                        
+                                                
+                        
+        
+                                
+                    
+    </div>
+
+</div>
+<!-- footer --->
+</div>
+<!-- /kontener treci -->
+<!-- glowny kontner -->
+</div>
+
+<script src="../assets/js/jquery-3.6.0.min.js?1770999189"></script>
+<script src="../assets/js/jquery-migrate-3.3.2.min.js?1770999189"></script>
+<script src="../assets/js/bootstrap.min.js?1770999189"></script>
+<script src="../assets/js/slimscroll/jquery.slimscroll.min.js?1770999189"></script>
+<script src="../assets/js/szafirsdk-module.js?1770999189"></script>
+
+<script src="../assets/js/beyond.js?1770999189"></script>
+<script src="../assets/js/logoutonclose.js?1770999189"></script>
+<script src="../assets/js/sessionUpdater.js?1770999189"></script>
+<script src="../assets/js/jquery.cookie.js?1770999189"></script>
+<script type="text/javascript" src="../assets/js/wcag.js?1770999189"></script>
+
+
+
+
+<script src="assets/js/ncbr.js"></script>
+<script>
+
+    $(document).ready(function () {
+
+        $("#odswiezAlokacje").click(function () {
+            $.getJSON('wniosek_ajax.php?a=get_uzyta_alokacja&id=1099', function (data) {
+                if(data.alokacja.length){
+                    $('#uzytaAlokacja').html(data.alokacja);
+                    $('#limitAlokacji').html(data.procent_limitu);
+                    $('#czasNaZlozenie').html(data.czas_do_konca);
+                }
+            });
+        });
+    });
+</script>
+</div>
+</div>
+ <div class="modal fade bs-example-modal-sm"
+     tabindex="-1"
+     role="dialog"
+     aria-labelledby="mySmallModalLabel"
+     aria-hidden="true"
+     id="session-destroyed-modal">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+
+            <div class="modal-header bordered-blue">
+                <h4 class="modal-title" id="mySmallModalLabel">Sesja</h4>
+            </div>
+            <div class="modal-body">
+                <p>
+                    Twoja sesja wygasła.</br>
+                    Zaloguj się ponownie.                </p>
+            </div>
+            <div class="modal-footer">
+                <a href="/login.php" class="btn btn-success">Ok</a>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div> <div class="modal fade bs-example-modal-sm"
+     tabindex="-1"
+     role="dialog"
+     aria-labelledby="mySmallModalLabel"
+     aria-hidden="true"
+     id="session-timeout-modal">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+
+            <div class="modal-header bordered-blue">
+                <h4 class="modal-title" id="mySmallModalLabel">Sesja</h4>
+            </div>
+            <div class="modal-body">
+                <p>
+                    Twoja sesja wygaśnie.<br>
+                    Niezapisane dane zostaną utracone.                </p>
+            </div>
+            <div class="modal-footer">
+                <a href="/logout.php" class="btn btn-success">Wyloguj</a>
+                <button type="button" class="btn btn-info" data-dismiss="modal">OK</button>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div>
+ <script type="text/javascript">
+  $('#session-counter').hide();
+  let documentTitle = document.title;
+    var sessionUpdater = new sessionUpdater('applicant');
+  sessionUpdater
+          .onInit(function() {
+           $('#session-counter').css('display', 'inline-block');
+           console.log('init called');
+          })
+          .onSessionDestroy(function() {
+           $('#session-timeout-modal').modal('hide');
+           $('#session-destroyed-modal').modal({
+            keyboard: false,
+            backdrop: 'static'
+           });
+          })
+          .onCountDown(function(updater) {
+           let counter = $('#session-counter-time');
+           let min = Math.floor(parseInt(updater.sessionLifeTime) / 60);
+           let sec = parseInt(updater.sessionLifeTime) % 60;
+           let text = min + ':' + (sec < 10 ? '0' : '') + sec;
+           counter.text(text);
+           if (min >= 1) {
+            counter.css('color', 'white');
+            document.title = documentTitle;
+           } else {
+            counter.css('color', 'red');
+            counter.css('font-size', '17px');
+            document.title = text;
+            $('#session-timeout-modal').modal({
+             keyboard: false,
+             backdrop: 'static'
+            });
+           }
+
+          })
+          .listen();
+   </script>
+<footer class="footer bg-white padding-10" style="position: relative; bottom: 0; width: 100%">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Przydatne linki</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <a href="dokumenty/Instrukcja_uzytkownika_systemuLSI_2025.pdf" target="_blank">
+                            Instrukcja użytkownika
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Regulamin_Uzytkownika_Systemu_LSI_w_NCBR.pdf?20250124" target="_blank">
+                            Regulamin użytkownika
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Deklaracja_dostepnosci_serwisu_LSI1.pdf" target="_blank">
+                            Deklaracja dostępności
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Polityka_cookies_LSI1_2025.pdf" target="_blank">
+                            Polityka cookies
+                        </a>
+                    </li>
+                </ul>
+                <div class="row social-icons text-center">
+                    <div class="col-xs-2">
+                        <a href="https://x.com/NCBR_pl" target="_blank" aria-label="Platforma X" title="Platforma X">
+                            <img src="img/social-media/twitter-24x24.svg" alt="Platforma X">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://www.linkedin.com/company/ncbr" target="_blank" aria-label="LinkedIn" title="LinkedIn">
+                            <img src="img/social-media/linkedin-24x24.svg" alt="LinkedIn">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://facebook.com/NCBiR" target="_blank" aria-label="Facebook" title="Facebook">
+                            <img src="img/social-media/facebook-24x24.svg" alt="Facebook">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://www.youtube.com/channel/UCSwYM51VWLABKpUooM-enMg" target="_blank" aria-label="Youtube" title="Youtube">
+                            <img src="img/social-media/youtube-24x24.svg" alt="Youtube">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Punkt Kontaktowy</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <i class="fa fa-envelope-o"></i>
+                        <a href="mailto:info@ncbr.gov.pl">info@ncbr.gov.pl</a>
+                    </li>
+                    <li>
+                        <i class="fa fa-phone"></i>
+                        <a href="tel:+48 22 39 07 170">
+                            +48 22 39 07 170
+                        </a>
+                    </li>
+                    <li>
+                        <i class="fa fa-phone"></i>
+                        <a href="tel:+48 22 39 07 191">
+                            +48 22 39 07 191
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Obsługa generatora</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <i class="fa fa-envelope-o"></i>
+                        <a href="mailto:generator@ncbr.gov.pl">generator@ncbr.gov.pl</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <img src="img/ncbr_logo_nowe.png" alt="NCBR" class="img-responsive margin-top-10">
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const sideMenu = document.querySelector('.page-sidebar');
+    if (sideMenu) {
+        const footerRow = document.querySelector('footer');
+
+        function updateFooterWidth() {
+            const menuW = sideMenu.offsetWidth;
+            if (menuW > 0) {
+                footerRow.style.marginLeft = menuW + 'px';
+                footerRow.style.width = `calc(100% - ${ menuW }px)`;
+            } else {
+                footerRow.style.marginLeft = '0';
+                footerRow.style.width = '100%';
+            }
+        }
+
+        const ro = new ResizeObserver(updateFooterWidth);
+        ro.observe(sideMenu);
+
+        updateFooterWidth();
+    }
+</script>
+
+<a href="/botdeception.html" style='display:none'>login</a></body>
+</html>

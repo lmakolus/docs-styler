@@ -1,0 +1,888 @@
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Generator Wniosków o Dofinansowanie NCBR</title>
+    <base href="https://lsi.ncbr.gov.pl/">
+    <!--[if lte IE 9]>
+    <script type="text/javascript">
+        window.location = "ie.html";
+    </script>
+    <![endif]-->
+    <meta name="description" content="Generator Wniosków o Dofinansowanie NCBR" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="author" content="Lamers.pl Maciej Strzałkowski " />
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+
+    <!--Style-->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="assets/css/font-awesome.min.css" rel="stylesheet" />
+
+    <!--design style-->
+    <link id="beyond-link" href="assets/css/beyond.min.css" rel="stylesheet" />
+    <link href="assets/css/typicons.min.css" rel="stylesheet" />
+    <link href="assets/css/animate.min.css" rel="stylesheet" />
+    <link id="skin-link" href="assets/css/skins/green.css" rel="stylesheet" type="text/css" />
+
+
+    <script src="assets/js/skins.min.js"></script>
+    <link href="assets/css/normal.css?1770999189" rel="stylesheet" />
+    <link href="assets/css/normal_font.css?1770999189" class="fonts_style" rel="stylesheet" />
+    <link href="assets/css/ncbr.css?1770999189" rel="stylesheet" />
+    <link href="assets/css/szafirsdk-styles.css?1770999189" rel="stylesheet" />
+    <link href="assets/js/toastr/toastr.min.css" rel="stylesheet" />
+
+    <noscript><meta http-equiv="refresh" content="0; url=nojs.html"></noscript>
+    <noscript> <style type="text/css"> .navbar { display:none; } .main-container  { display:none; } </style> <div class="noscriptmsg">Aby korzystać z serwisu musisz mieć włączoną w przeglądarce obsługę skryptów javascript.</div> </noscript>
+
+</head>
+
+<body data-szafirsdk-ready="yes">
+<!-- ładowanie -->
+<div class="loading-container">
+    <div class="loader"></div>
+</div>
+<!--  /ładowanie -->
+
+<div id="informacje-kotwica_gora_strony"></div>
+<div id="uwagi-kotwica_gora_strony"></div>
+<div id="zalaczniki-kotwica_gora_strony"></div>
+<div id="umowa-kotwica_gora_strony"></div>
+<div id="korespondencja-kotwica_gora_strony"></div>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="navbar-inner">
+        <div class="navbar-container">
+            <!-- logo -->
+            <div class="navbar-header pull-left">
+                <a href="/" class="navbar-brand">
+                    <small>
+                        <img src="img/logo.png?1" alt="" />
+                    </small>
+                </a>
+            </div>
+            <!-- /logo -->
+            <!-- Sidebar Collapse -->
+            <div class="sidebar-collapse" id="sidebar-collapse">
+                <i class="collapse-icon fa fa-bars"></i>
+            </div>
+            <div class="header-flex">
+                <!-- /Sidebar Collapse -->
+                <!-- konto --->
+                <div class="navbar-header pull-right">
+                    <div class="navbar-account">
+                        <ul class="account-area">
+                            <li>
+                                <a class="login-area dropdown-toggle" data-toggle="dropdown">
+                                    <div class="avatar" title="">
+                                    </div>
+                                    <section>
+                                        <h2><span class="profile"><span>JETLABS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ</span></span></h2>
+                                    </section>
+                                </a>
+                                <!--konto Dropdown-->
+                                <ul class="pull-right dropdown-menu dropdown-arrow dropdown-login-area">
+                                    <li class="username"><a>Instytucja</a></li>
+                                    <li class="email"><a>p.pijanowski@mysite.ai</a></li>
+
+                                    <li class="edit">
+                                        <a href="profil.php" class="pull-right">Ustawienia</a>
+                                    </li>
+
+                                    <li class="dropdown-footer">
+                                        <a href="logout.php">
+                                            Wyloguj                                        </a>
+                                    </li>
+                                </ul>
+                                <!--/konto  Dropdown-->
+                            </li>
+                            <!-- / -->
+
+                        </ul>
+                    </div>
+                </div>
+                <!-- /konto -->
+            </div>
+            <div class="navbar-header-text ">
+                <span>Generator Wniosków o Dofinansowanie</span>
+                <p id="session-counter">Do końca sesji: <span id="session-counter-time">15 min</span> </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- /Navbar -->
+<!-- głowny kontener -->
+<div class="main-container container-fluid">
+    <!-- kontener tresci -->
+    <div class="page-container page-container-min-height">
+<!-- Sidebar -->
+<div class="page-sidebar page-sidebar-wide" id="sidebar">
+    <!-- naglowek menu-->
+    <div class="sidebar-header-wrapper page-sidebar-wide">
+        <div id="header_wcag">
+    <button class="btn btn-xs btn-orange"  id='contrast' onclick="setContrast('on')">wersja kontrastowa</button>
+    <button class="btn btn-xs btn-default" id="contrast_off" onclick="setContrast('off')">wersja standardowa</button>
+    <a class="btn btn-xs btn-default font_change normal_font" href="javascript:void(0);"  onclick="setFont('normal')"  title="zmniejsz rozmiar czcionki">A</a>
+    <a class="btn btn-xs btn-default font_change bigger_font" href="javascript:void(0);" onclick="setFont('bigger')" title="powiększ rozmiar czcionki">A+</a>
+    <a class="btn btn-xs btn-default font_change the_bigest_font" href="javascript:void(0);" onclick="setFont('biggest')" title="powiększ rozmiar czcionki">A++</a>
+</div>    </div>
+    <!-- /naglowek menu -->
+
+    <!-- Sidebar Menu -->
+     <ul class="nav sidebar-menu sidebar-wide">
+                 <!--panel-->
+                    <li style="margin-top: 13px;">
+                <a href="index.php">
+                    <i class="menu-icon glyphicon glyphicon-home"></i>
+                    <span class="menu-text"> Panel</span>
+                </a>
+            </li>
+                                  <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">I. PROJEKT </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=1&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">1. Podstawowe informacje o projekcie </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=2&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">2. Klasyfikacja projektu</span>
+                </a>
+            </li>
+
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=3&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">3. Okres realizacji projektu</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">II. Wnioskodawca </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+                            <li >
+                    <a href="wniosek.php?a=v&s=2&d=1&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=WV-FwOsezpt_hx51TTc8D3OFROyDj9QOHMn-fRh10wM">
+                        <span class="menu-text">Informacje o Wnioskodawcy 1</span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=2&d=1&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=oAuH9juwGchA0iqxwXVKKIOKDc1Owc7q-zZeKxUWSi8">
+                        <span class="menu-text">Informacje o Wnioskodawcy 2</span>
+                    </a>
+                </li>
+            
+
+
+        </ul>
+    </li>
+    <li class="active open">
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">III. CEL i UZASADNIENIE</span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=1&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">1. Cele i założenia projektu  </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=2&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">2. Innowacyjność rezultatów projektu</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=3&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">3. Korzyści z zastosowania wyników projektu w praktyce (wdrożenie wyników projektu)</span>
+                </a>
+            </li>
+            <li class="active">
+                <a href="wniosek.php?a=v&s=3&d=4&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">4. Prawa własności intelektualnej </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=5&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">5. Efekt dyfuzji (jeśli dotyczy)</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">IV. OPIS PRAC BAD.-ROZW.</span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=1&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">1. Metodologia realizacji projektu</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=2&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">2. Opis prac badawczo-rozwojowych</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=3&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">3. Ryzyka w projekcie</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=4&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">4. Harmonogram realizacji projektu (wykres Gantta)</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">V. ZDOLNOŚĆ WNIOSKO. </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">1. Doświadczenie Wnioskodawcy/Lidera konsorcjum/Konsorcjanta</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=1&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=WV-FwOsezpt_hx51TTc8D3OFROyDj9QOHMn-fRh10wM">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=1&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=oAuH9juwGchA0iqxwXVKKIOKDc1Owc7q-zZeKxUWSi8">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=2&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">2. Kadra naukowo-badawcza zaangażowana w projekt</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=3&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">3. Kadra zarządzająca projektem</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=4&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">4. Opis sposobu zarządzania projektem</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=5&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">5. Zasoby techniczne, WNiP</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">6. Podwykonawcy (jeśli dotyczy)</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=6&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=WV-FwOsezpt_hx51TTc8D3OFROyDj9QOHMn-fRh10wM">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=6&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=oAuH9juwGchA0iqxwXVKKIOKDc1Owc7q-zZeKxUWSi8">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">7. Analiza zdolności do finansowej realizacji projektu</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=7&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=WV-FwOsezpt_hx51TTc8D3OFROyDj9QOHMn-fRh10wM">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=7&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=oAuH9juwGchA0iqxwXVKKIOKDc1Owc7q-zZeKxUWSi8">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                    
+                </ul>
+            </li>
+
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">8. Etyka w zakresie sztucznej inteligencji</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=8&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=WV-FwOsezpt_hx51TTc8D3OFROyDj9QOHMn-fRh10wM">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=8&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=oAuH9juwGchA0iqxwXVKKIOKDc1Owc7q-zZeKxUWSi8">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=9&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">9. Wpływ projektu na realizację zasady równości szans</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=10&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">10. Wpływ projektu na realizację zasady zrównoważonego rozwoju</span>
+                </a>
+            </li>
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php?a=v&s=6&d=1&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VI. CZĘŚĆ FINANSOWA </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+                            <li >
+                    <a href="wniosek.php" class="menu-dropdown">
+                        <span class="menu-text">Wnioskodawca 1 </span>
+                        <i class="menu-expand"></i>
+                    </a>
+
+
+                    <ul class="submenu">
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=1&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=WV-FwOsezpt_hx51TTc8D3OFROyDj9QOHMn-fRh10wM">
+                                <span class="menu-text">1. WYNAGRODZENIA (W)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=2&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=WV-FwOsezpt_hx51TTc8D3OFROyDj9QOHMn-fRh10wM">
+                                <span class="menu-text">2. PODWYKONAWSTWO (E)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=3&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=WV-FwOsezpt_hx51TTc8D3OFROyDj9QOHMn-fRh10wM">
+                                <span class="menu-text">3. POZOSTAŁE KOSZTY BEZPOŚREDNIE (Op)</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                            <li >
+                    <a href="wniosek.php" class="menu-dropdown">
+                        <span class="menu-text">Wnioskodawca 2 </span>
+                        <i class="menu-expand"></i>
+                    </a>
+
+
+                    <ul class="submenu">
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=1&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=oAuH9juwGchA0iqxwXVKKIOKDc1Owc7q-zZeKxUWSi8">
+                                <span class="menu-text">1. WYNAGRODZENIA (W)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=2&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=oAuH9juwGchA0iqxwXVKKIOKDc1Owc7q-zZeKxUWSi8">
+                                <span class="menu-text">2. PODWYKONAWSTWO (E)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=3&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=oAuH9juwGchA0iqxwXVKKIOKDc1Owc7q-zZeKxUWSi8">
+                                <span class="menu-text">3. POZOSTAŁE KOSZTY BEZPOŚREDNIE (Op)</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                        <li >
+                <a href="wniosek.php?a=v&s=6&d=6&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">Budżet projektu podsumowanie</span>
+                </a>
+            </li>
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VII. WSKAŹNIKI </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=1&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">1. WSKAŹNIKI PRODUKTU </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=2&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">2. WSKAŹNIKI REZULTATU</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=3&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">
+                    <span class="menu-text">3. WSKAŹNIKI WPŁYWU</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li  >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VIII. OŚWIADCZENIA </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+
+                            <li >
+                    <a href="wniosek.php?a=v&s=8&d=1&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=WV-FwOsezpt_hx51TTc8D3OFROyDj9QOHMn-fRh10wM">
+                        <span class="menu-text"> Wnioskodawca 1 </span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=8&d=1&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=oAuH9juwGchA0iqxwXVKKIOKDc1Owc7q-zZeKxUWSi8">
+                        <span class="menu-text"> Wnioskodawca 2 </span>
+                    </a>
+                </li>
+            
+
+
+        </ul>
+    </li>
+    <li  >
+        <a href="wniosek.php?a=v&s=9&d=1&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">IX. ZAŁĄCZNIKI </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=1&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=WV-FwOsezpt_hx51TTc8D3OFROyDj9QOHMn-fRh10wM">
+                        <span class="menu-text"> Wnioskodawca 1 </span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=1&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=oAuH9juwGchA0iqxwXVKKIOKDc1Owc7q-zZeKxUWSi8">
+                        <span class="menu-text"> Wnioskodawca 2 </span>
+                    </a>
+                </li>
+            
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=3&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=WV-FwOsezpt_hx51TTc8D3OFROyDj9QOHMn-fRh10wM">
+                        <span class="menu-text"> Ewaluacja - Wnioskodawca 1</span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=3&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM&w=oAuH9juwGchA0iqxwXVKKIOKDc1Owc7q-zZeKxUWSi8">
+                        <span class="menu-text"> Ewaluacja - Wnioskodawca 2</span>
+                    </a>
+                </li>
+                    </ul>
+    </li>
+             </ul>
+    <!-- /Sidebar Menu -->
+</div>
+<!-- /Sidebar --><div class="page-content">
+    <!-- sciezka -->
+    <div class="page-breadcrumbs">
+        <ul class="breadcrumb">
+            <li>
+                <i class="fa fa-home"></i>
+                <a href="index.php">Główna</a>
+            </li>
+            <li class="active">INFOSTRATEG VIII</li>
+                            <li class="active"> <a href="wniosek.php?a=v&s=1&d=1&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM">Wniosek</a></li>
+                    </ul>
+    </div>
+    <!-- /sciezka -->
+    <!-- Page Head-->
+    <div class="page-header position-relative">
+        <div class="header-title">
+            <h1>
+                Wniosek o dofinansowanie
+            </h1>
+
+        </div>
+        <span style="padding-left: 20px">
+            <a href="pdf-ajax.php?e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM"  class="btn btn-default btn-xs" target="_blank" ><i class="fa fa-save"></i> generuj pdf</a>
+
+            <a href="wniosek_wydruk.php?a=w&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> wydruk</a>
+            <a href="ewaluacja_wydruk.php?a=w&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> wydruk ankiety ewaluacyjnej</a>                            <a href="wniosek.php?a=analiza_finansowa&e=de0EduxT4VlnCPD4jwb6vzQBhUcL80yO3TYg45Mm9yM" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> sytuacja finansowa</a>
+                                                
+
+        </span>
+        <!--Head Button-->
+        <div class="header-buttons">
+
+            <a class="sidebar-toggler" href="#">
+                <i class="fa fa-arrows-h"></i>
+            </a>
+
+            <a class="fullscreen" id="fullscreen-toggler" href="#">
+                <i class="glyphicon glyphicon-fullscreen"></i>
+            </a>
+        </div>
+        <!--/Head Button-->
+    </div>
+    <!-- /Page Head -->
+
+    <div class="page-body">
+        <div id="pdf_loading" style="display: none;" class="alert alert-info">
+        </div>
+        
+                
+                                        
+                                                        
+                                 <div class="widget">
+    <div class="widget-header bordered-bottom bordered-palegreen bg-purple">
+        <span class="widget-caption">4.	Prawa własności intelektualnej</span>
+                    </div>
+    <div class="widget-body">
+        <div>
+
+            <div class="form-group">
+                <label for="charakterystyka_en">Planowana ochrona praw własności intelektualnej </label>
+                <div class="well well-sm well-wn"> Konsorcjanci, ze względu na informatyczny charakter części finalnego rezultatu projektu, nie planują dokonania zgłoszenia patentowego na system, w tym na stworzone w ramach tego systemu moduły, algorytmy oraz architekturę. Elementy te będą podlegały ochronie polskiego prawa autorskiego (Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych Dz. U. 1994 Nr 24 poz. 83), jak również &ndash; na płaszczyźnie europejskiej &ndash; na podstawie dyrektywy 91/250 EWG o ochronie programów komputerowych.<br />
+<br />
+Powyższe wynika z faktu, iż zgodnie z art. 24 ustawy Prawo Własności Przemysłowej (dalej: PWP), bez względu na dziedzinę techniki, na wynalazki udzielane są patenty, pod warunkiem że są nowe, posiadają poziom wynalazczy i nadają się do przemysłowego stosowania. Wynalazek uważa się za nowy, jeżeli nie jest on częścią stanu techniki, natomiast posiada poziom wynalazczy wówczas, gdy nie wynika dla znawcy &ndash; w sposób oczywisty &ndash; ze stanu techniki. W rozumieniu art. 24 PWP, za wynalazki nie uważa się m.in.:<br />
+● odkryć, teorii naukowych i metod matematycznych;<br />
+● planów, zasad i metod dotyczących działalności umysłowej lub gospodarczej oraz gier;<br />
+● wytworów, których niemożliwość wykorzystania może być wykazana w świetle powszechnie przyjętych i uznanych zasad nauki;<br />
+● programów do maszyn cyfrowych;<br />
+● przedstawienia informacji.<br />
+<br />
+Mając powyższe na uwadze, system może nie spełniać wprost przesłanek do uzyskania patentu w Polsce. Z tego względu przewidujemy chronić system prawem autorskim, które stanowi podstawowy sposób ochrony rozwiązań IT na świecie. Zapewnia to silną ochronę, ponieważ ochrona własności intelektualnej wytworzonej w projekcie na gruncie prawa autorskiego powstaje automatycznie w momencie ustalenia programu komputerowego, niezależnie od postaci, jaką przyjmie, bez potrzeby dopełnienia jakichkolwiek formalności prawnych (tj. bez procedury rejestracji), oraz trwa bezterminowo (w przypadku autorskich praw osobistych) oraz przez całe życie twórcy i 70 lat po jego śmierci (w zakresie autorskich praw majątkowych). Przyjęty sposób ochrony zapewni należyte zabezpieczenie opracowanych rozwiązań i umożliwi czerpanie korzyści w fazie wdrożeniowej. Autorom zapewni możliwość komercyjnej eksploatacji systemu oraz dochodzenia roszczeń wobec podmiotów korzystających z programu bez stosownych uprawnień. Twórcy będą dysponowali wyłącznością w zakresie dokonywania modyfikacji i tłumaczenia programu.<br />
+<br />
+Dla zabezpieczenia przed skopiowaniem i nieuprawnioną eksploatacją rezultatów wdrożone zostaną także środki kontraktowe i organizacyjne:<br />
+(1) NDA i klauzule poufności dla personelu, współpracowników i podwykonawców,<br />
+(2) kontrola publikacji wyników i opracowań technicznych (najpierw zabezpieczenie PWI, następnie ewentualne upublicznienie),<br />
+(3) ochrona dostępu do know-how w modelu &bdquo;need-to-know&rdquo;,<br />
+(4) repozytoria z kontrolą uprawnień, rejestrem zmian i audytem,<br />
+(5) wydzielone środowiska testowe i produkcyjne oraz polityki bezpieczeństwa dla danych, modeli i dokumentacji.<br />
+<br />
+<br />
+Jednocześnie opracowywane elementy tych systemów mogą uzyskać zdolność patentową np. w niektórych jurysdykcjach (np. USA). Przewidziano również  bieżącą ocenę potencjału patentowego wybranych rozwiązań powstających w TRIP, w szczególności tych o ściśle technicznym charakterze wykraczającym poza &bdquo;software&rdquo; (np. mechanizmy bezpiecznego łączenia danych w reżimie prywatności, zapewnienia audytowalności i integralności przetwarzania oraz wersjonowania danych i modeli). Decyzje o ewentualnym zgłoszeniu patentowym będą podejmowane każdorazowo po weryfikacji nowości i poziomu wynalazczego, ocenie ryzyk FTO oraz analizie zasadności ekonomicznej planowanej ochrony.</div>
+            </div>
+            <div class="form-group">
+                <label for="charakterystyka_en">Wykazanie braku barier w zastosowaniu wyników projektu w praktyce/ wdrożeniu rezultatów projektu oraz opis czystości patentowej</label>
+                <div class="well well-sm well-wn"> Konsorcjanci (JETLABS oraz SGGW) posiadają prawa własności intelektualnej i know-how niezbędne do realizacji projektu TRIP oraz wdrożenia jego rezultatów (TRIP APP, TRIP API, TRIP Mobile, moduły analityczne i predykcyjne, standaryzowane wskaźniki oraz procedury integracji danych). Na etapie realizacji projektu prawa do rezultatów powstających w ramach wspólnych prac przysługują tym stronom, które uczestniczą w ich wytworzeniu, proporcjonalnie do wkładu intelektualnego. Jest to zabezpieczone poprzez zasady współpracy w konsorcjum oraz umowy z twórcami (personel, współpracownicy, podwykonawcy), tak aby każdy konsorcjant skutecznie nabywał majątkowe prawa autorskie do kodu, dokumentacji i artefaktów, a następnie mógł je przekazać dalej zgodnie z docelowym modelem wdrożenia.<br />
+<br />
+JETLABS wnosi do projektu kompetencje i rozwiązania wdrożeniowe w zakresie architektury systemów data-intensive, integracji wieloźródłowych danych, budowy warstwy aplikacyjnej i API, bezpieczeństwa, obserwowalności oraz przygotowania środowisk testowych i produkcyjnych. W projekcie JETLABS wytworzy w szczególności kod źródłowy i dokumentację TRIP APP oraz TRIP API, modele danych, schematy integracji, mechanizmy wersjonowania danych i modeli, logowanie oraz audyt działań. SGGW wnosi metodyki i doświadczenie badawcze w obszarze analizy danych przestrzenno-czasowych, fuzji źródeł heterogenicznych, statystyki i uczenia maszynowego. SGGW wytworzy algorytmy i procedury badawcze, wyniki walidacji i kalibracji, a także artefakty umożliwiające operacjonalizację modeli (np. specyfikacje wejść/wyjść, metryki jakości, pipeline&rsquo;y i dokumentację eksperymentów), które zostaną zintegrowane w systemie.<br />
+<br />
+Docelowo, przy finansowaniu wszystkich trzech faz, prawa do rezultatów projektu mają zostać przeniesione na Uprawnionego (podmiot publiczny wdrażający system), co zapewnia jednoznaczną własność i możliwość eksploatacji ogólnokrajowej platformy TRIP. Przeniesienie nastąpi w trybie formalnym poprzez odbiory rezultatów i przekazanie kompletnego pakietu wdrożeniowego (repozytoria, dokumentacja, artefakty, instrukcje utrzymania). W scenariuszu braku finansowania fazy II lub fazy III, prawa do rezultatów pozostaną przy konsorcjantach zgodnie z ich wkładem, natomiast Uprawniony otrzyma trwałą, nieodpłatną licencję niewyłączną do korzystania z PWI wraz z prawem udzielania sublicencji i przenoszenia licencji, w zakresie niezbędnym do korzystania z rezultatów. <br />
+<br />
+W celu potwierdzenia czystości patentowej i braku barier wdrożeniowych przeprowadzono analizę stanu techniki i FTO obejmującą przeszukanie baz USPTO, EPO/Espacenet oraz WIPO (z weryfikacją rodzin patentowych i cytowań również w Google Patents), a także przegląd literatury naukowej i opisów technicznych. Analiza została ukierunkowana na kluczowe obszary technologiczne TRIP: (1) wieloźródłowe prognozowanie i analitykę predykcyjną (w tym z wykorzystaniem danych GSM), (2) analitykę mobilną i estymację ruchu odwiedzających, (3) architektury RAG oraz asystentów konwersacyjnych do zapytań o dane i wskaźniki, (4) rozwiązania klasy destination management. Zweryfikowano m.in. patenty/zgłoszenia: US9396444B2 (Adobe), US8954060B2 (Globe Wireless), US10523519B2 (Accenture), WO2019244168A1, US20170091788A1 oraz US10586240B2 (Mastercard), US20250245271A1 (Splunk/Cisco), US12135740B1 (Citibank), US12399907B2 (Eduworks), US20250217671A1 (Zon Global), WO2025188844A1 oraz WO2016132189A1. Równolegle zweryfikowano publikacje naukowe dotyczące prognozowania popytu turystycznego (m.in. podejścia LSTM/attention i modele hybrydowe) oraz analizy krajobrazu patentowego w turystyce, aby rozróżnić metody pozostające w domenie publicznej od rozwiązań potencjalnie zastrzeżonych.<br />
+<br />
+Wynik analizy potwierdził brak patentów i zgłoszeń patentowych, których zakres ochrony blokowałby wdrożenie TRIP. Zidentyfikowane patenty dotyczą innych domen zastosowań (np. web/retail analytics, infrastruktura GSM, alokacja zasobów chmurowych, ogólne frameworki RAG), podczas gdy TRIP stanowi odrębną implementację: krajowy system zarządzania ruchem turystycznym oparty o wieloźródłowy rdzeń danych, standaryzowane wskaźniki oraz warstwę aplikacyjną dla administracji publicznej. Analiza objęła także rozwiązania komercyjne niekoniecznie objęte patentami, aby wykluczyć ryzyka pokrycia funkcjonalnego i konfliktu prawnoautorskiego; potwierdzono, że występują wyłącznie funkcje cząstkowo zbieżne, bez odtworzenia kluczowej kombinacji funkcjonalności TRIP.</div>
+            </div>
+
+        </div>
+    </div>
+</div>                
+                                        
+                                                                                
+                                                
+                        
+        
+                                
+                    
+    </div>
+
+</div>
+<!-- footer --->
+</div>
+<!-- /kontener treci -->
+<!-- glowny kontner -->
+</div>
+
+<script src="../assets/js/jquery-3.6.0.min.js?1770999189"></script>
+<script src="../assets/js/jquery-migrate-3.3.2.min.js?1770999189"></script>
+<script src="../assets/js/bootstrap.min.js?1770999189"></script>
+<script src="../assets/js/slimscroll/jquery.slimscroll.min.js?1770999189"></script>
+<script src="../assets/js/szafirsdk-module.js?1770999189"></script>
+
+<script src="../assets/js/beyond.js?1770999189"></script>
+<script src="../assets/js/logoutonclose.js?1770999189"></script>
+<script src="../assets/js/sessionUpdater.js?1770999189"></script>
+<script src="../assets/js/jquery.cookie.js?1770999189"></script>
+<script type="text/javascript" src="../assets/js/wcag.js?1770999189"></script>
+
+
+
+
+<script src="assets/js/ncbr.js"></script>
+<script>
+
+    $(document).ready(function () {
+
+        $("#odswiezAlokacje").click(function () {
+            $.getJSON('wniosek_ajax.php?a=get_uzyta_alokacja&id=1099', function (data) {
+                if(data.alokacja.length){
+                    $('#uzytaAlokacja').html(data.alokacja);
+                    $('#limitAlokacji').html(data.procent_limitu);
+                    $('#czasNaZlozenie').html(data.czas_do_konca);
+                }
+            });
+        });
+    });
+</script>
+</div>
+</div>
+ <div class="modal fade bs-example-modal-sm"
+     tabindex="-1"
+     role="dialog"
+     aria-labelledby="mySmallModalLabel"
+     aria-hidden="true"
+     id="session-destroyed-modal">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+
+            <div class="modal-header bordered-blue">
+                <h4 class="modal-title" id="mySmallModalLabel">Sesja</h4>
+            </div>
+            <div class="modal-body">
+                <p>
+                    Twoja sesja wygasła.</br>
+                    Zaloguj się ponownie.                </p>
+            </div>
+            <div class="modal-footer">
+                <a href="/login.php" class="btn btn-success">Ok</a>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div> <div class="modal fade bs-example-modal-sm"
+     tabindex="-1"
+     role="dialog"
+     aria-labelledby="mySmallModalLabel"
+     aria-hidden="true"
+     id="session-timeout-modal">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+
+            <div class="modal-header bordered-blue">
+                <h4 class="modal-title" id="mySmallModalLabel">Sesja</h4>
+            </div>
+            <div class="modal-body">
+                <p>
+                    Twoja sesja wygaśnie.<br>
+                    Niezapisane dane zostaną utracone.                </p>
+            </div>
+            <div class="modal-footer">
+                <a href="/logout.php" class="btn btn-success">Wyloguj</a>
+                <button type="button" class="btn btn-info" data-dismiss="modal">OK</button>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div>
+ <script type="text/javascript">
+  $('#session-counter').hide();
+  let documentTitle = document.title;
+    var sessionUpdater = new sessionUpdater('applicant');
+  sessionUpdater
+          .onInit(function() {
+           $('#session-counter').css('display', 'inline-block');
+           console.log('init called');
+          })
+          .onSessionDestroy(function() {
+           $('#session-timeout-modal').modal('hide');
+           $('#session-destroyed-modal').modal({
+            keyboard: false,
+            backdrop: 'static'
+           });
+          })
+          .onCountDown(function(updater) {
+           let counter = $('#session-counter-time');
+           let min = Math.floor(parseInt(updater.sessionLifeTime) / 60);
+           let sec = parseInt(updater.sessionLifeTime) % 60;
+           let text = min + ':' + (sec < 10 ? '0' : '') + sec;
+           counter.text(text);
+           if (min >= 1) {
+            counter.css('color', 'white');
+            document.title = documentTitle;
+           } else {
+            counter.css('color', 'red');
+            counter.css('font-size', '17px');
+            document.title = text;
+            $('#session-timeout-modal').modal({
+             keyboard: false,
+             backdrop: 'static'
+            });
+           }
+
+          })
+          .listen();
+   </script>
+<footer class="footer bg-white padding-10" style="position: relative; bottom: 0; width: 100%">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Przydatne linki</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <a href="dokumenty/Instrukcja_uzytkownika_systemuLSI_2025.pdf" target="_blank">
+                            Instrukcja użytkownika
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Regulamin_Uzytkownika_Systemu_LSI_w_NCBR.pdf?20250124" target="_blank">
+                            Regulamin użytkownika
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Deklaracja_dostepnosci_serwisu_LSI1.pdf" target="_blank">
+                            Deklaracja dostępności
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Polityka_cookies_LSI1_2025.pdf" target="_blank">
+                            Polityka cookies
+                        </a>
+                    </li>
+                </ul>
+                <div class="row social-icons text-center">
+                    <div class="col-xs-2">
+                        <a href="https://x.com/NCBR_pl" target="_blank" aria-label="Platforma X" title="Platforma X">
+                            <img src="img/social-media/twitter-24x24.svg" alt="Platforma X">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://www.linkedin.com/company/ncbr" target="_blank" aria-label="LinkedIn" title="LinkedIn">
+                            <img src="img/social-media/linkedin-24x24.svg" alt="LinkedIn">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://facebook.com/NCBiR" target="_blank" aria-label="Facebook" title="Facebook">
+                            <img src="img/social-media/facebook-24x24.svg" alt="Facebook">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://www.youtube.com/channel/UCSwYM51VWLABKpUooM-enMg" target="_blank" aria-label="Youtube" title="Youtube">
+                            <img src="img/social-media/youtube-24x24.svg" alt="Youtube">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Punkt Kontaktowy</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <i class="fa fa-envelope-o"></i>
+                        <a href="mailto:info@ncbr.gov.pl">info@ncbr.gov.pl</a>
+                    </li>
+                    <li>
+                        <i class="fa fa-phone"></i>
+                        <a href="tel:+48 22 39 07 170">
+                            +48 22 39 07 170
+                        </a>
+                    </li>
+                    <li>
+                        <i class="fa fa-phone"></i>
+                        <a href="tel:+48 22 39 07 191">
+                            +48 22 39 07 191
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Obsługa generatora</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <i class="fa fa-envelope-o"></i>
+                        <a href="mailto:generator@ncbr.gov.pl">generator@ncbr.gov.pl</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <img src="img/ncbr_logo_nowe.png" alt="NCBR" class="img-responsive margin-top-10">
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const sideMenu = document.querySelector('.page-sidebar');
+    if (sideMenu) {
+        const footerRow = document.querySelector('footer');
+
+        function updateFooterWidth() {
+            const menuW = sideMenu.offsetWidth;
+            if (menuW > 0) {
+                footerRow.style.marginLeft = menuW + 'px';
+                footerRow.style.width = `calc(100% - ${ menuW }px)`;
+            } else {
+                footerRow.style.marginLeft = '0';
+                footerRow.style.width = '100%';
+            }
+        }
+
+        const ro = new ResizeObserver(updateFooterWidth);
+        ro.observe(sideMenu);
+
+        updateFooterWidth();
+    }
+</script>
+
+    <div id="cookie-banner" style="z-index: 2000; width: 100vw; min-height: 10vh; position: fixed; bottom: 0; background: white;">
+    <div class="container padding-5">
+        <div class="row">
+            <div class="col-lg-2"></div>
+            <div class="col-lg-8 text-left">
+                                    <h4><p>
+                        W celu świadczenia usług na najwyższym poziomie stosujemy pliki cookies. Korzystanie z naszej witryny oznacza,
+                        że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki.
+                        <a href="dokumenty/Polityka_cookies_LSI1_2025.pdf" target="_blank">Zobacz politykę cookies.</a>
+                    </p></h4>
+                            </div>
+            <div class="col-lg-2 text-left">
+                <div id="cookie-banner-close">
+                    <h5><i class="fa fa-times" style="cursor: pointer;"></i></h5>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.getElementById('cookie-banner-close').addEventListener('click', () => {
+        const nextYear = new Date();
+        nextYear.setUTCFullYear(nextYear.getUTCFullYear() + 1);
+
+        document.cookie = `cookies_info=displayed; path=/; expires=${ nextYear.toUTCString() };`;
+        document.getElementById('cookie-banner').remove();
+    });
+</script><a href="/botdeception.html" style='display:none'>login</a></body>
+</html>

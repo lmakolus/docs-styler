@@ -1,0 +1,209 @@
+Strategia działań dla Cumulus Hotel & Restaurant z wykorzystaniem mysite.ai (Concierge)
+Cumulus Hotel & Restaurant to trzygwiazdkowy obiekt w Będzinie przy ul. Sportowej 3. Oferuje 50 pokoi, restaurację nagrodzoną tytułem najlepszej w powiecie będzińskim, 7 sal konferencyjnych dla 20–120 osób, strefę Relax & Spa oraz korty tenisowe. Komunikuje się hasłem: „Twój drugi dom, Twoje drugie biuro”.
+mysite.ai to polska platforma AI stworzona dla małych firm HoReCa. Działa jak wirtualny pracownik, który automatyzuje prowadzenie strony internetowej, social mediów, tworzenie treści, kampanie reklamowe i generowanie leadów. Docelowo pełni rolę pełnoprawnego asystenta cyfrowego, który samodzielnie publikuje posty, tworzy grafiki i wspiera reklamy.
+Z rozmowy z dyrektorką restauracji wynika, że kluczowe cele na najbliższe 3 miesiące to:
+zwiększenie ruchu lokalnych mieszkańców w restauracji, szczególnie w kontekście „codzienności” i niedzielnych obiadów,
+
+
+promocja sal konferencyjnych,
+
+
+utrzymanie i aktywizacja gości hotelowych,
+
+
+osiągnięcie mierzalnych, biznesowych efektów w krótkim horyzoncie czasowym,
+
+
+wykorzystanie zmiany strony internetowej i planowanej sesji zdjęciowej.
+
+
+
+10-punktowa strategia działań
+1. Wdrożenie mysite.ai jako centralnego „pracownika AI”
+Pierwszym krokiem jest uruchomienie mysite.ai jako narzędzia przejmującego codzienne działania online. System zostaje skonfigurowany na podstawie pełnego profilu obiektu: restauracja, pokoje, sale konferencyjne, strefa SPA, lokalizacja w pobliżu zamku i terenów rekreacyjnych.
+Efekt: spójna, regularna komunikacja bez angażowania operacyjnie zespołu hotelu. Personel zatwierdza treści, a nie tworzy ich od zera.
+
+2. Rozdzielenie trzech linii komunikacji
+Komunikacja powinna być podzielona na trzy wyraźne segmenty:
+Restauracja – lokalni mieszkańcy, niedzielne obiady, menu sezonowe, lunch biznesowy, wieczory tematyczne.
+
+
+Hotel – podróżni, pokoje, strefa Relax & Spa, okolica i atrakcje regionu.
+
+
+Eventy i konferencje – firmy, organizatorzy szkoleń, HR, MŚP.
+
+
+mysite.ai pozwala prowadzić trzy równoległe narracje bez zwiększania nakładu pracy.
+
+3. Automatyzacja publikacji w social media
+Ustalenie kalendarza publikacji:
+3-4 postów tygodniowo,
+
+
+2 posty restauracyjne,
+
+
+1 hotelowy,
+
+
+1 konferencyjny.
+
+
+Treści generowane i planowane są z wyprzedzeniem. Zespół Cumulus pełni rolę akceptującą, nie wykonawczą.
+
+4. Kampanie Meta Ads z targetowaniem geograficznym
+Kluczowe jest precyzyjne targetowanie na obszar 15–20 km: Będzin, Sosnowiec, Dąbrowa Górnicza, Katowice.
+Plan 3-miesięczny:
+Miesiąc 1 – kampania wizerunkowa
+ Komunikat oparty na nagrodzie dla najlepszej restauracji w powiecie. Budowanie świadomości wśród mieszkańców 25–55 lat.
+Miesiąc 2 – kampania konwersyjna
+ Niedzielne obiady rodzinne, promocje pierwszej wizyty, menu sezonowe.
+Miesiąc 3 – kampania B2B
+ Promocja sal konferencyjnych do HR, office managerów i właścicieli firm.
+
+5. Wykorzystanie zmiany strony internetowej
+Przejście na nowy system rezerwacyjny to moment relaunchu wizerunkowego.
+Działania:
+jedna sesja zdjęciowa dla strony i social mediów,
+
+
+spójność wizualna restauracji, pokoi, sal i SPA,
+
+
+komunikacja „nowa strona, ten sam charakter”,
+
+
+integracja działań contentowych z nową stroną.
+
+
+
+6. Stała oferta „codzienna” restauracji
+Celem jest przełamanie bariery, że restauracja hotelowa jest tylko dla gości nocujących.
+Plan komunikacji:
+cykliczne posty o niedzielnych obiadach,
+
+
+lunch biznesowy poniedziałek–piątek,
+
+
+wieczory tematyczne,
+
+
+konsekwentne wykorzystywanie tytułu najlepszej restauracji w regionie.
+
+
+Komunikacja musi budować nawyk wizyty, a nie jednorazową akcję.
+
+7. Promocja sal konferencyjnych
+Oferta 7 sal o różnej wielkości to realny produkt B2B, który wymaga osobnej komunikacji.
+Działania:
+treści typu „5 powodów, by zorganizować szkolenie w Cumulus”,
+
+
+materiały PDF do pobrania ze strony,
+
+
+kampania lead generation do decydentów,
+
+
+prezentacja elastyczności, cateringu i zaplecza technicznego.
+
+
+
+8. System mierzenia efektów
+Definicja 3–5 KPI na okres 3 miesięcy:
+zasięg i zaangażowanie organiczne,
+
+
+CTR i koszt pozyskania w kampaniach,
+
+
+liczba zapytań o rezerwacje i konferencje,
+
+
+ruch na stronie,
+
+
+wzrost liczby obserwujących.
+
+
+Raport co 2 tygodnie: co działa, co optymalizujemy, jakie kolejne kroki.
+Po pierwszym miesiącu – korekta strategii w oparciu o dane.
+
+9. Sesja zdjęciowa i bank treści
+Sesja powinna objąć:
+restaurację i dania flagowe,
+
+
+różne konfiguracje sal konferencyjnych,
+
+
+pokoje standard i apartament,
+
+
+strefę SPA,
+
+
+otoczenie obiektu.
+
+
+Materiały w formatach poziomych i pionowych. Zdjęcia zasilają bazę mysite.ai i są wykorzystywane w postach oraz reklamach.
+
+10. Harmonogram 3-miesięczny
+Tydzień 1–2
+konfiguracja mysite.ai,
+
+
+rozpoczęcie publikacji,
+
+
+start pierwszej kampanii lokalnej.
+
+
+Tydzień 3–4
+realizacja sesji zdjęciowej,
+
+
+pierwsza optymalizacja kampanii,
+
+
+pierwszy raport.
+
+
+Miesiąc 2
+pełna automatyzacja publikacji na nowych materiałach,
+
+
+start kampanii B2B,
+
+
+wdrożenie cyklicznej komunikacji restauracyjnej.
+
+
+Miesiąc 3
+remarketing,
+
+
+podsumowanie wyników vs KPI,
+
+
+rekomendacja dalszej współpracy na podstawie danych.
+
+
+
+Podsumowanie dopasowania do potrzeb Cumulus
+Cel: ruch lokalny w restauracji
+ Rozwiązanie: regularna komunikacja „codzienna” + kampanie geo 15–20 km.
+Cel: promocja sal konferencyjnych
+ Rozwiązanie: dedykowany content B2B + kampanie do decydentów.
+Problem: brak efektów z Facebooka
+ Rozwiązanie: stały kalendarz publikacji + wsparcie płatnymi reklamami.
+Potrzeba: konkretne dane
+ Rozwiązanie: raportowanie co 2 tygodnie i jasne KPI.
+Zmiana strony internetowej
+ Rozwiązanie: relaunch wsparty sesją zdjęciową i bankiem treści.
+Horyzont 3 miesięcy
+ Rozwiązanie: harmonogram z kamieniami milowymi i punktami decyzyjnymi.
+Strategia zakłada przejście od przypadkowej obecności online do mierzalnego, zautomatyzowanego systemu generującego realny ruch i zapytania.
+

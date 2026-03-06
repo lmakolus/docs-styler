@@ -1,0 +1,1453 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Generator Wniosków o Dofinansowanie NCBR</title>
+    <base href="https://lsi.ncbr.gov.pl/">
+    <!--[if lte IE 9]>
+    <script type="text/javascript">
+        window.location = "ie.html";
+    </script>
+    <![endif]-->
+    <meta name="description" content="Generator Wniosków o Dofinansowanie NCBR" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="author" content="Lamers.pl Maciej Strzałkowski " />
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+
+    <!--Style-->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="assets/css/font-awesome.min.css" rel="stylesheet" />
+
+    <!--design style-->
+    <link id="beyond-link" href="assets/css/beyond.min.css" rel="stylesheet" />
+    <link href="assets/css/typicons.min.css" rel="stylesheet" />
+    <link href="assets/css/animate.min.css" rel="stylesheet" />
+    <link id="skin-link" href="assets/css/skins/green.css" rel="stylesheet" type="text/css" />
+
+
+    <script src="assets/js/skins.min.js"></script>
+    <link href="assets/css/normal.css?1770999189" rel="stylesheet" />
+    <link href="assets/css/normal_font.css?1770999189" class="fonts_style" rel="stylesheet" />
+    <link href="assets/css/ncbr.css?1770999189" rel="stylesheet" />
+    <link href="assets/css/szafirsdk-styles.css?1770999189" rel="stylesheet" />
+    <link href="assets/js/toastr/toastr.min.css" rel="stylesheet" />
+
+    <noscript><meta http-equiv="refresh" content="0; url=nojs.html"></noscript>
+    <noscript> <style type="text/css"> .navbar { display:none; } .main-container  { display:none; } </style> <div class="noscriptmsg">Aby korzystać z serwisu musisz mieć włączoną w przeglądarce obsługę skryptów javascript.</div> </noscript>
+
+</head>
+
+<body data-szafirsdk-ready="yes">
+<!-- ładowanie -->
+<div class="loading-container">
+    <div class="loader"></div>
+</div>
+<!--  /ładowanie -->
+
+<div id="informacje-kotwica_gora_strony"></div>
+<div id="uwagi-kotwica_gora_strony"></div>
+<div id="zalaczniki-kotwica_gora_strony"></div>
+<div id="umowa-kotwica_gora_strony"></div>
+<div id="korespondencja-kotwica_gora_strony"></div>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="navbar-inner">
+        <div class="navbar-container">
+            <!-- logo -->
+            <div class="navbar-header pull-left">
+                <a href="/" class="navbar-brand">
+                    <small>
+                        <img src="img/logo.png?1" alt="" />
+                    </small>
+                </a>
+            </div>
+            <!-- /logo -->
+            <!-- Sidebar Collapse -->
+            <div class="sidebar-collapse" id="sidebar-collapse">
+                <i class="collapse-icon fa fa-bars"></i>
+            </div>
+            <div class="header-flex">
+                <!-- /Sidebar Collapse -->
+                <!-- konto --->
+                <div class="navbar-header pull-right">
+                    <div class="navbar-account">
+                        <ul class="account-area">
+                            <li>
+                                <a class="login-area dropdown-toggle" data-toggle="dropdown">
+                                    <div class="avatar" title="">
+                                    </div>
+                                    <section>
+                                        <h2><span class="profile"><span>JETLABS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ</span></span></h2>
+                                    </section>
+                                </a>
+                                <!--konto Dropdown-->
+                                <ul class="pull-right dropdown-menu dropdown-arrow dropdown-login-area">
+                                    <li class="username"><a>Instytucja</a></li>
+                                    <li class="email"><a>p.pijanowski@mysite.ai</a></li>
+
+                                    <li class="edit">
+                                        <a href="profil.php" class="pull-right">Ustawienia</a>
+                                    </li>
+
+                                    <li class="dropdown-footer">
+                                        <a href="logout.php">
+                                            Wyloguj                                        </a>
+                                    </li>
+                                </ul>
+                                <!--/konto  Dropdown-->
+                            </li>
+                            <!-- / -->
+
+                        </ul>
+                    </div>
+                </div>
+                <!-- /konto -->
+            </div>
+            <div class="navbar-header-text ">
+                <span>Generator Wniosków o Dofinansowanie</span>
+                <p id="session-counter">Do końca sesji: <span id="session-counter-time">15 min</span> </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- /Navbar -->
+<!-- głowny kontener -->
+<div class="main-container container-fluid">
+    <!-- kontener tresci -->
+    <div class="page-container page-container-min-height">
+<!-- Sidebar -->
+<div class="page-sidebar page-sidebar-wide" id="sidebar">
+    <!-- naglowek menu-->
+    <div class="sidebar-header-wrapper page-sidebar-wide">
+        <div id="header_wcag">
+    <button class="btn btn-xs btn-orange"  id='contrast' onclick="setContrast('on')">wersja kontrastowa</button>
+    <button class="btn btn-xs btn-default" id="contrast_off" onclick="setContrast('off')">wersja standardowa</button>
+    <a class="btn btn-xs btn-default font_change normal_font" href="javascript:void(0);"  onclick="setFont('normal')"  title="zmniejsz rozmiar czcionki">A</a>
+    <a class="btn btn-xs btn-default font_change bigger_font" href="javascript:void(0);" onclick="setFont('bigger')" title="powiększ rozmiar czcionki">A+</a>
+    <a class="btn btn-xs btn-default font_change the_bigest_font" href="javascript:void(0);" onclick="setFont('biggest')" title="powiększ rozmiar czcionki">A++</a>
+</div>    </div>
+    <!-- /naglowek menu -->
+
+    <!-- Sidebar Menu -->
+     <ul class="nav sidebar-menu sidebar-wide">
+                 <!--panel-->
+                    <li style="margin-top: 13px;">
+                <a href="index.php">
+                    <i class="menu-icon glyphicon glyphicon-home"></i>
+                    <span class="menu-text"> Panel</span>
+                </a>
+            </li>
+                                  <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">I. PROJEKT </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=1&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">1. Podstawowe informacje o projekcie </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=2&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">2. Klasyfikacja projektu</span>
+                </a>
+            </li>
+
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=3&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">3. Okres realizacji projektu</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">II. Wnioskodawca </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+                            <li >
+                    <a href="wniosek.php?a=v&s=2&d=1&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=i7Dd4PtZu2qdEuDcQkJzqSJkeTBmRNsC5xfyqAlhNTM">
+                        <span class="menu-text">Informacje o Wnioskodawcy 1</span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=2&d=1&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=Wn51ab6gxdiUpnKRyfjp1L89PWlLLIlUsTvdrY2skYE">
+                        <span class="menu-text">Informacje o Wnioskodawcy 2</span>
+                    </a>
+                </li>
+            
+
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">III. CEL i UZASADNIENIE</span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=1&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">1. Cele i założenia projektu  </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=2&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">2. Innowacyjność rezultatów projektu</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=3&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">3. Korzyści z zastosowania wyników projektu w praktyce (wdrożenie wyników projektu)</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=4&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">4. Prawa własności intelektualnej </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=5&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">5. Efekt dyfuzji (jeśli dotyczy)</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">IV. OPIS PRAC BAD.-ROZW.</span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=1&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">1. Metodologia realizacji projektu</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=2&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">2. Opis prac badawczo-rozwojowych</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=3&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">3. Ryzyka w projekcie</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=4&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">4. Harmonogram realizacji projektu (wykres Gantta)</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li class="active open">
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">V. ZDOLNOŚĆ WNIOSKO. </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">1. Doświadczenie Wnioskodawcy/Lidera konsorcjum/Konsorcjanta</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=1&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=i7Dd4PtZu2qdEuDcQkJzqSJkeTBmRNsC5xfyqAlhNTM">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=1&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=Wn51ab6gxdiUpnKRyfjp1L89PWlLLIlUsTvdrY2skYE">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li class="active">
+                <a href="wniosek.php?a=v&s=5&d=2&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">2. Kadra naukowo-badawcza zaangażowana w projekt</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=3&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">3. Kadra zarządzająca projektem</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=4&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">4. Opis sposobu zarządzania projektem</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=5&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">5. Zasoby techniczne, WNiP</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">6. Podwykonawcy (jeśli dotyczy)</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=6&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=i7Dd4PtZu2qdEuDcQkJzqSJkeTBmRNsC5xfyqAlhNTM">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=6&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=Wn51ab6gxdiUpnKRyfjp1L89PWlLLIlUsTvdrY2skYE">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">7. Analiza zdolności do finansowej realizacji projektu</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=7&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=i7Dd4PtZu2qdEuDcQkJzqSJkeTBmRNsC5xfyqAlhNTM">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=7&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=Wn51ab6gxdiUpnKRyfjp1L89PWlLLIlUsTvdrY2skYE">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                    
+                </ul>
+            </li>
+
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">8. Etyka w zakresie sztucznej inteligencji</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=8&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=i7Dd4PtZu2qdEuDcQkJzqSJkeTBmRNsC5xfyqAlhNTM">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=8&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=Wn51ab6gxdiUpnKRyfjp1L89PWlLLIlUsTvdrY2skYE">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=9&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">9. Wpływ projektu na realizację zasady równości szans</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=10&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">10. Wpływ projektu na realizację zasady zrównoważonego rozwoju</span>
+                </a>
+            </li>
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php?a=v&s=6&d=1&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VI. CZĘŚĆ FINANSOWA </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+                            <li >
+                    <a href="wniosek.php" class="menu-dropdown">
+                        <span class="menu-text">Wnioskodawca 1 </span>
+                        <i class="menu-expand"></i>
+                    </a>
+
+
+                    <ul class="submenu">
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=1&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=i7Dd4PtZu2qdEuDcQkJzqSJkeTBmRNsC5xfyqAlhNTM">
+                                <span class="menu-text">1. WYNAGRODZENIA (W)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=2&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=i7Dd4PtZu2qdEuDcQkJzqSJkeTBmRNsC5xfyqAlhNTM">
+                                <span class="menu-text">2. PODWYKONAWSTWO (E)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=3&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=i7Dd4PtZu2qdEuDcQkJzqSJkeTBmRNsC5xfyqAlhNTM">
+                                <span class="menu-text">3. POZOSTAŁE KOSZTY BEZPOŚREDNIE (Op)</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                            <li >
+                    <a href="wniosek.php" class="menu-dropdown">
+                        <span class="menu-text">Wnioskodawca 2 </span>
+                        <i class="menu-expand"></i>
+                    </a>
+
+
+                    <ul class="submenu">
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=1&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=Wn51ab6gxdiUpnKRyfjp1L89PWlLLIlUsTvdrY2skYE">
+                                <span class="menu-text">1. WYNAGRODZENIA (W)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=2&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=Wn51ab6gxdiUpnKRyfjp1L89PWlLLIlUsTvdrY2skYE">
+                                <span class="menu-text">2. PODWYKONAWSTWO (E)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=3&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=Wn51ab6gxdiUpnKRyfjp1L89PWlLLIlUsTvdrY2skYE">
+                                <span class="menu-text">3. POZOSTAŁE KOSZTY BEZPOŚREDNIE (Op)</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                        <li >
+                <a href="wniosek.php?a=v&s=6&d=6&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">Budżet projektu podsumowanie</span>
+                </a>
+            </li>
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VII. WSKAŹNIKI </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=1&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">1. WSKAŹNIKI PRODUKTU </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=2&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">2. WSKAŹNIKI REZULTATU</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=3&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">
+                    <span class="menu-text">3. WSKAŹNIKI WPŁYWU</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li  >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VIII. OŚWIADCZENIA </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+
+                            <li >
+                    <a href="wniosek.php?a=v&s=8&d=1&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=i7Dd4PtZu2qdEuDcQkJzqSJkeTBmRNsC5xfyqAlhNTM">
+                        <span class="menu-text"> Wnioskodawca 1 </span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=8&d=1&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=Wn51ab6gxdiUpnKRyfjp1L89PWlLLIlUsTvdrY2skYE">
+                        <span class="menu-text"> Wnioskodawca 2 </span>
+                    </a>
+                </li>
+            
+
+
+        </ul>
+    </li>
+    <li  >
+        <a href="wniosek.php?a=v&s=9&d=1&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">IX. ZAŁĄCZNIKI </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=1&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=i7Dd4PtZu2qdEuDcQkJzqSJkeTBmRNsC5xfyqAlhNTM">
+                        <span class="menu-text"> Wnioskodawca 1 </span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=1&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=Wn51ab6gxdiUpnKRyfjp1L89PWlLLIlUsTvdrY2skYE">
+                        <span class="menu-text"> Wnioskodawca 2 </span>
+                    </a>
+                </li>
+            
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=3&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=i7Dd4PtZu2qdEuDcQkJzqSJkeTBmRNsC5xfyqAlhNTM">
+                        <span class="menu-text"> Ewaluacja - Wnioskodawca 1</span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=3&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I&w=Wn51ab6gxdiUpnKRyfjp1L89PWlLLIlUsTvdrY2skYE">
+                        <span class="menu-text"> Ewaluacja - Wnioskodawca 2</span>
+                    </a>
+                </li>
+                    </ul>
+    </li>
+             </ul>
+    <!-- /Sidebar Menu -->
+</div>
+<!-- /Sidebar --><div class="page-content">
+    <!-- sciezka -->
+    <div class="page-breadcrumbs">
+        <ul class="breadcrumb">
+            <li>
+                <i class="fa fa-home"></i>
+                <a href="index.php">Główna</a>
+            </li>
+            <li class="active">INFOSTRATEG VIII</li>
+                            <li class="active"> <a href="wniosek.php?a=v&s=1&d=1&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I">Wniosek</a></li>
+                    </ul>
+    </div>
+    <!-- /sciezka -->
+    <!-- Page Head-->
+    <div class="page-header position-relative">
+        <div class="header-title">
+            <h1>
+                Wniosek o dofinansowanie
+            </h1>
+
+        </div>
+        <span style="padding-left: 20px">
+            <a href="pdf-ajax.php?e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I"  class="btn btn-default btn-xs" target="_blank" ><i class="fa fa-save"></i> generuj pdf</a>
+
+            <a href="wniosek_wydruk.php?a=w&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> wydruk</a>
+            <a href="ewaluacja_wydruk.php?a=w&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> wydruk ankiety ewaluacyjnej</a>                            <a href="wniosek.php?a=analiza_finansowa&e=BJYed-F_v5OS5Don1mYkmyJRc-rqjBEGF1BqCfrd6_I" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> sytuacja finansowa</a>
+                                                
+
+        </span>
+        <!--Head Button-->
+        <div class="header-buttons">
+
+            <a class="sidebar-toggler" href="#">
+                <i class="fa fa-arrows-h"></i>
+            </a>
+
+            <a class="fullscreen" id="fullscreen-toggler" href="#">
+                <i class="glyphicon glyphicon-fullscreen"></i>
+            </a>
+        </div>
+        <!--/Head Button-->
+    </div>
+    <!-- /Page Head -->
+
+    <div class="page-body">
+        <div id="pdf_loading" style="display: none;" class="alert alert-info">
+        </div>
+        
+                
+                                        
+                                                        
+                                                
+                                        
+                 <div class="widget">
+    <div class="widget-header bordered-bottom bordered-palegreen bg-purple">
+        <span class="widget-caption">2.	Kadra naukowo-badawcza zaangażowana w projekt  </span>
+                    </div>
+    <div class="widget-body">
+        <div>
+
+            <div class="form-title">
+                Kierownik B+R
+            </div>
+            <div id="kierownik">
+                                    <div class="well bordered-bottom bordered-top bordered-palegreen" id="nowa_334039">
+
+                        <div class="form-group" id="nowosc_en_e">
+                            <div class="row">
+                                <div class="col-md-2">
+                                    <label>Imię</label>
+                                    <div class="well well-sm well-wn">Jarosław</div>
+                                </div>
+                                <div class="col-md-2">
+                                    <label>Nazwisko</label>
+                                    <div class="well well-sm well-wn">Kurek</div>
+                                </div>
+                                <div class="col-md-2">
+                                    <label>Wykształcenie</label>
+                                    <div class="well well-sm well-wn">wyższe</div>
+                                </div>
+                                <div class="col-md-4">
+                                    <label>Tytuł naukowy/stopień naukowy (jeśli dotyczy)</label>
+                                    <div class="well well-sm well-wn">dr hab. inż. prof. SGGW</div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-3">
+                                    <label>ORCID (jeśli dotyczy) </label>
+                                    <div class="well well-sm well-wn">0000-0002-2789-4732</div>
+                                </div>
+                                <div class="col-md-3">
+                                    <label>Adres e-mail</label>
+                                    <div class="well well-sm well-wn">jaroslaw_kurek@sggw.edu.pl</div>
+                                </div>
+                                <div class="col-md-2">
+                                    <label>Nr telefonu</label>
+                                    <div class="well well-sm well-wn">505-482-708</div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Doświadczenie zawodowe  </label>
+                                <div class="well well-sm well-wn">Jarosław Kurek doktorat ze sztucznej inteligencji obronił w 2008 roku na Politechnice Warszawskiej. Habilitację z dyscypliny Informatyki Technicznej i Telekomunikacji uzyskał w 2019 roku. Praca habilitacyjna dotyczyła szeroko rozumianej sztucznej inteligencji &ldquo;Metody sztucznej inteligencji w rozwiązywaniu zagadnień klasyfikacji w wybranych problemach diagnostycznych&rdquo;. Obecnie zatrudniony jest na stanowisku profesora uczelni w Katedrze Sztucznej Inteligencji w Instytucie Informatyki Technicznej SGGW, gdzie pracuje od 2008 roku. Zajmuje się wszelkimi metodami sztucznej inteligencji a szczególnie metodami uczenia maszynowego (ang. machine learning) i uczenia głębokiego (ang. deep learning). Dodatkowo programuje w środowisko ASP.NET Core oraz się zajmuję budowaniem architektury w środowisku chmurowym AWS Amazon (certyfikat AWS Certified Solution Architect Associate). Członek IEEE nr 94410446, sekcja Polska, od 2017.  Współautor ponad 80 publikacji.<br />
+ORCID: 0000-0002-2789-4732<br />
+h-index (Google Scholar): 20 <br />
+h-index (SCOPUS): 19 <br />
+h-index (WoS):15<br />
+Sumaryczny IF: 98,243<br />
+Promotorstwo pracy dyplomowych: 187<br />
+Kierował wdrożeniami prac B+R na rynek w projektach finansowanych ze środków własnych przedsiębiorstw, m.in.:<br />
+- Walidacja i modelowania ryzyka bankowego.<br />
+- Modele machine learning i deep learning pod kątem przetwarzania obrazów oraz szeroko rozumiane algorytmy sztucznej inteligencji.<br />
+- Modele machine learning i deep learning w chmurze.<br />
+- Wdrażanie modeli ML i DL w środowisku internetowym.</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Najważniejsze publikacje naukowe związane ze sztuczną inteligencją</label>
+                                  <div class="well well-sm well-wn">Łępicki Mateusz, Latkowski Tomasz, Antoniuk Izabella, Bukowski Michał, Świderski Bartosz, Baranik Grzegorz, Nowak Bogusz, Zakowicz Robert, Dobrakowski Łukasz, Act Bogdan, Kurek Jarosław: Comparative Evaluation of Sequential Neural Network (GRU, LSTM, Transformer) Within Siamese Networks for Enhanced Job&ndash;Candidate Matching in Applied Recruitment Systems, Applied Sciences-Basel, 2025, vol. 15, nr 11, s.1-28, Numer artykułu:5988. DOI:10.3390/app15115988</div>                                <div class="well well-sm well-wn">Arct Bogdan, Świderski Bartosz, Różańska Monika A., Chojnicki Bogdan H., Wojciechowski Tomasz, Niedbała Gniewko, Kruk Michał, Bobran Krzysztof, Kurek Jarosław: Comparative Evaluation of CNN and Transformer Architectures for Flowering Phase Classification of Tilia cordata Mill. with Automated Image Quality Filtering, Sensors, 2025, vol. 25, nr 17, s.1-37, Numer artykułu:5326. DOI:10.3390/s25175326</div>                                <div class="well well-sm well-wn">Łępicki Mateusz, Kurek Jarosław: Efficient information extraction from resumes using small language models for SMEs based on Zero-Shot learning approach, Przegląd Elektrotechniczny, 2025, vol. 101, nr 3, s.190-193. DOI:10.15199/48.2025.03.44</div>                                <div class="well well-sm well-wn">Sieradzki Alexander, Przybyś-Małaczek Agata, Jurewicz Maciej, Błądek Bartłomiej, Jegorowa Albina, Kurek Jarosław: Comparative analysis of grad-CAM and LIME for explainable AI in CNN-based drilled hole classification in melamine faced chipboard, Przegląd Elektrotechniczny, 2025, vol. 101, nr 3, s.194-198. DOI:10.15199/48.2025.03.45</div>                                <div class="well well-sm well-wn">Kurek Jarosław, Latkowski Tomasz, Bukowski Michał, Świderski Bartosz, Łępicki Mateusz, Baranik Grzegorz, Nowak Bogusz, Zakowicz Robert, Dobrakowski Łukasz: Zero-Shot Recommendation AI Models for Efficient Job&ndash;Candidate Matching in Recruitment Process, Applied Sciences-Basel, 2024, vol. 14, nr 6, s.1-22, Numer artykułu:2601. DOI:10.3390/app1406260</div>                                                            </div>
+                            <div class="form-group">
+                                <label>Osiągnięcia w zakresie praw własności przemysłowej</label>
+                                <div class="well well-sm well-wn">Bukowski Michał, Antoniuk Izabella, Szymanowski Karol, Krupa Artur, Kurek Jarosław: Multiple input CNN architecture for tool state recognition in the milling process based on time series signals, Operations Research and Decisions, 2024, vol. 34, nr 3, s.41-60. DOI:10.37190/ord240303</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Wymiar zaangażowania w projekcie</label>
+                                <div class="well well-sm well-wn">100% etatu - przez cały okres realizacji projektu, umowa zlecenie </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Czy jest pracownikiem Wnioskodawcy/Lidera Konsorcjum/ Konsorcjanta?</label>
+                                <div class="well well-sm well-wn">Nie</div>
+                            </div>
+                                                            <div class="form-group">
+                                    <label>Oświadczam, że z Kierownikiem B+R zawarta została umowa warunkowa o współpracy   </label>
+                                    <div class="well well-sm well-wn">Tak</div>
+                                </div>
+                                                                                        <div class="form-group">
+                                    <label>Nazwa Wnioskodawcy/Lidera Konsorcjum/ Konsorcjanta</label>
+                                    <div class="well well-sm well-wn">Wnioskodawca 1</div>
+                                </div>
+                            
+                        </div>
+                        <div class="form-group">
+                            <label>Doświadczenie zawodowe  </label>
+                        </div>
+                        <table class="table table-bordered table-hover">
+                            <thead>
+                            <tr>
+                                <th class="col-md-2 bg-success white">Tytuł projektu</th>
+                                <th class="col-md-1 bg-success white">Budżet (PLN)</th>
+                                <th class="col-md-2 bg-success white">Źródło finansowania</th>
+                                <th class="col-md-2 bg-success white">Okres realizacji </th>
+                                <th class="col-md-1 bg-success white">Projekt realizowany w ramach konsorcjum? </th>
+                                <th class="col-md-2 bg-success white">Rola w projekcie </th>
+                                <th class="col-md-2 bg-success white">Główne efekty projektu </th>
+
+                            </tr>
+                            </thead>
+                            <tbody id="doswiadczenie_zawodowe_334039">
+                                                                                                <tr id="nowedosw_133175">
+                                        <td>Nowoczesne algorytmy sztucznej inteligencji w analizie danych geotechnicznych</td>
+                                        <td>323515</td>
+                                        <td>2011/03/D/ST8/09NCN</td>
+                                        <td>2012-01-01 <br>2012-01-01</td>
+                                        <td>NIE</td>
+                                        <td>Główny wykonawca - informatyk, prototypowanie modeli AI na podstawie danych geotechnicznych</td>
+                                        <td>Projekt koncentruje się na opracowaniu i prototypowaniu nowoczesnych modeli sztucznej inteligencji do analizy danych geotechnicznych. Efektem będzie stworzenie zaawansowanych narzędzi wspierających inżynierię geotechniczną, umożliwiających precyzyjniejsze prognozy zachowań gruntów oraz optymalizację procesów projektowych i badawczych w tej dziedzinie.</td>
+                                    </tr>
+                                                                    <tr id="nowedosw_133177">
+                                        <td>Projektowanie geotechniczne budowli według Eurokodu 7 -platforma informatyczna</td>
+                                        <td>300000</td>
+                                        <td>NCN</td>
+                                        <td>2010-01-01 <br>2013-01-01</td>
+                                        <td>NIE</td>
+                                        <td>Główny wykonawca - informatyk. Implementacja i wdrożenie technologii informatycznych</td>
+                                        <td>W ramach projektu stworzona zostanie platforma informatyczna wspierająca projektowanie geotechniczne zgodnie z normami Eurokodu 7. Projekt wdroży nowoczesne technologie, które umożliwią automatyzację obliczeń oraz uproszczą procesy analityczne, zwiększając dokładność i efektywność prac projektowych w geotechnice.</td>
+                                    </tr>
+                                                                    <tr id="nowedosw_133179">
+                                        <td>Innowacyjna metodyka interpretacji badań in situ gruntów prekonsolidowanych z uwzględnieniem zasad Eurokodu 7</td>
+                                        <td>310000</td>
+                                        <td>NCN</td>
+                                        <td>2008-01-01 <br>2011-01-01</td>
+                                        <td>NIE</td>
+                                        <td>Główny wykonawca - informatyk. Implementacja i wdrożenie technologii informatycznych</td>
+                                        <td>Projekt pozwoli na opracowanie innowacyjnej metodyki interpretacji wyników badań gruntów prekonsolidowanych. Dzięki zastosowaniu technologii informatycznych oraz zasad Eurokodu 7, zostaną opracowane narzędzia wspierające dokładną i efektywną ocenę właściwości gruntów, co znacząco poprawi jakość projektów budowlanych.</td>
+                                    </tr>
+                                                                    <tr id="nowedosw_133181">
+                                        <td>Walidacja i modelowanie ryzyka bankowego</td>
+                                        <td>367000</td>
+                                        <td>środki własne Bank Polskiej Spółdzielczości</td>
+                                        <td>2020-01-01 <br>2024-01-01</td>
+                                        <td>NIE</td>
+                                        <td>Kierownik B+R. Opracowanie nowych metod oceny ryzyka kredytowego i zdolnośaci finansowej klientów banku</td>
+                                        <td>Celem projektu jest opracowanie nowoczesnych metod oceny ryzyka kredytowego i zdolności finansowej klientów banku. Wynikiem będzie wdrożenie skuteczniejszych narzędzi do oceny ryzyka, które pozwolą na precyzyjniejsze prognozowanie niewypłacalności oraz lepszą ochronę banków przed ryzykiem finansowym.</td>
+                                    </tr>
+                                                                    <tr id="nowedosw_133183">
+                                        <td>Implementacja i wdrożenie modeli scoringowych/ratingowych w wywiadowniach gospodarczych</td>
+                                        <td>384000</td>
+                                        <td>środki własne P&amp;A Credit Agency sp. z o.o.</td>
+                                        <td>2020-01-01 <br>2021-01-01</td>
+                                        <td>NIE</td>
+                                        <td>Kierownik B+R. Opracowanie i wdrożenie nowych modeli AI do szacowania ryzyka niewypłacalności polskich przedsiębiorstw (insolvency risk)</td>
+                                        <td>Projekt skoncentruje się na opracowaniu i wdrożeniu nowoczesnych modeli AI do szacowania ryzyka niewypłacalności polskich przedsiębiorstw. Efektem będzie stworzenie systemu, który umożliwi dokładniejszą ocenę stabilności finansowej firm, wspierając w ten sposób decyzje finansowe i gospodarcze.</td>
+                                    </tr>
+                                                                    <tr id="nowedosw_133185">
+                                        <td>Implementacja i wdrożenie modeli scoringowych/ratingowych w wywiadowniach gospodarczych</td>
+                                        <td>1200000</td>
+                                        <td>środki własne Dynamic Business Information Ltd United Kingdom</td>
+                                        <td>2020-01-01 <br>2021-01-01</td>
+                                        <td>NIE</td>
+                                        <td>Kierownik B+R. Opracowanie i wdrożenie nowych modeli AI do szacowania ryzyka niewypłacalności przedsiębiorstw (insolvency risk). Zakres realizacji - globalny (z wyłączeniem Polski i Malezji).</td>
+                                        <td>Projekt obejmuje opracowanie modeli AI do szacowania ryzyka niewypłacalności przedsiębiorstw na poziomie globalnym, z wyjątkiem Polski i Malezji. Wynikiem będzie globalne wdrożenie systemów oceny ryzyka, co umożliwi poprawę procesów oceny kredytowej na całym świecie, w tym także w międzynarodowych wywiadowniach gospodarczych.</td>
+                                    </tr>
+                                                                    <tr id="nowedosw_133187">
+                                        <td>Opracowanie i budowa autonomicznego robota ADAM (Advance Digital Automatic Machine) do zbioru jabłek w sadzie wieloprzewodnikowym</td>
+                                        <td>14428119.5</td>
+                                        <td>INFOSTRATEG-IV/0026/2022 </td>
+                                        <td>2023-01-01 <br>2026-01-01</td>
+                                        <td>TAK</td>
+                                        <td>Specjalista ds. przetwarzania obrazu i machine learningu (senior)</td>
+                                        <td>Projekt zakłada opracowanie robota autonomicznego do zbioru jabłek, który wykorzysta zaawansowane technologie przetwarzania obrazu i machine learningu. Efektem będzie stworzenie robota, który zrewolucjonizuje proces zbioru owoców, zwiększając wydajność i dokładność oraz obniżając koszty pracy w sadach wieloprzewodnikowych.</td>
+                                    </tr>
+                                                                    <tr id="nowedosw_133189">
+                                        <td>AI-Powered Job Recommendation System] - innowacyjne rozwiązanie do wspierania realizacji usług staffingowych przez Avenga opracowane z wykorzystaniem metod sztucznej inteligencji i zgodnie z koncepcją fair-aware modelling</td>
+                                        <td>10336311.53</td>
+                                        <td>FENG.01.01-IP.01-005W/23</td>
+                                        <td>2023-01-01 <br>2026-01-01</td>
+                                        <td>NIE</td>
+                                        <td>Kierownik B+R</td>
+                                        <td>Projekt koncentruje się na opracowaniu innowacyjnego systemu rekomendacji pracy opartego na metodach sztucznej inteligencji. Głównym efektem będzie stworzenie platformy, która wspomoże procesy staffingowe, poprawiając dopasowanie kandydatów do ofert pracy, jednocześnie dbając o sprawiedliwość i różnorodność w modelowaniu rekomendacji.</td>
+                                    </tr>
+                                                                                        </tbody>
+                        </table>
+                    </div>
+                            </div>
+
+
+            <div class="form-title">
+                Kluczowy personel B+R
+            </div>
+            <div id="kadra_dysp">
+                                    <div class="well bordered-bottom bordered-top bordered-palegreen" id="nowa_334427">
+
+                        <div class="form-group" id="nowosc_en_e">
+                            <div class="row">
+                                <div class="col-md-2">
+                                    <label>Imię</label>
+                                    <div class="well well-sm well-wn">Michał</div>
+                                </div>
+                                <div class="col-md-2">
+                                    <label>Nazwisko</label>
+                                    <div class="well well-sm well-wn">Kruk</div>
+                                </div>
+                                <div class="col-md-2">
+                                    <label>Wykształcenie</label>
+                                    <div class="well well-sm well-wn">wyższe</div>
+                                </div>
+                                <div class="col-md-4">
+                                    <label>Tytuł naukowy/stopień naukowy (jeśli dotyczy)</label>
+                                    <div class="well well-sm well-wn">dr hab. inż. prof. SGGW </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <label>ORCID (jeśli dotyczy) </label>
+                                    <div class="well well-sm well-wn">0000-0002-3451-6879</div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Doświadczenie zawodowe  </label>
+                                <div class="well well-sm well-wn">Michał Kruk posiada wieloletnie, udokumentowane doświadczenie w realizacji prac badawczo-rozwojowych w obszarze informatyki, sztucznej inteligencji oraz przetwarzania i analizy obrazów biomedycznych. W okresie ostatnich 5 lat, jak również wcześniej, aktywnie prowadził i nadzorował prace B+R zarówno w ramach działalności akademickiej, jak i projektowej. Jako profesor Szkoły Głównej Gospodarstwa Wiejskiego, a także kierownik i główny wykonawca projektów badawczych, realizował zadania obejmujące opracowanie nowych metod algorytmicznych, prototypów systemów informatycznych oraz ich walidację w warunkach aplikacyjnych.<br />
+<br />
+Michał Kruk posiada doświadczenie w realizacji projektów badawczo-rozwojowych z zakresu sztucznej inteligencji, automatycznego rozpoznawania obrazów oraz systemów wspomagania diagnostyki medycznej, czego potwierdzeniem są tematy rozprawy doktorskiej oraz habilitacyjnej. W latach 2009&ndash;2013 pełnił funkcję głównego wykonawcy grantów obejmujących rozwój innowacyjnych e-usług, w tym platform e-learningowych oraz e-laboratoriów, łączących prace badawcze z wdrożeniem rozwiązań technologicznych.<br />
+<br />
+Posiada również praktyczne doświadczenie w komercjalizacji wyników prac B+R poprzez samodzielną realizację specjalistycznego oprogramowania na zamówienie oraz współpracę z podmiotami gospodarczymi, m.in. w zakresie obliczeń inżynierskich i analizy danych. Dodatkowo, jako ekspert zewnętrzny Polskiej Agencji Rozwoju Przedsiębiorczości, uczestniczył w ocenie projektów innowacyjnych i badawczo-rozwojowych, co potwierdza jego kompetencje w zakresie planowania, realizacji oraz oceny prac B+R. </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Najważniejsze publikacje naukowe związane ze sztuczną inteligencją (jeśli dotyczy)</label>
+                                <div class="well well-sm well-wn">Arct Bogdan, Świderski Bartosz, Różańska Monika A., Chojnicki Bogdan H., Wojciechowski Tomasz, Niedbała Gniewko, Kruk Michał, Bobran Krzysztof, Kurek Jarosław: Comparative Evaluation of CNN and Transformer Architectures for Flowering Phase Classification of Tilia cordata Mill. with Automated Image Quality Filtering, Sensors, 2025, vol. 25, nr 17, s.1-37, Numer artykułu:5326. DOI:10.3390/s25175326</div>                                <div class="well well-sm well-wn">Przybyś-Małaczek Agata, Antoniuk Izabella, Szymanowski Karol, Kruk Michał, Sieradzki Alexander, Dohojda Adam, Szopa Przemysław, Kurek Jarosław: Comparative Study of Conventional Machine Learning versus Deep Learning-Based Approaches for Tool Condition Assessments in Milling Processes, Applied Sciences-Basel, 2024, vol. 14, nr 13, s.1-21, Numer artykułu:5913. DOI:10.3390/app14135913</div>                                <div class="well well-sm well-wn">Fedoruk Oleksandr, Klimaszewski Konrad, Ogonowski Aleksander, Kruk Michał: Additional look into GAN-based augmentation for deep learning COVID-19 image classification, Machine Graphics &amp; Vision, 2023, vol. 32, nr 3/4, s.107-124. DOI:10.22630/MGV.2023.32.3.6</div>                                <div class="well well-sm well-wn">Kurek Jarosław, Niedbała Gniewko, Wojciechowski Tomasz, Świderski Bartosz, Antoniuk Izabella, Piekutowska Magdalena, Kruk Michał, Bobran Krzysztof: Prediction of Potato (Solanum tuberosum L.) Yield Based on Machine Learning Methods, Agriculture (Switzerland), 2023, vol. 13, nr 12, s.1-25, Numer artykułu:2259. DOI:10.3390/agriculture13122259</div>                                <div class="well well-sm well-wn">Jegorowa Albina, Kurek Jarosław, Antoniuk Izabella, Krupa Artur, Wieczorek Grzegorz, Świderski Bartosz, Bukowski Michał, Kruk Michał: Automatic Estimation of Drill Wear Based on Images of Holes Drilled in Melamine Faced Chipboard with Machine Learning Algorithms, Forests, 2023, vol. 14, nr 2, s.1-13, Numer artykułu:205. DOI:10.3390/f14020205</div>                                                            </div>
+                            <div class="form-group">
+                                <label>Osiągnięcia w zakresie praw własności przemysłowej (jeśli dotyczy)</label>
+                                <div class="well well-sm well-wn">nie dotyczy</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Rola w projekcie</label>
+                                <div class="well well-sm well-wn">Wiodący naukowiec badawczy</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Wymiar zaangażowania w projekcie</label>
+                                <div class="well well-sm well-wn">84h miesięcznie, 0.5 FTE (Zadanie 2, Zadanie 4, Zadanie 6, Zadanie 8, Zadanie 10, Zadanie 12, Zadanie 13), dodatek zadaniowy - SGGW</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Czy jest pracownikiem Wnioskodawcy/Lidera Konsorcjum/ Konsorcjanta?</label>
+                                <div class="well well-sm well-wn">Tak</div>
+                            </div>
+                                                                                        <div class="form-group">
+                                    <label>Nazwa Wnioskodawcy/Lidera Konsorcjum/ Konsorcjanta</label>
+                                    <div class="well well-sm well-wn">Wnioskodawca 2</div>
+                                </div>
+                                                    </div>
+
+                    </div>
+                                    <div class="well bordered-bottom bordered-top bordered-palegreen" id="nowa_334429">
+
+                        <div class="form-group" id="nowosc_en_e">
+                            <div class="row">
+                                <div class="col-md-2">
+                                    <label>Imię</label>
+                                    <div class="well well-sm well-wn">Konrad</div>
+                                </div>
+                                <div class="col-md-2">
+                                    <label>Nazwisko</label>
+                                    <div class="well well-sm well-wn">Furmańczyk</div>
+                                </div>
+                                <div class="col-md-2">
+                                    <label>Wykształcenie</label>
+                                    <div class="well well-sm well-wn">wyższe</div>
+                                </div>
+                                <div class="col-md-4">
+                                    <label>Tytuł naukowy/stopień naukowy (jeśli dotyczy)</label>
+                                    <div class="well well-sm well-wn">dr hab. prof. SGGW</div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <label>ORCID (jeśli dotyczy) </label>
+                                    <div class="well well-sm well-wn">0000-0002-7683-4787</div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Doświadczenie zawodowe  </label>
+                                <div class="well well-sm well-wn">Konrad Furmańczyk posiada wieloletnie i szeroko udokumentowane doświadczenie w realizacji prac badawczo-rozwojowych w obszarze statystyki matematycznej, analizy danych, uczenia maszynowego oraz zastosowań metod probabilistyczno-statystycznych w badaniach biomedycznych, epidemiologicznych i środowiskowych. W okresie ostatnich 5 lat, jak i w latach wcześniejszych, aktywnie uczestniczył w realizacji oraz koordynacji projektów B+R o charakterze krajowym i międzynarodowym, obejmujących zarówno rozwój nowych metod teoretycznych, jak i ich praktyczne zastosowanie w analizie danych rzeczywistych.<br />
+<br />
+Konrad Furmańczyk posiada bogate doświadczenie w prowadzeniu i realizacji projektów badawczych finansowanych ze środków publicznych, w tym projektów Ministerstwa Zdrowia, Narodowego Programu Zdrowia oraz Agencji Badań Medycznych. W ramach wieloletniego udziału w projekcie ECAP pełnił funkcję kierownika zadania badawczego odpowiedzialnego za statystyczną analizę danych epidemiologicznych, czego efektem były liczne publikacje naukowe oraz raporty wykorzystywane w praktyce ochrony zdrowia. W ostatnich latach pełnił również funkcję głównego biostatystyka w ogólnopolskich i międzynarodowych badaniach kohortowych oraz członka rad naukowych projektów badawczo-rozwojowych.<br />
+<br />
+Zakres jego prac B+R obejmuje m.in. metody testowania wielu hipotez, selekcję zmiennych w modelach wysokowymiarowych, klasyfikację PU learning, modele graficzne, kopuły statystyczne oraz metody Monte Carlo. Posiada doświadczenie w pracy w zespołach interdyscyplinarnych, łączących informatykę, matematykę i nauki medyczne, a także w koordynacji zespołów międzynarodowych realizujących zadania badawcze i wdrożeniowe. Dorobek publikacyjny, liczne wystąpienia konferencyjne oraz udział w projektach B+R potwierdzają jego wysokie kompetencje w zakresie planowania, realizacji i ewaluacji prac badawczo-rozwojowych.</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Najważniejsze publikacje naukowe związane ze sztuczną inteligencją (jeśli dotyczy)</label>
+                                <div class="well well-sm well-wn">Paczutkowski Kacper, Furmańczyk Konrad: Positive Unlabeled Classification Methods with Logistic Regression Revisited: An Evaluation of Optimization Techniques, W: Modeling Decisions for Artificial Intelligence / Torra Vicen&ccedil;, Narukawa Yasuo, Domingo-Ferrer Josep (red.), Lecture Notes In Computer Science, 2026, Cham, Springer, s.227-238, ISBN 978-3-032-00890-9. DOI:10.1007/978-3-032-00891-6_18</div>                                <div class="well well-sm well-wn">Wojas Oksana, Krzych-Fałta Edyta, Żybul Paulina, Żalikowska-Gardocka Marta, Ilczuk Tomasz, Furmańczyk Konrad, Samoliński Bolesław, Przybyłkowski Adam: The Overlap of Allergic Disorders and Upper Gastrointestinal Symptoms: Beyond Eosinophilic Esophagitis, Nutrients, 2025, vol. 17, nr 8, s.1-18, Numer artykułu:1355. DOI:10.3390/nu17081355</div>                                <div class="well well-sm well-wn">Samoliński Bolesław, Furmańczyk Konrad, Emeryk Andrzej, Sosnowski Tomasz R., Bijoś Paweł: Enhanced Therapeutic Options for Budesonide Nebulisation via Pulsating Nebuliser in Upper Respiratory Tract Diseases, Otolaryngologia Polska, 2025, vol. 79, nr 2, s.29-38. DOI:10.5604/01.3001.0055.0005</div>                                <div class="well well-sm well-wn">Szylling Anna, Samoliński Boleslaw, Raciborski Filip, Furmańczyk Konrad, Chrzanowska Mariola, Wojas Oksana, Krzych‐Fałta Edyta, Gawińska‐Drużba Emilia, Samoliński Krzysztof, Bousquet Jean, Samel‐Kowalik Piotr: Factors that influence user adherence of the Mask‐air&reg; application, Clinical and Translational Allergy, 2025, vol. 15, nr 4, s.1-10, Numer artykułu:e70054. DOI:10.1002/clt2.70054</div>                                <div class="well well-sm well-wn">Tomaszewska Aneta, Bałan Barbara, Sobeczek Karolina, Rakocy Kamil, Furmańczyk Konrad, Chrzanowska Mariola, Samel-Kowalik Piotr, Raciborski Filip, Samoliński Bolesław: Factors influencing COVID-19 vaccine decision: What attitudes can we expect from young Poles in the future? A cross-sectional, representative survey., International Journal of Occupational Medicine and Environmental Health, 2025, vol. 38, nr 4, s.1-13. DOI:10.13075/ijomeh.1896.02595</div>                                                            </div>
+                            <div class="form-group">
+                                <label>Osiągnięcia w zakresie praw własności przemysłowej (jeśli dotyczy)</label>
+                                <div class="well well-sm well-wn">nie dotyczy</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Rola w projekcie</label>
+                                <div class="well well-sm well-wn">Inżynier uczenia maszynowego</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Wymiar zaangażowania w projekcie</label>
+                                <div class="well well-sm well-wn">84h miesięcznie, 0.5 FTE (Zadanie 2, Zadanie 4, Zadanie 6, Zadanie 8, Zadanie 10, Zadanie 12, Zadanie 13), dodatek zadaniowy - SGGW</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Czy jest pracownikiem Wnioskodawcy/Lidera Konsorcjum/ Konsorcjanta?</label>
+                                <div class="well well-sm well-wn">Tak</div>
+                            </div>
+                                                                                        <div class="form-group">
+                                    <label>Nazwa Wnioskodawcy/Lidera Konsorcjum/ Konsorcjanta</label>
+                                    <div class="well well-sm well-wn">Wnioskodawca 2</div>
+                                </div>
+                                                    </div>
+
+                    </div>
+                                    <div class="well bordered-bottom bordered-top bordered-palegreen" id="nowa_334449">
+
+                        <div class="form-group" id="nowosc_en_e">
+                            <div class="row">
+                                <div class="col-md-2">
+                                    <label>Imię</label>
+                                    <div class="well well-sm well-wn">Krzysztof</div>
+                                </div>
+                                <div class="col-md-2">
+                                    <label>Nazwisko</label>
+                                    <div class="well well-sm well-wn">Gajowniczek</div>
+                                </div>
+                                <div class="col-md-2">
+                                    <label>Wykształcenie</label>
+                                    <div class="well well-sm well-wn">wyższe</div>
+                                </div>
+                                <div class="col-md-4">
+                                    <label>Tytuł naukowy/stopień naukowy (jeśli dotyczy)</label>
+                                    <div class="well well-sm well-wn">dr hab. prof. SGGW</div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <label>ORCID (jeśli dotyczy) </label>
+                                    <div class="well well-sm well-wn">0000-0001-6953-8907</div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Doświadczenie zawodowe  </label>
+                                <div class="well well-sm well-wn">Krzysztof Gajowniczek posiada bogate i udokumentowane doświadczenie w realizacji prac badawczo-rozwojowych w obszarze informatyki technicznej, sztucznej inteligencji oraz analizy danych. Motywem przewodnim jego działalności naukowej jest tworzenie, rozwój oraz praktyczne zastosowanie metod uczenia maszynowego, uczenia głębokiego oraz statystyki obliczeniowej do budowy systemów wspierających procesy decyzyjne w praktyce gospodarczej i inżynierii.<br />
+<br />
+W okresie ostatnich 5 lat Krzysztof Gajowniczek intensywnie realizował prace B+R o wysokim poziomie merytorycznym i aplikacyjnym, czego potwierdzeniem są liczne publikacje w renomowanych czasopismach międzynarodowych (Entropy, Energies, Expert Systems with Applications, SoftwareX, Electronics) oraz uzyskane nagrody naukowe. Wielokrotnie otrzymywał indywidualne nagrody JM Rektora SGGW za osiągnięcia naukowe (lata 2021&ndash;2025), a w 2022 roku został laureatem Stypendium Ministra Edukacji i Nauki dla wybitnych młodych naukowców.<br />
+<br />
+Krzysztof Gajowniczek posiada doświadczenie w kierowaniu projektami badawczo-rozwojowymi, w tym jako kierownik projektu NCN &bdquo;Prognozowanie zapotrzebowania na energię elektryczną z wykorzystaniem inteligentnych systemów pomiarowych&rdquo;, obejmującego rozwój i walidację algorytmów sztucznej inteligencji do analizy danych pochodzących z systemów smart metering. Projekt został zakończony z pełnym sukcesem merytorycznym.<br />
+<br />
+Jego dorobek obejmuje ponad 50 publikacji naukowych, wysokie wskaźniki bibliometryczne (h-index Scopus 15, WoS 14) oraz liczne promotorstwa. Pełni również kluczowe funkcje organizacyjne, m.in. kierownika Katedry Sztucznej Inteligencji oraz przewodniczącego Rady Dyscypliny Informatyki Technicznej i Telekomunikacji. Całokształt dorobku potwierdza wysokie kompetencje Krzysztofa Gajowniczka w planowaniu, realizacji i koordynacji prac badawczo-rozwojowych o charakterze naukowym i aplikacyjnym.</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Najważniejsze publikacje naukowe związane ze sztuczną inteligencją (jeśli dotyczy)</label>
+                                <div class="well well-sm well-wn">Szymański Michał, Bator Marcin, Gajowniczek Krzysztof: Error metrics in modelling and optimization of the straight-core lossy mode resonance-based sensors, Advances in Science and Technology Research Journal, 2025, vol. 19, nr 10, s.436-443. DOI:10.12913/22998624/207623</div>                                <div class="well well-sm well-wn">Sadowska Maria, Gajowniczek Krzysztof: Simulation Study on How Input Data Affects Time-Series Classification Model Results, Entropy, 2025, vol. 27, nr 6, s.1-20, Numer artykułu:624. DOI:10.3390/e27060624</div>                                <div class="well well-sm well-wn">Szymański Michał, Kosiel Kamil, Huk Roman, Gajowniczek Krzysztof: LMR: A software for modeling and reverse optimization of straight-core lossy mode resonance (LMR) based sensors, Expert Systems with Applications, 2024, vol. 251, s.1-13, Numer artykułu:123925. DOI:10.1016/j.eswa.2024.123925</div>                                <div class="well well-sm well-wn">Gajowniczek Krzysztof, Ząbkowski Tomasz, Krupa Artur, Szczesny Wiesław: GradeStat: An R package for grade correspondence analysis, SoftwareX, 2024, vol. 27, s.1-7, Numer artykułu:101790. DOI:10.1016/j.softx.2024.101790
+</div>                                <div class="well well-sm well-wn">Ząbkowski Tomasz, Gajowniczek Krzysztof, Brożyna Jacek, Matejko Grzegorz: Matching Electricity Footprint of Commercial Customers to Industry-Specific Profiles for Enhanced Power Management, Energies, 2024, vol. 17, nr 23, s.1-14, Numer artykułu:6120. DOI:10.3390/en17236120</div>                                                            </div>
+                            <div class="form-group">
+                                <label>Osiągnięcia w zakresie praw własności przemysłowej (jeśli dotyczy)</label>
+                                <div class="well well-sm well-wn">nie dotyczy</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Rola w projekcie</label>
+                                <div class="well well-sm well-wn">Architekt modeli AI</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Wymiar zaangażowania w projekcie</label>
+                                <div class="well well-sm well-wn">84h miesięcznie, 0.5 FTE (Zadanie 2, Zadanie 4, Zadanie 6, Zadanie 8, Zadanie 10, Zadanie 12, Zadanie 13), dodatek zadaniowy - SGGW</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Czy jest pracownikiem Wnioskodawcy/Lidera Konsorcjum/ Konsorcjanta?</label>
+                                <div class="well well-sm well-wn">Tak</div>
+                            </div>
+                                                                                        <div class="form-group">
+                                    <label>Nazwa Wnioskodawcy/Lidera Konsorcjum/ Konsorcjanta</label>
+                                    <div class="well well-sm well-wn">Wnioskodawca 2</div>
+                                </div>
+                                                    </div>
+
+                    </div>
+                                    <div class="well bordered-bottom bordered-top bordered-palegreen" id="nowa_334585">
+
+                        <div class="form-group" id="nowosc_en_e">
+                            <div class="row">
+                                <div class="col-md-2">
+                                    <label>Imię</label>
+                                    <div class="well well-sm well-wn">Cezary</div>
+                                </div>
+                                <div class="col-md-2">
+                                    <label>Nazwisko</label>
+                                    <div class="well well-sm well-wn">Jankowski</div>
+                                </div>
+                                <div class="col-md-2">
+                                    <label>Wykształcenie</label>
+                                    <div class="well well-sm well-wn">Wyższe</div>
+                                </div>
+                                <div class="col-md-4">
+                                    <label>Tytuł naukowy/stopień naukowy (jeśli dotyczy)</label>
+                                    <div class="well well-sm well-wn">dr.</div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <label>ORCID (jeśli dotyczy) </label>
+                                    <div class="well well-sm well-wn"></div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Doświadczenie zawodowe  </label>
+                                <div class="well well-sm well-wn">Cezary Jankowski jest doświadczonym inżynierem AI/ML oraz Python Data Scientist, specjalizującym się w budowie end-to-end rozwiązań machine learning, inżynierii cech, ewaluacji modeli oraz projektowaniu systemów metryk i raportowania jakości. Posiada stopień doktora z informatyki oraz wieloletnią praktykę w systemach klasy produkcyjnej związanych z detekcją nadużyć/botów, gdzie kluczowe są: kontrola jakości danych, odporność na ataki, obserwowalność, reprodukowalność i ścieżka audytu decyzji.<br />
+<br />
+Doświadczenie zawodowe:<br />
+(1) 07.2017 &ndash; obecnie: Senior Python Data Scientist, Nethone<br />
+Zakres: rozwój systemu fraud detection/prevention; analizy danych na potrzeby rozwoju i oceny produktu; pełny cykl rozwoju ML (feature engineering, budowa, selekcja i ewaluacja modeli); prace badawcze nad fingerprintingiem (m.in. locality-sensitive hashes), bot detection; budowa i utrzymanie systemu metryk oraz raportów technicznych (PostgreSQL, AWS Athena, Snowflake, EMR/PySpark); rozwój systemu wzbogacania danych (Aiohttp, integracje z API i listy blokad).<br />
+<br />
+(2) 10.2015 &ndash; 06.2017: R&amp;D Python Data Scientist, Daftcode<br />
+Zakres: badania i rozwój bibliotek profilowania użytkownika wykorzystywanych w systemach antyfraudowych; prace R&amp;D nad fingerprintingiem, wykrywaniem spoofingu, analizą odcisków sieciowych (proxy/VPN/TOR) oraz systemem sygnałów łączącym wiedzę domenową i metryki w formie użytecznej operacyjnie.<br />
+<br />
+(3) 03.2015 &ndash; 09.2015: Software Engineer, Orange Labs Poland<br />
+Zakres: rozwój aplikacji do optymalizacji zużycia energii infrastruktury sieciowej; rozwój i utrzymanie systemu telemetrycznego; refaktoryzacja kodu i rozwój funkcji biznesowych.<br />
+<br />
+(4) 08.2013 &ndash; 10.2013: Engineering Intern, Orange Labs Poland<br />
+Zakres: badania nad optymalizacją sieci FTTX z wykorzystaniem programowania liniowego oraz implementacja aplikacji desktopowej wspierającej proces optymalizacji.</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Najważniejsze publikacje naukowe związane ze sztuczną inteligencją (jeśli dotyczy)</label>
+                                <div class="well well-sm well-wn">Jankowski, Cezary &amp; Reda, Damian &amp; Mańkowski, Michał &amp; Borowik, Grzegorz. (2015). Discretization of data using Boolean transformations and information theory based evaluation criteria. Bulletin of the Polish Academy of Sciences, Technical Sciences. 63. 923-932. 10.1515/bpasts-2015-0105. </div>                                <div class="well well-sm well-wn">Jankowski, Cezary &amp; Borowik, Grzegorz &amp; Kowalski, Karol. (2014). Dyskretyzacja danych numerycznych metodami przekształceń boolowskich. Przegląd Telekomunikacyjny i Wiadomości Telekomunikacyjne. LXXXVII. 1334-1342. </div>                                <div class="well well-sm well-wn">Jankowski, Cezary &amp; Mańkowski, Michał &amp; Zbierzchowski, Bogdan. (2014). Zastosowanie eksploracji danych w telekomunikacji. Przegląd Telekomunikacyjny i Wiadomości Telekomunikacyjne 10/2014; 1329--1334. </div>                                <div class="well well-sm well-wn">Borowik, Grzegorz &amp; Łuba, Tadeusz &amp; Jankowski, Cezary &amp; Mańkowski, Michał. (2015). Decision Table Decomposition for Further Rule Induction. 10.1109/APCASE.2015.25. </div>                                <div class="well well-sm well-wn">Łuba, Tadeusz &amp; Borowik, Grzegorz &amp; Kowalski, Karol &amp; Pecio, Paweł &amp; Jankowski, Cezary &amp; Mańkowski, Michał. (2014). Rola i znaczenie syntezy logicznej w eksploracji danych dla potrzeb telekomunikacji i medycyny. Przegląd Telekomunikacyjny i Wiadomości Telekomunikacyjne. LXXXVII. 110-116. </div>                                                            </div>
+                            <div class="form-group">
+                                <label>Osiągnięcia w zakresie praw własności przemysłowej (jeśli dotyczy)</label>
+                                <div class="well well-sm well-wn"></div>
+                            </div>
+                            <div class="form-group">
+                                <label>Rola w projekcie</label>
+                                <div class="well well-sm well-wn">Inżynier AI/ML 3</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Wymiar zaangażowania w projekcie</label>
+                                <div class="well well-sm well-wn">1 etat: zad. 1 &ndash; 2 m-ce (168 godz./m-c), zad. 3 &ndash; 2 m-ce (168), zad. 7 &ndash; 4 m-ce (168), zad. 11 &ndash; 12 m-cy (168) oraz zad. 14 &ndash; 12 m-cy (168).</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Czy jest pracownikiem Wnioskodawcy/Lidera Konsorcjum/ Konsorcjanta?</label>
+                                <div class="well well-sm well-wn">Tak</div>
+                            </div>
+                                                                                        <div class="form-group">
+                                    <label>Nazwa Wnioskodawcy/Lidera Konsorcjum/ Konsorcjanta</label>
+                                    <div class="well well-sm well-wn">Wnioskodawca 1</div>
+                                </div>
+                                                    </div>
+
+                    </div>
+                                    <div class="well bordered-bottom bordered-top bordered-palegreen" id="nowa_334587">
+
+                        <div class="form-group" id="nowosc_en_e">
+                            <div class="row">
+                                <div class="col-md-2">
+                                    <label>Imię</label>
+                                    <div class="well well-sm well-wn">Mikołaj</div>
+                                </div>
+                                <div class="col-md-2">
+                                    <label>Nazwisko</label>
+                                    <div class="well well-sm well-wn">Stryja</div>
+                                </div>
+                                <div class="col-md-2">
+                                    <label>Wykształcenie</label>
+                                    <div class="well well-sm well-wn">wyższe</div>
+                                </div>
+                                <div class="col-md-4">
+                                    <label>Tytuł naukowy/stopień naukowy (jeśli dotyczy)</label>
+                                    <div class="well well-sm well-wn">mgr inż.</div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <label>ORCID (jeśli dotyczy) </label>
+                                    <div class="well well-sm well-wn">0000-0002-8722-3244</div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Doświadczenie zawodowe  </label>
+                                <div class="well well-sm well-wn">Mikołaj Stryja jest doktorantem w Delft University of Technology, gdzie rozwija algorytmy głębokiego uczenia do personalizacji planowania radioterapii, szczególnie terapii protonowej. Specjalizuje się w implementacji, treningu, ewaluacji i utrzymaniu dedykowanych modeli DNN.<br />
+<br />
+Doświadczenie zawodowe:<br />
+(1) 2022 - obecnie: PHD Candidate, Technische Universiteit Delft<br />
+Prowadzi badania nad zastosowaniem zaawansowanych technik uczenia głębokiego, wspierających procesy leczenia w radioterapii. Odpowiada za projektowanie i testowanie algorytmów, które mają na celu przyśpieszenia obliczania trójwymiarowego rozkłady dawki, przy zachowaniu precyzji oraz usprawnienia procesu planowania dzięki symulacji dużej ilości scenariuszy. Wyniki prowadzonych badań mają na celu zwiększenie bezpieczeństwa oraz precyzji radioterapii protonowej.<br />
+<br />
+(2) 2021 - 2023: Machine Learning Specialist, Graylight Imaging<br />
+Był odpowiedzialny za implementację algorytmów głębokich sieci neuronowych, z wykorzystaniem frameworku Keras oraz PyTorch, do segmentacji na podstawie trójwymiarowego obrazu angiografii komputerowej topologii naczyń wieńcowych. Celem pracy była precyzyjna segmentacja na podstawie której przeprowadzane były symulację rozkładu ciśnienia w naczyniach wieńcowych na potrzeby diagnostyki nieinwazyjnej.<br />
+<br />
+(3) 2019 - 2021: CEO &amp; Team Leader Machine Learning, AGH Medical Technology<br />
+Odpowiadał za rozwój strategii organizacji, a także za wdrażanie nowych rozwiązań technologicznych, wspierających rozwój działalności badawczej i komercyjnej.<br />
+<br />
+(4) 2019 - 2021: Software Engineer, Aptiv<br />
+Wykorzystując technologie C/C++ oraz Python, Mikołaj projektował środowisko testowe, które pozwalało na precyzyjną symulację komponentów sterowanych elektrycznie, w szczególności ich mechaniki, co pozwalało na symulację różnych parametrów bez konieczności budowy kosztownych prototypów fizycznych.</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Najważniejsze publikacje naukowe związane ze sztuczną inteligencją (jeśli dotyczy)</label>
+                                <div class="well well-sm well-wn">Stryja, Mikołaj &amp; Perkó, Zolt&aacute;n &amp; Lathouwers, D.. (2025). 2060 Angle dependent dose transformer algorithm for fast proton therapy dose calculations. Radiotherapy and Oncology. 206. S2692-S2695. 10.1016/S0167-8140(25)00817-5. </div>                                <div class="well well-sm well-wn">Szkodny, Dominika &amp; Wróblewska-Czajka, Ewa &amp; Stryja, Mikolaj &amp; Gara, Filip &amp; Wylegala, Edward. (2024). Exploring the Potential of an Eye Tissue Donor Reporting App in Enhancing the Procurement of Corneal Donors: Mixed Methods Observational Study. JMIR formative research. 8. e50398. 10.2196/50398. </div>                                <div class="well well-sm well-wn">Szkodny, Dominika &amp; Wróblewska-Czajka, Ewa &amp; Stryja, Mikolaj &amp; Gara, Filip &amp; Wylegala, Edward. (2023). A Web Application for Reporting Eye Donors: Idea, Development and Doctor&#039;s Opinion. Transplantation Proceedings. 55. 10.1016/j.transproceed.2023.07.025. </div>                                <div class="well well-sm well-wn">Malawski, Filip &amp; Goslinski, Jaroslaw &amp; Stryja, Mikolaj &amp; Jesionek, Katarzyna &amp; Kostur, Marcin &amp; Miszalski-Jamka, Karol &amp; Nalepa, Jakub. (2022). Deep Learning Meets Computational Fluid Dynamics to Assess CAD in CCTA. 10.1007/978-3-031-17721-7_2. </div>                                                                                            </div>
+                            <div class="form-group">
+                                <label>Osiągnięcia w zakresie praw własności przemysłowej (jeśli dotyczy)</label>
+                                <div class="well well-sm well-wn"></div>
+                            </div>
+                            <div class="form-group">
+                                <label>Rola w projekcie</label>
+                                <div class="well well-sm well-wn">Architekt Oprogramowania</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Wymiar zaangażowania w projekcie</label>
+                                <div class="well well-sm well-wn">1 etat: zad. 1 &ndash; 2 m-ce (168 godz./m-c), zad. 3 &ndash; 2 m-ce (168), zad. 7 &ndash; 4 m-ce (168), zad. 11 &ndash; 12 m-cy (168) oraz zad. 14 &ndash; 12 m-cy (168).</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Czy jest pracownikiem Wnioskodawcy/Lidera Konsorcjum/ Konsorcjanta?</label>
+                                <div class="well well-sm well-wn">Tak</div>
+                            </div>
+                                                                                        <div class="form-group">
+                                    <label>Nazwa Wnioskodawcy/Lidera Konsorcjum/ Konsorcjanta</label>
+                                    <div class="well well-sm well-wn">Wnioskodawca 1</div>
+                                </div>
+                                                    </div>
+
+                    </div>
+                                    <div class="well bordered-bottom bordered-top bordered-palegreen" id="nowa_334589">
+
+                        <div class="form-group" id="nowosc_en_e">
+                            <div class="row">
+                                <div class="col-md-2">
+                                    <label>Imię</label>
+                                    <div class="well well-sm well-wn">Michał</div>
+                                </div>
+                                <div class="col-md-2">
+                                    <label>Nazwisko</label>
+                                    <div class="well well-sm well-wn">Pogoda</div>
+                                </div>
+                                <div class="col-md-2">
+                                    <label>Wykształcenie</label>
+                                    <div class="well well-sm well-wn">wyższe</div>
+                                </div>
+                                <div class="col-md-4">
+                                    <label>Tytuł naukowy/stopień naukowy (jeśli dotyczy)</label>
+                                    <div class="well well-sm well-wn">mgr inż.<br />
+</div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <label>ORCID (jeśli dotyczy) </label>
+                                    <div class="well well-sm well-wn">0000-0002-5011-5573</div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Doświadczenie zawodowe  </label>
+                                <div class="well well-sm well-wn">Michał Pogoda-Rosikon jest inżynierem AI/ML specjalizującym się w NLP oraz systemach wyszukiwania/neural search i RAG. Posiada doświadczenie w prowadzeniu prac B+R i budowie rozwiązań opartych o modele językowe, w tym w projektowaniu pipeline&rsquo;ów przetwarzania tekstu, doborze i ocenie modeli oraz wdrażaniu prototypów do postaci produktów. Jest współautorem publikacji naukowych z obszaru klasyfikacji tekstu, restauracji interpunkcji, lexical substitution i neural search, a równolegle rozwija działalność produktową jako współzałożyciel firmy tworzącej rozwiązania AI dla organizacji.<br />
+<br />
+Doświadczenie zawodowe:<br />
+(1) 12.2021 &ndash; obecnie: CEO &amp; Co-Founder, bards.ai<br />
+Zakres: prowadzenie zespołu badawczo-inżynierskiego realizującego prace R&amp;D w obszarze AI/ML (w szczególności NLP), budowa PoC i rozwój rozwiązań ML/LLM do zastosowań produktowych.<br />
+(2) 07.2020 &ndash; 09.2023: NLP Researcher, CLARIN-PL<br />
+Zakres: prace badawcze nad zastosowaniami NLP dla języka polskiego, m.in. topic modeling, korekta tekstu pochodzącego z ASR oraz neural search; udział w pracach nad metodami i eksperymentami.<br />
+(3) 07.2019 &ndash; 07.2020: C++ Engineer, Metrological<br />
+Zakres: rozwój oprogramowania wspierającego urządzenia typu set-top box, praca inżynierska nad komponentami systemu.<br />
+(4) 10.2018 &ndash; 07.2020: Co-founder &amp; Embedded Software Engineer, Umbra Ink<br />
+Zakres: prace badawczo-rozwojowe nad algorytmem i oprogramowaniem sterującym urządzeniem do precyzyjnego mieszania kolorów (kontrola powtarzalności i precyzji procesu).<br />
+<br />
+</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Najważniejsze publikacje naukowe związane ze sztuczną inteligencją (jeśli dotyczy)</label>
+                                <div class="well well-sm well-wn">Gawron, Karol &amp; Wojtasik, Konrad &amp; Bojanowski, Bartłomiej &amp; Janz, Arkadiusz &amp; Kocoń, Jan &amp; Krupa, Tomasz &amp; Kukałowicz, Agnieszka &amp; Miłkowski, Piotr &amp; Piasecki, Maciej &amp; Pogoda, Michał &amp; Ropiak, Norbert &amp; Swędrowski, Michał &amp; Walentynowicz, Wiktor. (2022). Multi-module Natural Language Search Engine for Travel Offers. 10.1007/978-3-031-16210-7_6. </div>                                <div class="well well-sm well-wn">Gawron, Karol &amp; Wojtasik, Konrad &amp; Bojanowski, Bartłomiej &amp; Janz, Arkadiusz &amp; Kocoń, Jan &amp; Krupa, Tomasz &amp; Kukałowicz, Agnieszka &amp; Miłkowski, Piotr &amp; Piasecki, Maciej &amp; Pogoda, Michał &amp; Ropiak, Norbert &amp; Swędrowski, Michał &amp; Walentynowicz, Wiktor. (2022). Multi-module Natural Language Search Engine for Travel Offers. 10.1007/978-3-031-16210-7_6. </div>                                <div class="well well-sm well-wn">Gawron, Karol &amp; Pogoda, Michał &amp; Ropiak, Norbert &amp; Swędrowski, Michał &amp; Kocoń, Jan. (2021). Deep Neural Language-agnostic Multi-task Text Classifier. 10.1109/ICDMW53433.2021.00023. </div>                                <div class="well well-sm well-wn">Pogoda, Michał &amp; Oleksy, Marcin &amp; Wojtasik, Konrad &amp; Walkowiak, Tomasz &amp; Bojanowski, Bartosz. (2023). Open versus Closed: A Comparative Empirical Assessment of Automated News Article Tagging Strategies. Procedia Computer Science. 225. 3203-3212. 10.1016/j.procs.2023.10.314. </div>                                <div class="well well-sm well-wn">Ropiak, Norbert &amp; Gniewkowski, Mateusz &amp; Swędrowski, Michał &amp; Pogoda, Michał &amp; Gawron, Karol &amp; Bojanowski, Bartłomiej &amp; Walkowiak, Tomasz. (2023). How to select samples for active learning? Document clustering with active learning methodology. 42-50. 10.1109/ICECCS59891.2023.00015. </div>                                                            </div>
+                            <div class="form-group">
+                                <label>Osiągnięcia w zakresie praw własności przemysłowej (jeśli dotyczy)</label>
+                                <div class="well well-sm well-wn"></div>
+                            </div>
+                            <div class="form-group">
+                                <label>Rola w projekcie</label>
+                                <div class="well well-sm well-wn">Inżynier AI/ML 1</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Wymiar zaangażowania w projekcie</label>
+                                <div class="well well-sm well-wn">1 etat: zad. 1 &ndash;2 m-ce (168 godz./m-c), zad. 3 &ndash;2 m-ce (168), zad. 5 &ndash;2 m-ce (168), zad. 7 &ndash;4 m-ce (168), zad. 9 &ndash;2 m-ce (168), zad. 11 &ndash; 12 m-cy (168), zad. 14 &ndash; 12 m-cy (168), zad. 15 &ndash; 4 m-ce (168)</div>
+                            </div>
+                            <div class="form-group">
+                                <label>Czy jest pracownikiem Wnioskodawcy/Lidera Konsorcjum/ Konsorcjanta?</label>
+                                <div class="well well-sm well-wn">Nie</div>
+                            </div>
+                                                            <div class="form-group">
+                                    <label>Oświadczam, że została zawarta umowa warunkowa o współpracy   </label>
+                                    <div class="well well-sm well-wn">Tak</div>
+                                </div>
+                                                                                        <div class="form-group">
+                                    <label>Nazwa Wnioskodawcy/Lidera Konsorcjum/ Konsorcjanta</label>
+                                    <div class="well well-sm well-wn">Wnioskodawca 1</div>
+                                </div>
+                                                    </div>
+
+                    </div>
+                            </div>
+
+            <div class="form-title">
+                Pozostały personel B+R (jeśli dotyczy)
+            </div>
+            <div class="form-group">
+                <div class="well well-sm well-wn">Personel B+R po stronie SGGW - (Zadania: 2, 4, 6, 8, 10, 12, 13), dodatki zadaniowe <br />
+1. Analityk danych, dr inż. Izabella Antoniuk - 84h miesięcznie, 0,5 FTE <br />
+2. Ekspert ds. modelowania statystycznego, dr inż. Diana Dziewa-Dawidczyk - 84h miesięcznie, 0,5 FTE <br />
+3. Inżynier MLOps, mgr inż. Oleksandr Fedoruk - 84h miesięcznie, 0,5 FTE <br />
+4. Naukowiec badawczy w dziedzinie ML, dr hab. inż. Leszek Chmielewski, prof. SGGW - 84h miesięcznie, 0,5 FTE <br />
+5. Inżynier NLP, dr hab. Bartosz Świderski, prof. SGGW - 84h miesięcznie, 0,5 FTE <br />
+6. Inżynier głębokiego uczenia multimodalnego, dr inż. Paweł Hoser - 84h miesięcznie, 0,5 FTE <br />
+7. Inżynier głębokiego uczenia, dr inż. Urszula Grzybowska - 84h miesięcznie, 0,5 FTE <br />
+8. Specjalista ds. optymalizacji hiperparametrów,dr inż. Marcin Ziółkowski - 84h miesięcznie, 0,5 FTE <br />
+9. Specjalista ds. modelowania matematycznego i AI, dr hab. inż. Ihor Atamaniuk, prof. SGGW - 84h miesięcznie, 0,5 FTE <br />
+10. Specjalista ds. etykietowania danych, dr inż. Marcin Choiński - 84h miesięcznie, 0,5 FTE <br />
+11. Specjalista ds. sieci neuronowych grafowych, dr hab. Joanna Landmesser, prof. SGGW - 84h miesięcznie, 0,5 FTE <br />
+12. Badacz uczenia maszynowego, dr inż. Mariola Chrzanowska - 84h miesięcznie, 0,5 FTE <br />
+13. Analityk jakości danych, dr inż. Michał Gostkowski - 84h miesięcznie, 0,5 FTE <br />
+14. Naukowiec danych, dr inż. Tomasz Ząbkowski - 84h miesięcznie, 0.5 FTE <br />
+15. Naukowiec badawczy w dziedzinie AI, dr hab. inż. Arkadiusz Orłowski, prof. SGGW - 55 h miesięcznie, 0,33 FTE<br />
+16. Specjalista ds. XAI	dr hab. inż. Bartłomiej Kubica - 55 h miesięcznie, 0,33 FTE<br />
+17. Inżynier promptów, mgr inż. Konrad Maleńczak- 40h miesięcznie, 0,24 FTE <br />
+18. Specjalista ds. sieci neuronowych, dr inż. Piotr Wrzeciono- 40h miesięcznie, 0,24 FTE<br />
+<br />
+Personel B+R po stronie JETLABS &ndash; (Zadania: 1, 3, 5, 7, 9, 11, 14, 15)<br />
+1. Deweloper (Node.js) 1, mgr Filip Gara &ndash; 168h miesięcznie, 1,0 FTE<br />
+2. Deweloper (Node.js) 2, mgr Krzysztof Wisznarewski &ndash; 168h miesięcznie, 1,0 FTE<br />
+3. Deweloper (React) 1, inż. Edward Arechwa &ndash; 168h miesięcznie, 1,0 FTE<br />
+4. Deweloper (React) 2, inż. Michał Wołek &ndash; 168h miesięcznie, 1,0 FTE<br />
+5. Tester Automatyzacji, Helena Pawłowska &ndash; 168h miesięcznie, 1,0 FTE<br />
+6. Projektant UI/UX, Karolina Zielińska &ndash; 168h miesięcznie, 1,0 FTE<br />
+7. Ekspert ds. modelowania statystycznego, mgr Michał Węgrzynowski &ndash; 168h miesięcznie, 1,0 FTE<br />
+8. Specjalista ds. analiz przestrzennych, mgr Łukasz Chowański &ndash; 168h miesięcznie, 1,0 FTE<br />
+9. Ekspert ds. GIS, mgr inż. Witold Ciżmowski &ndash; 168h miesięcznie, 1,0 FTE<br />
+10. Specjalista ds. cyberbezpieczeństwa, mgr Jakub Spórna &ndash; 168h miesięcznie, 1,0 FTE<br />
+11. Referent ds. automatyzacji, mgr inż. Adam Pogorzelski &ndash; 168h miesięcznie, 1,0 FTE<br />
+12. Inżynier AI/ML 2, mgr inż. Michał Swędrowski &ndash; 168h miesięcznie, 1,0 FTE<br />
+13. Inżynier AI/ML 4, inż. Marcin Mostek &ndash; 168h miesięcznie, 1,0 FTE<br />
+14. Inżynier AI/ML 5, mgr inż. Damian Kuna-Broniowski &ndash; 168h miesięcznie, 1,0 FTE</div>
+            </div>
+
+            <div class="form-title">
+                Kadra B+R planowana do zaangażowania (jeśli dotyczy)
+            </div>
+            <div class="form-group">
+                <div class="well well-sm well-wn"></div>
+            </div>
+
+        </div>
+
+        </div>
+    </div>                                                                
+                                                
+                        
+        
+                                
+                    
+    </div>
+
+</div>
+<!-- footer --->
+</div>
+<!-- /kontener treci -->
+<!-- glowny kontner -->
+</div>
+
+<script src="../assets/js/jquery-3.6.0.min.js?1770999189"></script>
+<script src="../assets/js/jquery-migrate-3.3.2.min.js?1770999189"></script>
+<script src="../assets/js/bootstrap.min.js?1770999189"></script>
+<script src="../assets/js/slimscroll/jquery.slimscroll.min.js?1770999189"></script>
+<script src="../assets/js/szafirsdk-module.js?1770999189"></script>
+
+<script src="../assets/js/beyond.js?1770999189"></script>
+<script src="../assets/js/logoutonclose.js?1770999189"></script>
+<script src="../assets/js/sessionUpdater.js?1770999189"></script>
+<script src="../assets/js/jquery.cookie.js?1770999189"></script>
+<script type="text/javascript" src="../assets/js/wcag.js?1770999189"></script>
+
+
+
+
+<script src="assets/js/ncbr.js"></script>
+<script>
+
+    $(document).ready(function () {
+
+        $("#odswiezAlokacje").click(function () {
+            $.getJSON('wniosek_ajax.php?a=get_uzyta_alokacja&id=1099', function (data) {
+                if(data.alokacja.length){
+                    $('#uzytaAlokacja').html(data.alokacja);
+                    $('#limitAlokacji').html(data.procent_limitu);
+                    $('#czasNaZlozenie').html(data.czas_do_konca);
+                }
+            });
+        });
+    });
+</script>
+</div>
+</div>
+ <div class="modal fade bs-example-modal-sm"
+     tabindex="-1"
+     role="dialog"
+     aria-labelledby="mySmallModalLabel"
+     aria-hidden="true"
+     id="session-destroyed-modal">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+
+            <div class="modal-header bordered-blue">
+                <h4 class="modal-title" id="mySmallModalLabel">Sesja</h4>
+            </div>
+            <div class="modal-body">
+                <p>
+                    Twoja sesja wygasła.</br>
+                    Zaloguj się ponownie.                </p>
+            </div>
+            <div class="modal-footer">
+                <a href="/login.php" class="btn btn-success">Ok</a>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div> <div class="modal fade bs-example-modal-sm"
+     tabindex="-1"
+     role="dialog"
+     aria-labelledby="mySmallModalLabel"
+     aria-hidden="true"
+     id="session-timeout-modal">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+
+            <div class="modal-header bordered-blue">
+                <h4 class="modal-title" id="mySmallModalLabel">Sesja</h4>
+            </div>
+            <div class="modal-body">
+                <p>
+                    Twoja sesja wygaśnie.<br>
+                    Niezapisane dane zostaną utracone.                </p>
+            </div>
+            <div class="modal-footer">
+                <a href="/logout.php" class="btn btn-success">Wyloguj</a>
+                <button type="button" class="btn btn-info" data-dismiss="modal">OK</button>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div>
+ <script type="text/javascript">
+  $('#session-counter').hide();
+  let documentTitle = document.title;
+    var sessionUpdater = new sessionUpdater('applicant');
+  sessionUpdater
+          .onInit(function() {
+           $('#session-counter').css('display', 'inline-block');
+           console.log('init called');
+          })
+          .onSessionDestroy(function() {
+           $('#session-timeout-modal').modal('hide');
+           $('#session-destroyed-modal').modal({
+            keyboard: false,
+            backdrop: 'static'
+           });
+          })
+          .onCountDown(function(updater) {
+           let counter = $('#session-counter-time');
+           let min = Math.floor(parseInt(updater.sessionLifeTime) / 60);
+           let sec = parseInt(updater.sessionLifeTime) % 60;
+           let text = min + ':' + (sec < 10 ? '0' : '') + sec;
+           counter.text(text);
+           if (min >= 1) {
+            counter.css('color', 'white');
+            document.title = documentTitle;
+           } else {
+            counter.css('color', 'red');
+            counter.css('font-size', '17px');
+            document.title = text;
+            $('#session-timeout-modal').modal({
+             keyboard: false,
+             backdrop: 'static'
+            });
+           }
+
+          })
+          .listen();
+   </script>
+<footer class="footer bg-white padding-10" style="position: relative; bottom: 0; width: 100%">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Przydatne linki</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <a href="dokumenty/Instrukcja_uzytkownika_systemuLSI_2025.pdf" target="_blank">
+                            Instrukcja użytkownika
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Regulamin_Uzytkownika_Systemu_LSI_w_NCBR.pdf?20250124" target="_blank">
+                            Regulamin użytkownika
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Deklaracja_dostepnosci_serwisu_LSI1.pdf" target="_blank">
+                            Deklaracja dostępności
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Polityka_cookies_LSI1_2025.pdf" target="_blank">
+                            Polityka cookies
+                        </a>
+                    </li>
+                </ul>
+                <div class="row social-icons text-center">
+                    <div class="col-xs-2">
+                        <a href="https://x.com/NCBR_pl" target="_blank" aria-label="Platforma X" title="Platforma X">
+                            <img src="img/social-media/twitter-24x24.svg" alt="Platforma X">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://www.linkedin.com/company/ncbr" target="_blank" aria-label="LinkedIn" title="LinkedIn">
+                            <img src="img/social-media/linkedin-24x24.svg" alt="LinkedIn">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://facebook.com/NCBiR" target="_blank" aria-label="Facebook" title="Facebook">
+                            <img src="img/social-media/facebook-24x24.svg" alt="Facebook">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://www.youtube.com/channel/UCSwYM51VWLABKpUooM-enMg" target="_blank" aria-label="Youtube" title="Youtube">
+                            <img src="img/social-media/youtube-24x24.svg" alt="Youtube">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Punkt Kontaktowy</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <i class="fa fa-envelope-o"></i>
+                        <a href="mailto:info@ncbr.gov.pl">info@ncbr.gov.pl</a>
+                    </li>
+                    <li>
+                        <i class="fa fa-phone"></i>
+                        <a href="tel:+48 22 39 07 170">
+                            +48 22 39 07 170
+                        </a>
+                    </li>
+                    <li>
+                        <i class="fa fa-phone"></i>
+                        <a href="tel:+48 22 39 07 191">
+                            +48 22 39 07 191
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Obsługa generatora</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <i class="fa fa-envelope-o"></i>
+                        <a href="mailto:generator@ncbr.gov.pl">generator@ncbr.gov.pl</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <img src="img/ncbr_logo_nowe.png" alt="NCBR" class="img-responsive margin-top-10">
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const sideMenu = document.querySelector('.page-sidebar');
+    if (sideMenu) {
+        const footerRow = document.querySelector('footer');
+
+        function updateFooterWidth() {
+            const menuW = sideMenu.offsetWidth;
+            if (menuW > 0) {
+                footerRow.style.marginLeft = menuW + 'px';
+                footerRow.style.width = `calc(100% - ${ menuW }px)`;
+            } else {
+                footerRow.style.marginLeft = '0';
+                footerRow.style.width = '100%';
+            }
+        }
+
+        const ro = new ResizeObserver(updateFooterWidth);
+        ro.observe(sideMenu);
+
+        updateFooterWidth();
+    }
+</script>
+
+<a href="/botdeception.html" style='display:none'>login</a></body>
+</html>

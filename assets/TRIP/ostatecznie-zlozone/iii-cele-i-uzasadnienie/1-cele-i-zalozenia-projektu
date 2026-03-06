@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Generator Wniosków o Dofinansowanie NCBR</title>
+    <base href="https://lsi.ncbr.gov.pl/">
+    <!--[if lte IE 9]>
+    <script type="text/javascript">
+        window.location = "ie.html";
+    </script>
+    <![endif]-->
+    <meta name="description" content="Generator Wniosków o Dofinansowanie NCBR" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="author" content="Lamers.pl Maciej Strzałkowski " />
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+
+    <!--Style-->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="assets/css/font-awesome.min.css" rel="stylesheet" />
+
+    <!--design style-->
+    <link id="beyond-link" href="assets/css/beyond.min.css" rel="stylesheet" />
+    <link href="assets/css/typicons.min.css" rel="stylesheet" />
+    <link href="assets/css/animate.min.css" rel="stylesheet" />
+    <link id="skin-link" href="assets/css/skins/green.css" rel="stylesheet" type="text/css" />
+
+
+    <script src="assets/js/skins.min.js"></script>
+    <link href="assets/css/normal.css?1770999189" rel="stylesheet" />
+    <link href="assets/css/normal_font.css?1770999189" class="fonts_style" rel="stylesheet" />
+    <link href="assets/css/ncbr.css?1770999189" rel="stylesheet" />
+    <link href="assets/css/szafirsdk-styles.css?1770999189" rel="stylesheet" />
+    <link href="assets/js/toastr/toastr.min.css" rel="stylesheet" />
+
+    <noscript><meta http-equiv="refresh" content="0; url=nojs.html"></noscript>
+    <noscript> <style type="text/css"> .navbar { display:none; } .main-container  { display:none; } </style> <div class="noscriptmsg">Aby korzystać z serwisu musisz mieć włączoną w przeglądarce obsługę skryptów javascript.</div> </noscript>
+
+</head>
+
+<body data-szafirsdk-ready="yes">
+<!-- ładowanie -->
+<div class="loading-container">
+    <div class="loader"></div>
+</div>
+<!--  /ładowanie -->
+
+<div id="informacje-kotwica_gora_strony"></div>
+<div id="uwagi-kotwica_gora_strony"></div>
+<div id="zalaczniki-kotwica_gora_strony"></div>
+<div id="umowa-kotwica_gora_strony"></div>
+<div id="korespondencja-kotwica_gora_strony"></div>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="navbar-inner">
+        <div class="navbar-container">
+            <!-- logo -->
+            <div class="navbar-header pull-left">
+                <a href="/" class="navbar-brand">
+                    <small>
+                        <img src="img/logo.png?1" alt="" />
+                    </small>
+                </a>
+            </div>
+            <!-- /logo -->
+            <!-- Sidebar Collapse -->
+            <div class="sidebar-collapse" id="sidebar-collapse">
+                <i class="collapse-icon fa fa-bars"></i>
+            </div>
+            <div class="header-flex">
+                <!-- /Sidebar Collapse -->
+                <!-- konto --->
+                <div class="navbar-header pull-right">
+                    <div class="navbar-account">
+                        <ul class="account-area">
+                            <li>
+                                <a class="login-area dropdown-toggle" data-toggle="dropdown">
+                                    <div class="avatar" title="">
+                                    </div>
+                                    <section>
+                                        <h2><span class="profile"><span>JETLABS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ</span></span></h2>
+                                    </section>
+                                </a>
+                                <!--konto Dropdown-->
+                                <ul class="pull-right dropdown-menu dropdown-arrow dropdown-login-area">
+                                    <li class="username"><a>Instytucja</a></li>
+                                    <li class="email"><a>p.pijanowski@mysite.ai</a></li>
+
+                                    <li class="edit">
+                                        <a href="profil.php" class="pull-right">Ustawienia</a>
+                                    </li>
+
+                                    <li class="dropdown-footer">
+                                        <a href="logout.php">
+                                            Wyloguj                                        </a>
+                                    </li>
+                                </ul>
+                                <!--/konto  Dropdown-->
+                            </li>
+                            <!-- / -->
+
+                        </ul>
+                    </div>
+                </div>
+                <!-- /konto -->
+            </div>
+            <div class="navbar-header-text ">
+                <span>Generator Wniosków o Dofinansowanie</span>
+                <p id="session-counter">Do końca sesji: <span id="session-counter-time">15 min</span> </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- /Navbar -->
+<!-- głowny kontener -->
+<div class="main-container container-fluid">
+    <!-- kontener tresci -->
+    <div class="page-container page-container-min-height">
+<!-- Sidebar -->
+<div class="page-sidebar page-sidebar-wide" id="sidebar">
+    <!-- naglowek menu-->
+    <div class="sidebar-header-wrapper page-sidebar-wide">
+        <div id="header_wcag">
+    <button class="btn btn-xs btn-orange"  id='contrast' onclick="setContrast('on')">wersja kontrastowa</button>
+    <button class="btn btn-xs btn-default" id="contrast_off" onclick="setContrast('off')">wersja standardowa</button>
+    <a class="btn btn-xs btn-default font_change normal_font" href="javascript:void(0);"  onclick="setFont('normal')"  title="zmniejsz rozmiar czcionki">A</a>
+    <a class="btn btn-xs btn-default font_change bigger_font" href="javascript:void(0);" onclick="setFont('bigger')" title="powiększ rozmiar czcionki">A+</a>
+    <a class="btn btn-xs btn-default font_change the_bigest_font" href="javascript:void(0);" onclick="setFont('biggest')" title="powiększ rozmiar czcionki">A++</a>
+</div>    </div>
+    <!-- /naglowek menu -->
+
+    <!-- Sidebar Menu -->
+     <ul class="nav sidebar-menu sidebar-wide">
+                 <!--panel-->
+                    <li style="margin-top: 13px;">
+                <a href="index.php">
+                    <i class="menu-icon glyphicon glyphicon-home"></i>
+                    <span class="menu-text"> Panel</span>
+                </a>
+            </li>
+                                  <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">I. PROJEKT </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=1&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">1. Podstawowe informacje o projekcie </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=2&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">2. Klasyfikacja projektu</span>
+                </a>
+            </li>
+
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=3&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">3. Okres realizacji projektu</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">II. Wnioskodawca </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+                            <li >
+                    <a href="wniosek.php?a=v&s=2&d=1&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=RRKEfw9k7reRb6r0nO1o-oCsl36F_dC8Lfmb0ZXc2Xo">
+                        <span class="menu-text">Informacje o Wnioskodawcy 1</span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=2&d=1&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=6ustBOBoYuOjkT2T4Ln43nm44UJql1UZCJ0vtZXNwFk">
+                        <span class="menu-text">Informacje o Wnioskodawcy 2</span>
+                    </a>
+                </li>
+            
+
+
+        </ul>
+    </li>
+    <li class="active open">
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">III. CEL i UZASADNIENIE</span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li class="active">
+                <a href="wniosek.php?a=v&s=3&d=1&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">1. Cele i założenia projektu  </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=2&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">2. Innowacyjność rezultatów projektu</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=3&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">3. Korzyści z zastosowania wyników projektu w praktyce (wdrożenie wyników projektu)</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=4&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">4. Prawa własności intelektualnej </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=5&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">5. Efekt dyfuzji (jeśli dotyczy)</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">IV. OPIS PRAC BAD.-ROZW.</span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=1&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">1. Metodologia realizacji projektu</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=2&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">2. Opis prac badawczo-rozwojowych</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=3&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">3. Ryzyka w projekcie</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=4&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">4. Harmonogram realizacji projektu (wykres Gantta)</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">V. ZDOLNOŚĆ WNIOSKO. </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">1. Doświadczenie Wnioskodawcy/Lidera konsorcjum/Konsorcjanta</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=1&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=RRKEfw9k7reRb6r0nO1o-oCsl36F_dC8Lfmb0ZXc2Xo">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=1&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=6ustBOBoYuOjkT2T4Ln43nm44UJql1UZCJ0vtZXNwFk">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=2&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">2. Kadra naukowo-badawcza zaangażowana w projekt</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=3&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">3. Kadra zarządzająca projektem</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=4&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">4. Opis sposobu zarządzania projektem</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=5&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">5. Zasoby techniczne, WNiP</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">6. Podwykonawcy (jeśli dotyczy)</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=6&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=RRKEfw9k7reRb6r0nO1o-oCsl36F_dC8Lfmb0ZXc2Xo">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=6&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=6ustBOBoYuOjkT2T4Ln43nm44UJql1UZCJ0vtZXNwFk">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">7. Analiza zdolności do finansowej realizacji projektu</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=7&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=RRKEfw9k7reRb6r0nO1o-oCsl36F_dC8Lfmb0ZXc2Xo">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=7&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=6ustBOBoYuOjkT2T4Ln43nm44UJql1UZCJ0vtZXNwFk">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                    
+                </ul>
+            </li>
+
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">8. Etyka w zakresie sztucznej inteligencji</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=8&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=RRKEfw9k7reRb6r0nO1o-oCsl36F_dC8Lfmb0ZXc2Xo">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=8&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=6ustBOBoYuOjkT2T4Ln43nm44UJql1UZCJ0vtZXNwFk">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=9&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">9. Wpływ projektu na realizację zasady równości szans</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=10&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">10. Wpływ projektu na realizację zasady zrównoważonego rozwoju</span>
+                </a>
+            </li>
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php?a=v&s=6&d=1&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VI. CZĘŚĆ FINANSOWA </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+                            <li >
+                    <a href="wniosek.php" class="menu-dropdown">
+                        <span class="menu-text">Wnioskodawca 1 </span>
+                        <i class="menu-expand"></i>
+                    </a>
+
+
+                    <ul class="submenu">
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=1&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=RRKEfw9k7reRb6r0nO1o-oCsl36F_dC8Lfmb0ZXc2Xo">
+                                <span class="menu-text">1. WYNAGRODZENIA (W)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=2&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=RRKEfw9k7reRb6r0nO1o-oCsl36F_dC8Lfmb0ZXc2Xo">
+                                <span class="menu-text">2. PODWYKONAWSTWO (E)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=3&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=RRKEfw9k7reRb6r0nO1o-oCsl36F_dC8Lfmb0ZXc2Xo">
+                                <span class="menu-text">3. POZOSTAŁE KOSZTY BEZPOŚREDNIE (Op)</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                            <li >
+                    <a href="wniosek.php" class="menu-dropdown">
+                        <span class="menu-text">Wnioskodawca 2 </span>
+                        <i class="menu-expand"></i>
+                    </a>
+
+
+                    <ul class="submenu">
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=1&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=6ustBOBoYuOjkT2T4Ln43nm44UJql1UZCJ0vtZXNwFk">
+                                <span class="menu-text">1. WYNAGRODZENIA (W)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=2&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=6ustBOBoYuOjkT2T4Ln43nm44UJql1UZCJ0vtZXNwFk">
+                                <span class="menu-text">2. PODWYKONAWSTWO (E)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=3&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=6ustBOBoYuOjkT2T4Ln43nm44UJql1UZCJ0vtZXNwFk">
+                                <span class="menu-text">3. POZOSTAŁE KOSZTY BEZPOŚREDNIE (Op)</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                        <li >
+                <a href="wniosek.php?a=v&s=6&d=6&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">Budżet projektu podsumowanie</span>
+                </a>
+            </li>
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VII. WSKAŹNIKI </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=1&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">1. WSKAŹNIKI PRODUKTU </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=2&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">2. WSKAŹNIKI REZULTATU</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=3&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">
+                    <span class="menu-text">3. WSKAŹNIKI WPŁYWU</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li  >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VIII. OŚWIADCZENIA </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+
+                            <li >
+                    <a href="wniosek.php?a=v&s=8&d=1&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=RRKEfw9k7reRb6r0nO1o-oCsl36F_dC8Lfmb0ZXc2Xo">
+                        <span class="menu-text"> Wnioskodawca 1 </span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=8&d=1&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=6ustBOBoYuOjkT2T4Ln43nm44UJql1UZCJ0vtZXNwFk">
+                        <span class="menu-text"> Wnioskodawca 2 </span>
+                    </a>
+                </li>
+            
+
+
+        </ul>
+    </li>
+    <li  >
+        <a href="wniosek.php?a=v&s=9&d=1&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">IX. ZAŁĄCZNIKI </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=1&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=RRKEfw9k7reRb6r0nO1o-oCsl36F_dC8Lfmb0ZXc2Xo">
+                        <span class="menu-text"> Wnioskodawca 1 </span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=1&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=6ustBOBoYuOjkT2T4Ln43nm44UJql1UZCJ0vtZXNwFk">
+                        <span class="menu-text"> Wnioskodawca 2 </span>
+                    </a>
+                </li>
+            
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=3&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=RRKEfw9k7reRb6r0nO1o-oCsl36F_dC8Lfmb0ZXc2Xo">
+                        <span class="menu-text"> Ewaluacja - Wnioskodawca 1</span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=3&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&w=6ustBOBoYuOjkT2T4Ln43nm44UJql1UZCJ0vtZXNwFk">
+                        <span class="menu-text"> Ewaluacja - Wnioskodawca 2</span>
+                    </a>
+                </li>
+                    </ul>
+    </li>
+             </ul>
+    <!-- /Sidebar Menu -->
+</div>
+<!-- /Sidebar --><div class="page-content">
+    <!-- sciezka -->
+    <div class="page-breadcrumbs">
+        <ul class="breadcrumb">
+            <li>
+                <i class="fa fa-home"></i>
+                <a href="index.php">Główna</a>
+            </li>
+            <li class="active">INFOSTRATEG VIII</li>
+                            <li class="active"> <a href="wniosek.php?a=v&s=1&d=1&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc">Wniosek</a></li>
+                    </ul>
+    </div>
+    <!-- /sciezka -->
+    <!-- Page Head-->
+    <div class="page-header position-relative">
+        <div class="header-title">
+            <h1>
+                Wniosek o dofinansowanie
+            </h1>
+
+        </div>
+        <span style="padding-left: 20px">
+            <a href="pdf-ajax.php?e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc"  class="btn btn-default btn-xs" target="_blank" ><i class="fa fa-save"></i> generuj pdf</a>
+
+            <a href="wniosek_wydruk.php?a=w&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> wydruk</a>
+            <a href="ewaluacja_wydruk.php?a=w&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> wydruk ankiety ewaluacyjnej</a>                            <a href="wniosek.php?a=analiza_finansowa&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> sytuacja finansowa</a>
+                                                
+
+        </span>
+        <!--Head Button-->
+        <div class="header-buttons">
+
+            <a class="sidebar-toggler" href="#">
+                <i class="fa fa-arrows-h"></i>
+            </a>
+
+            <a class="fullscreen" id="fullscreen-toggler" href="#">
+                <i class="glyphicon glyphicon-fullscreen"></i>
+            </a>
+        </div>
+        <!--/Head Button-->
+    </div>
+    <!-- /Page Head -->
+
+    <div class="page-body">
+        <div id="pdf_loading" style="display: none;" class="alert alert-info">
+        </div>
+        
+                
+                                        
+                                                        
+         <div class="widget">
+    <div class="widget-header bordered-bottom bordered-palegreen bg-purple">
+        <span class="widget-caption">1. Cele i założenia projektu </span>
+                    </div>
+    <div class="widget-body">
+        <div>
+
+            <div class="form-title">
+                Cele i założenia projektu
+            </div>
+
+            <div class="form-group">
+                <label for="tytul_pl">  </label>
+                <div class="well well-sm well-wn "> Celem projektu TRIP (Turystyczny Radar Informacji i Prognoz) jest stworzenie ogólnopolskiej, państwowej platformy danych i analityki, która łączy wiele klas źródeł informacji o ruchu turystycznym w jeden spójny model, a następnie udostępnia wyniki w formie gotowych narzędzi operacyjnych: monitoringu, mapy, prognoz, wskaźników, alertów oraz interfejsu konwersacyjnego. TRIP ma umożliwić administracji (w szczególności MSiT i JST) oraz interesariuszom branżowym szybkie podejmowanie decyzji na podstawie aktualnych danych i prognoz &ndash; zamiast działań opartych wyłącznie na intuicji lub opóźnionych raportach. Projekt zakłada udostępnienie systemu w dwóch komplementarnych kanałach:<br />
+(1) TRIP APP (web) &ndash; narzędzie analityczno-decyzyjne dla użytkowników instytucjonalnych (MSiT, JST, partnerzy) z pełną funkcjonalnością analityczną,<br />
+(2) TRIP Mobile &ndash; ogólnopolska e-usługa dla obywateli i branży, zapewniająca praktyczny dostęp do mapy i rekomendacji oraz (w reżimie prywatności) dostarczająca zagregowane sygnały aktywności jako jedno ze źródeł danych.  <br />
+<br />
+Cele szczegółowe projektu (co realnie ma się zmienić po wdrożeniu)<br />
+(1) Jedno, porównywalne &bdquo;źródło prawdy&rdquo; dla turystyki w skali kraju &ndash; poprzez spójny model danych, zdefiniowane wskaźniki (TRIP INDEX) i jednolite raportowanie dla poziomów: kraj / województwo / powiat / gmina / destynacja.<br />
+(2) Planowanie z wyprzedzeniem &ndash; poprzez moduł prognoz i scenariuszy (TRIP FORECAST) oraz prezentowanie wyników w formie użytecznej decyzyjnie (prognozy + informacja o niepewności).<br />
+(3) Wczesne ostrzeganie i redukcja ryzyk przeciążeń &ndash; poprzez TRIP ALERTS, który wskazuje obszary/okresy podwyższonego ryzyka i wspiera reakcje wyprzedzające (transport, służby, komunikacja, przekierowanie ruchu).<br />
+(4) Obniżenie bariery korzystania z danych &ndash; poprzez TRIP ASYSTENT (pytania w języku naturalnym), zbudowany tak, aby użytkownicy nietechniczni mogli samodzielnie uzyskiwać odpowiedzi i wnioski bez budowy własnych zespołów analitycznych. <br />
+(5) Trwała zdolność operacyjna i bezpieczeństwo &ndash; poprzez zaprojektowanie TRIP jako systemu z formalnym podejściem do bezpieczeństwa, prywatności i zarządzania AI (w tym standardy ISO dla całego cyklu życia), co jest warunkiem pozyskiwania i długoterminowego utrzymania wrażliwych strumieni danych.  <br />
+TRIP bezpośrednio realizuje cele programu w obszarze rozwoju nowoczesnych e-usług publicznych oraz wzmacniania zdolności państwa do prowadzenia polityk opartych na danych (evidence-based policy). System ma przełożyć się na lepsze zarządzanie ruchem turystycznym i jakością życia mieszkańców (m.in. ograniczenie przeciążeń i konfliktów w miejscach o wysokim natężeniu ruchu) oraz na większą efektywność wydatków publicznych i działań promocyjnych dzięki mierzalności efektów i prognozom.<br />
+<br />
+<br />
+Najistotniejsze założenia projektu:<br />
+(1) Funkcjonalności minimalne wymagane w wytycznych (produkty bazowe)<br />
+TRIP spełnia minimalny zestaw produktów wskazywany w wytycznych, tj. algorytm prognozy AI + mapa ciepła/portal + aplikacja mobilna, w następującym ujęciu funkcjonalnym:<br />
+&bull; TRIP FORECAST &ndash; moduł prognoz AI dla ruchu turystycznego i popytu (horyzonty krótko-/średnioterminowe) wraz z prezentacją wyników w formie decyzyjnej (prognoza, trend, odchylenia, rekomendacje wniosków).<br />
+&bull; TRIP MAP / TRIP APP &ndash; portal web z mapą ciepła &bdquo;dziś/historia/prognoza&rdquo;, umożliwiający monitoring przestrzenny, porównania obszarów i okresów, szybkie wykrywanie pików/&bdquo;wąskich gardeł&rdquo; oraz podgląd wskaźników w ujęciu terytorialnym.<br />
+&bull; TRIP Mobile &ndash; ogólnopolska e-usługa mobilna (Android/iOS) dla obywateli i przedsiębiorców, zapewniająca dostęp do mapy ruchu i podstawowych prognoz oraz komunikatów operacyjnych; dodatkowo (za zgodą użytkownika, w reżimie prywatności) dostarczająca do systemu zagregowane sygnały aktywności.<br />
+<br />
+<br />
+(2) Elementy wykraczające ponad minimum wymagane w wytycznych (wartość, adopcja, bezpieczeństwo)<br />
+Poza minimalnymi produktami wskazywanymi w wytycznych (algorytm prognozy AI + mapa ciepła/portal + aplikacja mobilna), TRIP zostanie rozszerzony o komponenty zwiększające użyteczność w praktyce i bezpieczeństwo eksploatacji, w szczególności:<br />
+&bull; TRIP ASYSTENT &ndash; interfejs konwersacyjny (zapytania w języku naturalnym) w TRIP APP oraz w wersji uproszczonej w TRIP Mobile, obniżający barierę wejścia dla użytkowników nietechnicznych oraz skracający czas od pytania do decyzji.<br />
+&bull; TRIP INDEX &ndash; katalog standaryzowanych wskaźników i indeksów (definicje, metodologia, wersjonowanie i historia zmian), zapewniający porównywalność w skali kraju oraz spójny &bdquo;język&rdquo; raportowania między jednostkami.<br />
+&bull; TRIP API &ndash; kontrolowana warstwa integracji (role/uprawnienia, zakresy danych, limity), umożliwiająca rozwój rozwiązań lokalnych/branżowych oraz integracje z narzędziami JST i partnerów bez vendor lock-in.<br />
+&bull; TRIP ALERTS &ndash; system wczesnego ostrzegania o przeciążeniach, ryzykach i anomaliach (np. skoki natężenia, odchylenia od normy sezonowej), wraz z rekomendacjami działań i możliwością dystrybucji alertów (portal/API/powiadomienia).<br />
+&bull; Kwantyfikacja niepewności prognoz &ndash; jawne raportowanie, kalibracja i komunikowanie niepewności (wiarygodność/zakres błędu), kluczowe w zastosowaniach decyzyjnych po stronie administracji.<br />
+&bull; Obserwowalność jakości danych i modeli &ndash; monitoring aktualności źródeł, jakości integracji, kompletności i spójności danych, driftu danych/modeli oraz mechanizmy alarmowania o spadku jakości (SLA/SLO dla danych i modeli).<br />
+&bull; Kontrakty danych i walidacja wejść &ndash; podejście &bdquo;data contracts&rdquo; (schematy, reguły jakości, walidacje, testy integracyjne) ograniczające ryzyko &bdquo;rozjazdu&rdquo; integracji przy wielu dostawcach danych i zmianach formatów.<br />
+&bull; Mechanizmy odtwarzalności i rozliczalności &ndash; wersjonowanie potoków i konfiguracji, ślad uruchomień (reprodukowalność wyników), audyt działań w systemie oraz kontrola zmian definicji wskaźników i parametrów modeli.<br />
+&bull; Mechanizmy optymalizacji kosztów danych w eksploatacji &ndash; profile zasileń (uczenie vs operacja), adaptacyjne próbkowanie i tryby pracy przy utracie części źródeł (&bdquo;degraded mode&rdquo;), tak aby system zachował działanie przy kontrolowanym wpływie na jakość.<br />
+&bull; Bezpieczeństwo i prywatność &bdquo;od początku&rdquo; (privacy-by-design) &ndash; agregacja/anonimizacja sygnałów, separacja danych publicznych i instytucjonalnych, kontrola dostępu (RBAC), szyfrowanie, pełny audyt, a także możliwość lokalnego uruchamiania komponentów AI bez wysyłania danych do zewnętrznych usług.<br />
+&bull; Pakiet wdrożeniowo-eksploatacyjny nastawiony na realne użycie &ndash; dokumentacja, procedury utrzymania, monitoring stanu systemu, playbooki zastosowań, szkolenia/instruktaże oraz przygotowanie użytkowników do pracy operacyjnej.<br />
+<br />
+<br />
+(3) TRIP Mobile &ndash; zakres funkcjonalny &bdquo;ponad standard&rdquo; dla e-usługi (katalog, oceny, kontekst decyzji)<br />
+TRIP Mobile &ndash; poza dostępem do mapy i prognoz &ndash; obejmie moduł &bdquo;Obiekty&rdquo; (katalog/oceny/rankingi) powiązany z kontekstem ruchu i prognozy, obejmujący w szczególności:<br />
+&bull; Noclegi i obiekty hotelarskie (np. hotele/pensjonaty/obiekty rejestrowe oraz obiekty rynkowe).<br />
+&bull; Najmy krótkoterminowe (segment STR).<br />
+&bull; Atrakcje i obiekty infrastruktury turystycznej (np. obiekty zwiedzane, muzea, parki narodowe, obiekty biletowane).<br />
+&bull; Wydarzenia (eventy jako impuls popytu, powiązane z destynacją i terminem).<br />
+&bull; Usługi turystyczne / podmioty branżowe (np. organizatorzy turystyki, przewodnicy &ndash; jako element podaży usług).<br />
+&bull; Destynacje i obszary (poziomy terytorialne jako warstwa nawigacji oraz punkt odniesienia dla wskaźników i alertów).<br />
+Każdy obiekt/obszar będzie osadzony na mapie i powiązany z: (a) bieżącą sytuacją ruchu, (b) prognozą natężenia, (c) komunikatami/alertami, oraz (d) rekomendacjami wyboru terminu i alternatywnych lokalizacji w celu rozproszenia ruchu.<br />
+<br />
+<br />
+(4) Zakres danych (spełnienie wymagań oraz rozszerzenia &bdquo;ponad wymagania&rdquo;)<br />
+Na etapie przygotowawczym zidentyfikowano łącznie 67 potencjalnych źródeł danych (pełny wykaz: trip.info.pl/dane). Wymagane kategorie danych, zgodne z regulaminem konkursu (załącznik nr 11) według klasyfikacji opracowanej przez Wnioskodawcę, obejmują w szczególności:<br />
+&bull; dane statystyki publicznej &ndash; 7 (np. GUS &ndash; Statystyka Turystyki (STR), GUS &ndash; Bank Danych Lokalnych (BDL), Eurostat Tourism Statistics).<br />
+&bull; rejestry obiektów i infrastruktury turystycznej &ndash; 9 (np. CWOH &ndash; Centralny Wykaz Obiektów Hotelarskich, TERYT, Geoportal &ndash; BDOT10k).<br />
+&bull; dane lokalizacyjne z sieci komórkowych (GSM) &ndash; 2 (np. Orange Polska &ndash; dane lokalizacyjne GSM, T-Mobile Polska &ndash; dane lokalizacyjne GSM).<br />
+&bull; zagregowane dane z płatności kartowych &ndash; 2 (np. Visa &ndash; zagregowane dane transakcyjne, Mastercard &ndash; zagregowane dane transakcyjne).<br />
+&bull; dane z portali rezerwacyjnych &ndash; 4 (np. Booking.com, Airbnb, Expedia Group (Hotels.com), AirDNA).<br />
+&bull; dane z mediów społecznościowych i opinii online &ndash; 5 (np. Meta (Facebook/Instagram), Meta Ads Library, TikTok, SentiOne).<br />
+&bull; dane z wyszukiwarek i serwisów mapowych &ndash; 8 (np. Google Trends, Google Search Console, Google Reviews/Maps, Similarweb).<br />
+<br />
+Zakres TRIP zostanie rozszerzony o dodatkowe klasy danych i perspektywy analityczne, istotne dla modelowania popytu i przepływów, w szczególności:<br />
+&bull; dane lotnicze i drogowe &ndash; 6 (np. Flightradar24, ULC &ndash; rejestr lotnisk cywilnych, GDDKiA, e-TOLL/KAS).<br />
+&bull; dane kolejowe &ndash; 2 (np. PKP Intercity, Polregio / Koleje regionalne).<br />
+&bull; dane transportu publicznego &ndash; 1 (np. ZTM Warszawa / inne ZTM).<br />
+&bull; dane wydarzeniowe &ndash; 6 (np. NCK Kalendarz, Going., PredictHQ, Eventbrite).<br />
+&bull; dane meteorologiczne &ndash; 2 (np. IMGW, ECMWF / Copernicus).<br />
+&bull; dane z systemów hotelowych &ndash; 3 (np. Oracle Opera, Profitroom, Hotres).<br />
+&bull; dane z lokalnych sensorów i liczników ruchu &ndash; 1 (np. Eco-Counter).<br />
+&bull; dane samorządów i organizacji turystycznych &ndash; 5 (np. ROT, SAS, opłata klimatyczna i turystyczna MF).<br />
+&bull; wskaźniki makroekonomiczne i cenowe &ndash; 3 (np. NBP, KRS &ndash; sprawozdania finansowe, KNF &ndash; Biuletyn Roczny).<br />
+&bull; dane własne &ndash; 1 (np. TRIP Mobile &ndash; zagregowane sygnały aktywności, za zgodą użytkownika, w reżimie prywatności).<br />
+<br />
+<br />
+(5) Rezultaty i najistotniejsze funkcjonalności w podziale na fazy<br />
+(a) FAZA I &ndash; fundamenty i projektowanie<br />
+Rezultatem końcowym fazy I będzie kompletny, weryfikowalny pakiet dokumentacji projektowej oraz artefaktów technicznych, stanowiący formalną i merytoryczną podstawę do budowy prototypu (PoC) w fazie II oraz wdrożenia rozwiązania w fazie III. Pakiet ten jednoznacznie definiuje: (a) zakres i zasady zasilania TRIP danymi, (b) docelową architekturę systemu i modułów, (c) standard przygotowania danych do analiz i modeli, (d) wymagania bezpieczeństwa i ochrony prywatności oraz (e) plan przejścia do PoC i wdrożenia.<br />
+Kluczowe elementy rezultatu fazy I obejmą w szczególności:<br />
+&bull; rejestr źródeł danych wraz z kwalifikacją techniczną, prawną i kosztową (formaty, częstotliwości, opóźnienia, interfejsy, ograniczenia licencyjne),<br />
+&bull; koncepcję systemu TRIP (TRIP APP / TRIP Mobile) wraz z opisem docelowych modułów,<br />
+&bull; wstępny projekt techniczny, w tym projekt zabezpieczenia systemu i danych oraz standard przygotowania danych do analiz i modeli,<br />
+&bull; wymagania raportowe i analityczne (definicje wskaźników, struktura raportów) oraz dobór podejść/algorytmów AI do prognozowania,<br />
+&bull; plan realizacji PoC i przejścia do faz II&ndash;III, wraz z szacunkiem zasobów i kosztów utrzymania rozwiązania.<br />
+<br />
+(b) FAZA II &ndash; prototyp (PoC) i walidacja kluczowych ryzyk<br />
+Rezultatem końcowym fazy II będzie działający prototyp (PoC) kluczowych elementów TRIP, przetestowany w warunkach laboratoryjnych/symulowanych, potwierdzający wykonalność rozwiązań o najwyższym ryzyku integracyjnym i analitycznym oraz przygotowujący bezpośrednio wdrożenie wersji eksploatacyjnej w fazie III. <br />
+Faza II zakończy się demonstratorem obejmującym co najmniej:<br />
+&bull; uruchamialne, odtwarzalne środowisko PoC ze śladem uruchomień (reprodukowalność),<br />
+&bull; PoC modułu prognozowania TRIP FORECAST wraz z porównaniem podejść jednoźródłowych i wieloźródłowych,<br />
+&bull; warstwę wyszukiwania (baza wektorowa) dla TRIP ASYSTENT wraz z benchmarkiem jakości,<br />
+&bull; działające integracje TRIP API na poziomie PoC (kontrakty danych, walidacja wejść, testy),<br />
+&bull; moduł kwantyfikacji i raportowania niepewności prognoz (kalibracja) zwiększający wiarygodność wyników,<br />
+&bull; dokumentację techniczną oraz raporty z badań i testów potwierdzające gotowość do wdrożenia w fazie III.<br />
+<br />
+(c) FAZA III &ndash; rozwiązanie docelowe i uruchomienie produkcyjne<br />
+Rezultatem końcowym fazy III będzie wdrożony, gotowy do eksploatacji system TRIP (środowisko produkcyjne + komplet modułów) oraz uruchomiona e-usługa mobilna TRIP Mobile. Faza III zakończy się uruchomieniem produkcyjnym po testach końcowych oraz przekazaniem dokumentacji, procedur utrzymania i przygotowaniem użytkowników do pracy operacyjnej.  <br />
+Faza III obejmie w szczególności:<br />
+&bull; finalizację produktu gotowego do praktycznego zastosowania: TRIP APP (web) i TRIP Mobile (Android/iOS),<br />
+&bull; uruchomienie systemu zgodnie z cyklem wdrożeniowym (przygotowanie i weryfikacja danych, instalacje na środowiskach test/produkcyjnym, migracje, testy akceptacyjne i odbiorcze),<br />
+&bull; uruchomienie kluczowych narzędzi: TRIP FORECAST oraz TRIP MAP (mapa ciepła &bdquo;dziś/historia/prognoza&rdquo;) w TRIP APP, a także aplikacji mobilnej prezentującej dane i przekazującej zagregowane sygnały do operatora,<br />
+&bull; rozszerzenie systemu o dodatkowe analizy i prognozy w ramach wspólnego rdzenia danych i architektury,<br />
+&bull; przygotowanie użytkowników do pracy operacyjnej (plan i realizacja szkoleń/instruktaży),<br />
+&bull; komplet dokumentacji powykonawczej (instrukcje użytkownika i administratora, opis architektury, integracji, zasad działania modeli, wymagania infrastrukturalne, instrukcje zabezpieczeń).<br />
+<br />
+<br />
+W celu prezentacji rozwiązania załączamy wizualizacje kluczowych modułów systemu. Więcej informacji - www.trip.info.pl </div>
+                <div>
+                    Załącznik w formacie PDF (jeśli dotyczy)
+                                            <ul id="zal_pl" class="dd-list">
+                                                                                                <li class="dd-item dd2-item">
+                                        <div class="dd2-content"> <a href="plik.php?t=d&&e=6FoVOPK-iPAOkZMBok5KKzNi2cMk9IugdU0Mdn4d7oc&p=202793" target="_blank">Zalacznik nr 1 - cele</a></div>
+                                    </li>
+                                                                                    </ul>
+                                    </div>
+
+            </div>
+        </div>
+    </div>
+</div>                                        
+                                        
+                                                                                
+                                                
+                        
+        
+                                
+                    
+    </div>
+
+</div>
+<!-- footer --->
+</div>
+<!-- /kontener treci -->
+<!-- glowny kontner -->
+</div>
+
+<script src="../assets/js/jquery-3.6.0.min.js?1770999189"></script>
+<script src="../assets/js/jquery-migrate-3.3.2.min.js?1770999189"></script>
+<script src="../assets/js/bootstrap.min.js?1770999189"></script>
+<script src="../assets/js/slimscroll/jquery.slimscroll.min.js?1770999189"></script>
+<script src="../assets/js/szafirsdk-module.js?1770999189"></script>
+
+<script src="../assets/js/beyond.js?1770999189"></script>
+<script src="../assets/js/logoutonclose.js?1770999189"></script>
+<script src="../assets/js/sessionUpdater.js?1770999189"></script>
+<script src="../assets/js/jquery.cookie.js?1770999189"></script>
+<script type="text/javascript" src="../assets/js/wcag.js?1770999189"></script>
+
+
+
+
+<script src="assets/js/ncbr.js"></script>
+<script>
+
+    $(document).ready(function () {
+
+        $("#odswiezAlokacje").click(function () {
+            $.getJSON('wniosek_ajax.php?a=get_uzyta_alokacja&id=1099', function (data) {
+                if(data.alokacja.length){
+                    $('#uzytaAlokacja').html(data.alokacja);
+                    $('#limitAlokacji').html(data.procent_limitu);
+                    $('#czasNaZlozenie').html(data.czas_do_konca);
+                }
+            });
+        });
+    });
+</script>
+</div>
+</div>
+ <div class="modal fade bs-example-modal-sm"
+     tabindex="-1"
+     role="dialog"
+     aria-labelledby="mySmallModalLabel"
+     aria-hidden="true"
+     id="session-destroyed-modal">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+
+            <div class="modal-header bordered-blue">
+                <h4 class="modal-title" id="mySmallModalLabel">Sesja</h4>
+            </div>
+            <div class="modal-body">
+                <p>
+                    Twoja sesja wygasła.</br>
+                    Zaloguj się ponownie.                </p>
+            </div>
+            <div class="modal-footer">
+                <a href="/login.php" class="btn btn-success">Ok</a>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div> <div class="modal fade bs-example-modal-sm"
+     tabindex="-1"
+     role="dialog"
+     aria-labelledby="mySmallModalLabel"
+     aria-hidden="true"
+     id="session-timeout-modal">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+
+            <div class="modal-header bordered-blue">
+                <h4 class="modal-title" id="mySmallModalLabel">Sesja</h4>
+            </div>
+            <div class="modal-body">
+                <p>
+                    Twoja sesja wygaśnie.<br>
+                    Niezapisane dane zostaną utracone.                </p>
+            </div>
+            <div class="modal-footer">
+                <a href="/logout.php" class="btn btn-success">Wyloguj</a>
+                <button type="button" class="btn btn-info" data-dismiss="modal">OK</button>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div>
+ <script type="text/javascript">
+  $('#session-counter').hide();
+  let documentTitle = document.title;
+    var sessionUpdater = new sessionUpdater('applicant');
+  sessionUpdater
+          .onInit(function() {
+           $('#session-counter').css('display', 'inline-block');
+           console.log('init called');
+          })
+          .onSessionDestroy(function() {
+           $('#session-timeout-modal').modal('hide');
+           $('#session-destroyed-modal').modal({
+            keyboard: false,
+            backdrop: 'static'
+           });
+          })
+          .onCountDown(function(updater) {
+           let counter = $('#session-counter-time');
+           let min = Math.floor(parseInt(updater.sessionLifeTime) / 60);
+           let sec = parseInt(updater.sessionLifeTime) % 60;
+           let text = min + ':' + (sec < 10 ? '0' : '') + sec;
+           counter.text(text);
+           if (min >= 1) {
+            counter.css('color', 'white');
+            document.title = documentTitle;
+           } else {
+            counter.css('color', 'red');
+            counter.css('font-size', '17px');
+            document.title = text;
+            $('#session-timeout-modal').modal({
+             keyboard: false,
+             backdrop: 'static'
+            });
+           }
+
+          })
+          .listen();
+   </script>
+<footer class="footer bg-white padding-10" style="position: relative; bottom: 0; width: 100%">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Przydatne linki</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <a href="dokumenty/Instrukcja_uzytkownika_systemuLSI_2025.pdf" target="_blank">
+                            Instrukcja użytkownika
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Regulamin_Uzytkownika_Systemu_LSI_w_NCBR.pdf?20250124" target="_blank">
+                            Regulamin użytkownika
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Deklaracja_dostepnosci_serwisu_LSI1.pdf" target="_blank">
+                            Deklaracja dostępności
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Polityka_cookies_LSI1_2025.pdf" target="_blank">
+                            Polityka cookies
+                        </a>
+                    </li>
+                </ul>
+                <div class="row social-icons text-center">
+                    <div class="col-xs-2">
+                        <a href="https://x.com/NCBR_pl" target="_blank" aria-label="Platforma X" title="Platforma X">
+                            <img src="img/social-media/twitter-24x24.svg" alt="Platforma X">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://www.linkedin.com/company/ncbr" target="_blank" aria-label="LinkedIn" title="LinkedIn">
+                            <img src="img/social-media/linkedin-24x24.svg" alt="LinkedIn">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://facebook.com/NCBiR" target="_blank" aria-label="Facebook" title="Facebook">
+                            <img src="img/social-media/facebook-24x24.svg" alt="Facebook">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://www.youtube.com/channel/UCSwYM51VWLABKpUooM-enMg" target="_blank" aria-label="Youtube" title="Youtube">
+                            <img src="img/social-media/youtube-24x24.svg" alt="Youtube">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Punkt Kontaktowy</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <i class="fa fa-envelope-o"></i>
+                        <a href="mailto:info@ncbr.gov.pl">info@ncbr.gov.pl</a>
+                    </li>
+                    <li>
+                        <i class="fa fa-phone"></i>
+                        <a href="tel:+48 22 39 07 170">
+                            +48 22 39 07 170
+                        </a>
+                    </li>
+                    <li>
+                        <i class="fa fa-phone"></i>
+                        <a href="tel:+48 22 39 07 191">
+                            +48 22 39 07 191
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Obsługa generatora</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <i class="fa fa-envelope-o"></i>
+                        <a href="mailto:generator@ncbr.gov.pl">generator@ncbr.gov.pl</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <img src="img/ncbr_logo_nowe.png" alt="NCBR" class="img-responsive margin-top-10">
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const sideMenu = document.querySelector('.page-sidebar');
+    if (sideMenu) {
+        const footerRow = document.querySelector('footer');
+
+        function updateFooterWidth() {
+            const menuW = sideMenu.offsetWidth;
+            if (menuW > 0) {
+                footerRow.style.marginLeft = menuW + 'px';
+                footerRow.style.width = `calc(100% - ${ menuW }px)`;
+            } else {
+                footerRow.style.marginLeft = '0';
+                footerRow.style.width = '100%';
+            }
+        }
+
+        const ro = new ResizeObserver(updateFooterWidth);
+        ro.observe(sideMenu);
+
+        updateFooterWidth();
+    }
+</script>
+
+<a href="/botdeception.html" style='display:none'>login</a></body>
+</html>

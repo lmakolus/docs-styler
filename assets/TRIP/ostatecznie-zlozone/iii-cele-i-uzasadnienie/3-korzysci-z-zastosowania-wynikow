@@ -1,0 +1,1199 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Generator Wniosków o Dofinansowanie NCBR</title>
+    <base href="https://lsi.ncbr.gov.pl/">
+    <!--[if lte IE 9]>
+    <script type="text/javascript">
+        window.location = "ie.html";
+    </script>
+    <![endif]-->
+    <meta name="description" content="Generator Wniosków o Dofinansowanie NCBR" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="author" content="Lamers.pl Maciej Strzałkowski " />
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+
+    <!--Style-->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="assets/css/font-awesome.min.css" rel="stylesheet" />
+
+    <!--design style-->
+    <link id="beyond-link" href="assets/css/beyond.min.css" rel="stylesheet" />
+    <link href="assets/css/typicons.min.css" rel="stylesheet" />
+    <link href="assets/css/animate.min.css" rel="stylesheet" />
+    <link id="skin-link" href="assets/css/skins/green.css" rel="stylesheet" type="text/css" />
+
+
+    <script src="assets/js/skins.min.js"></script>
+    <link href="assets/css/normal.css?1770999189" rel="stylesheet" />
+    <link href="assets/css/normal_font.css?1770999189" class="fonts_style" rel="stylesheet" />
+    <link href="assets/css/ncbr.css?1770999189" rel="stylesheet" />
+    <link href="assets/css/szafirsdk-styles.css?1770999189" rel="stylesheet" />
+    <link href="assets/js/toastr/toastr.min.css" rel="stylesheet" />
+
+    <noscript><meta http-equiv="refresh" content="0; url=nojs.html"></noscript>
+    <noscript> <style type="text/css"> .navbar { display:none; } .main-container  { display:none; } </style> <div class="noscriptmsg">Aby korzystać z serwisu musisz mieć włączoną w przeglądarce obsługę skryptów javascript.</div> </noscript>
+
+</head>
+
+<body data-szafirsdk-ready="yes">
+<!-- ładowanie -->
+<div class="loading-container">
+    <div class="loader"></div>
+</div>
+<!--  /ładowanie -->
+
+<div id="informacje-kotwica_gora_strony"></div>
+<div id="uwagi-kotwica_gora_strony"></div>
+<div id="zalaczniki-kotwica_gora_strony"></div>
+<div id="umowa-kotwica_gora_strony"></div>
+<div id="korespondencja-kotwica_gora_strony"></div>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="navbar-inner">
+        <div class="navbar-container">
+            <!-- logo -->
+            <div class="navbar-header pull-left">
+                <a href="/" class="navbar-brand">
+                    <small>
+                        <img src="img/logo.png?1" alt="" />
+                    </small>
+                </a>
+            </div>
+            <!-- /logo -->
+            <!-- Sidebar Collapse -->
+            <div class="sidebar-collapse" id="sidebar-collapse">
+                <i class="collapse-icon fa fa-bars"></i>
+            </div>
+            <div class="header-flex">
+                <!-- /Sidebar Collapse -->
+                <!-- konto --->
+                <div class="navbar-header pull-right">
+                    <div class="navbar-account">
+                        <ul class="account-area">
+                            <li>
+                                <a class="login-area dropdown-toggle" data-toggle="dropdown">
+                                    <div class="avatar" title="">
+                                    </div>
+                                    <section>
+                                        <h2><span class="profile"><span>JETLABS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ</span></span></h2>
+                                    </section>
+                                </a>
+                                <!--konto Dropdown-->
+                                <ul class="pull-right dropdown-menu dropdown-arrow dropdown-login-area">
+                                    <li class="username"><a>Instytucja</a></li>
+                                    <li class="email"><a>p.pijanowski@mysite.ai</a></li>
+
+                                    <li class="edit">
+                                        <a href="profil.php" class="pull-right">Ustawienia</a>
+                                    </li>
+
+                                    <li class="dropdown-footer">
+                                        <a href="logout.php">
+                                            Wyloguj                                        </a>
+                                    </li>
+                                </ul>
+                                <!--/konto  Dropdown-->
+                            </li>
+                            <!-- / -->
+
+                        </ul>
+                    </div>
+                </div>
+                <!-- /konto -->
+            </div>
+            <div class="navbar-header-text ">
+                <span>Generator Wniosków o Dofinansowanie</span>
+                <p id="session-counter">Do końca sesji: <span id="session-counter-time">15 min</span> </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- /Navbar -->
+<!-- głowny kontener -->
+<div class="main-container container-fluid">
+    <!-- kontener tresci -->
+    <div class="page-container page-container-min-height">
+<!-- Sidebar -->
+<div class="page-sidebar page-sidebar-wide" id="sidebar">
+    <!-- naglowek menu-->
+    <div class="sidebar-header-wrapper page-sidebar-wide">
+        <div id="header_wcag">
+    <button class="btn btn-xs btn-orange"  id='contrast' onclick="setContrast('on')">wersja kontrastowa</button>
+    <button class="btn btn-xs btn-default" id="contrast_off" onclick="setContrast('off')">wersja standardowa</button>
+    <a class="btn btn-xs btn-default font_change normal_font" href="javascript:void(0);"  onclick="setFont('normal')"  title="zmniejsz rozmiar czcionki">A</a>
+    <a class="btn btn-xs btn-default font_change bigger_font" href="javascript:void(0);" onclick="setFont('bigger')" title="powiększ rozmiar czcionki">A+</a>
+    <a class="btn btn-xs btn-default font_change the_bigest_font" href="javascript:void(0);" onclick="setFont('biggest')" title="powiększ rozmiar czcionki">A++</a>
+</div>    </div>
+    <!-- /naglowek menu -->
+
+    <!-- Sidebar Menu -->
+     <ul class="nav sidebar-menu sidebar-wide">
+                 <!--panel-->
+                    <li style="margin-top: 13px;">
+                <a href="index.php">
+                    <i class="menu-icon glyphicon glyphicon-home"></i>
+                    <span class="menu-text"> Panel</span>
+                </a>
+            </li>
+                                  <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">I. PROJEKT </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=1&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">1. Podstawowe informacje o projekcie </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=2&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">2. Klasyfikacja projektu</span>
+                </a>
+            </li>
+
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=3&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">3. Okres realizacji projektu</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">II. Wnioskodawca </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+                            <li >
+                    <a href="wniosek.php?a=v&s=2&d=1&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=G5iDl6K0Ind7yTDOk7oHznrF6rY3kWFHU4-KQRU4sdU">
+                        <span class="menu-text">Informacje o Wnioskodawcy 1</span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=2&d=1&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=6jR0lLnXdhPI5aLgaLuG0G0CbZbnHOjCWmQ1EDkz5Pk">
+                        <span class="menu-text">Informacje o Wnioskodawcy 2</span>
+                    </a>
+                </li>
+            
+
+
+        </ul>
+    </li>
+    <li class="active open">
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">III. CEL i UZASADNIENIE</span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=1&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">1. Cele i założenia projektu  </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=2&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">2. Innowacyjność rezultatów projektu</span>
+                </a>
+            </li>
+            <li class="active">
+                <a href="wniosek.php?a=v&s=3&d=3&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">3. Korzyści z zastosowania wyników projektu w praktyce (wdrożenie wyników projektu)</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=4&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">4. Prawa własności intelektualnej </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=5&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">5. Efekt dyfuzji (jeśli dotyczy)</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">IV. OPIS PRAC BAD.-ROZW.</span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=1&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">1. Metodologia realizacji projektu</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=2&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">2. Opis prac badawczo-rozwojowych</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=3&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">3. Ryzyka w projekcie</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=4&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">4. Harmonogram realizacji projektu (wykres Gantta)</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">V. ZDOLNOŚĆ WNIOSKO. </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">1. Doświadczenie Wnioskodawcy/Lidera konsorcjum/Konsorcjanta</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=1&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=G5iDl6K0Ind7yTDOk7oHznrF6rY3kWFHU4-KQRU4sdU">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=1&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=6jR0lLnXdhPI5aLgaLuG0G0CbZbnHOjCWmQ1EDkz5Pk">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=2&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">2. Kadra naukowo-badawcza zaangażowana w projekt</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=3&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">3. Kadra zarządzająca projektem</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=4&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">4. Opis sposobu zarządzania projektem</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=5&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">5. Zasoby techniczne, WNiP</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">6. Podwykonawcy (jeśli dotyczy)</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=6&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=G5iDl6K0Ind7yTDOk7oHznrF6rY3kWFHU4-KQRU4sdU">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=6&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=6jR0lLnXdhPI5aLgaLuG0G0CbZbnHOjCWmQ1EDkz5Pk">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">7. Analiza zdolności do finansowej realizacji projektu</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=7&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=G5iDl6K0Ind7yTDOk7oHznrF6rY3kWFHU4-KQRU4sdU">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=7&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=6jR0lLnXdhPI5aLgaLuG0G0CbZbnHOjCWmQ1EDkz5Pk">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                    
+                </ul>
+            </li>
+
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">8. Etyka w zakresie sztucznej inteligencji</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=8&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=G5iDl6K0Ind7yTDOk7oHznrF6rY3kWFHU4-KQRU4sdU">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=8&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=6jR0lLnXdhPI5aLgaLuG0G0CbZbnHOjCWmQ1EDkz5Pk">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=9&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">9. Wpływ projektu na realizację zasady równości szans</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=10&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">10. Wpływ projektu na realizację zasady zrównoważonego rozwoju</span>
+                </a>
+            </li>
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php?a=v&s=6&d=1&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VI. CZĘŚĆ FINANSOWA </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+                            <li >
+                    <a href="wniosek.php" class="menu-dropdown">
+                        <span class="menu-text">Wnioskodawca 1 </span>
+                        <i class="menu-expand"></i>
+                    </a>
+
+
+                    <ul class="submenu">
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=1&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=G5iDl6K0Ind7yTDOk7oHznrF6rY3kWFHU4-KQRU4sdU">
+                                <span class="menu-text">1. WYNAGRODZENIA (W)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=2&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=G5iDl6K0Ind7yTDOk7oHznrF6rY3kWFHU4-KQRU4sdU">
+                                <span class="menu-text">2. PODWYKONAWSTWO (E)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=3&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=G5iDl6K0Ind7yTDOk7oHznrF6rY3kWFHU4-KQRU4sdU">
+                                <span class="menu-text">3. POZOSTAŁE KOSZTY BEZPOŚREDNIE (Op)</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                            <li >
+                    <a href="wniosek.php" class="menu-dropdown">
+                        <span class="menu-text">Wnioskodawca 2 </span>
+                        <i class="menu-expand"></i>
+                    </a>
+
+
+                    <ul class="submenu">
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=1&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=6jR0lLnXdhPI5aLgaLuG0G0CbZbnHOjCWmQ1EDkz5Pk">
+                                <span class="menu-text">1. WYNAGRODZENIA (W)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=2&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=6jR0lLnXdhPI5aLgaLuG0G0CbZbnHOjCWmQ1EDkz5Pk">
+                                <span class="menu-text">2. PODWYKONAWSTWO (E)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=3&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=6jR0lLnXdhPI5aLgaLuG0G0CbZbnHOjCWmQ1EDkz5Pk">
+                                <span class="menu-text">3. POZOSTAŁE KOSZTY BEZPOŚREDNIE (Op)</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                        <li >
+                <a href="wniosek.php?a=v&s=6&d=6&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">Budżet projektu podsumowanie</span>
+                </a>
+            </li>
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VII. WSKAŹNIKI </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=1&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">1. WSKAŹNIKI PRODUKTU </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=2&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">2. WSKAŹNIKI REZULTATU</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=3&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">
+                    <span class="menu-text">3. WSKAŹNIKI WPŁYWU</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li  >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VIII. OŚWIADCZENIA </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+
+                            <li >
+                    <a href="wniosek.php?a=v&s=8&d=1&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=G5iDl6K0Ind7yTDOk7oHznrF6rY3kWFHU4-KQRU4sdU">
+                        <span class="menu-text"> Wnioskodawca 1 </span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=8&d=1&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=6jR0lLnXdhPI5aLgaLuG0G0CbZbnHOjCWmQ1EDkz5Pk">
+                        <span class="menu-text"> Wnioskodawca 2 </span>
+                    </a>
+                </li>
+            
+
+
+        </ul>
+    </li>
+    <li  >
+        <a href="wniosek.php?a=v&s=9&d=1&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">IX. ZAŁĄCZNIKI </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=1&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=G5iDl6K0Ind7yTDOk7oHznrF6rY3kWFHU4-KQRU4sdU">
+                        <span class="menu-text"> Wnioskodawca 1 </span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=1&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=6jR0lLnXdhPI5aLgaLuG0G0CbZbnHOjCWmQ1EDkz5Pk">
+                        <span class="menu-text"> Wnioskodawca 2 </span>
+                    </a>
+                </li>
+            
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=3&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=G5iDl6K0Ind7yTDOk7oHznrF6rY3kWFHU4-KQRU4sdU">
+                        <span class="menu-text"> Ewaluacja - Wnioskodawca 1</span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=3&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc&w=6jR0lLnXdhPI5aLgaLuG0G0CbZbnHOjCWmQ1EDkz5Pk">
+                        <span class="menu-text"> Ewaluacja - Wnioskodawca 2</span>
+                    </a>
+                </li>
+                    </ul>
+    </li>
+             </ul>
+    <!-- /Sidebar Menu -->
+</div>
+<!-- /Sidebar --><div class="page-content">
+    <!-- sciezka -->
+    <div class="page-breadcrumbs">
+        <ul class="breadcrumb">
+            <li>
+                <i class="fa fa-home"></i>
+                <a href="index.php">Główna</a>
+            </li>
+            <li class="active">INFOSTRATEG VIII</li>
+                            <li class="active"> <a href="wniosek.php?a=v&s=1&d=1&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc">Wniosek</a></li>
+                    </ul>
+    </div>
+    <!-- /sciezka -->
+    <!-- Page Head-->
+    <div class="page-header position-relative">
+        <div class="header-title">
+            <h1>
+                Wniosek o dofinansowanie
+            </h1>
+
+        </div>
+        <span style="padding-left: 20px">
+            <a href="pdf-ajax.php?e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc"  class="btn btn-default btn-xs" target="_blank" ><i class="fa fa-save"></i> generuj pdf</a>
+
+            <a href="wniosek_wydruk.php?a=w&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> wydruk</a>
+            <a href="ewaluacja_wydruk.php?a=w&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> wydruk ankiety ewaluacyjnej</a>                            <a href="wniosek.php?a=analiza_finansowa&e=iNobRYilj5un1kTbCagcWg2rUQklj3wVae-a7YObytc" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> sytuacja finansowa</a>
+                                                
+
+        </span>
+        <!--Head Button-->
+        <div class="header-buttons">
+
+            <a class="sidebar-toggler" href="#">
+                <i class="fa fa-arrows-h"></i>
+            </a>
+
+            <a class="fullscreen" id="fullscreen-toggler" href="#">
+                <i class="glyphicon glyphicon-fullscreen"></i>
+            </a>
+        </div>
+        <!--/Head Button-->
+    </div>
+    <!-- /Page Head -->
+
+    <div class="page-body">
+        <div id="pdf_loading" style="display: none;" class="alert alert-info">
+        </div>
+        
+                
+                                        
+                                                        
+                         <div class="widget">
+    <div class="widget-header bordered-bottom bordered-palegreen bg-purple ">
+        <span class="widget-caption">3.	Korzyści z zastosowania wyników projektu w praktyce (wdrożenie wyników projektu)</span>
+                    </div>
+    <div class="widget-body">
+        <div>
+
+            <div class="form-group">
+                <label for="charakterystyka_pl"> Czy planujesz zastosowanie wyników projektu w obszarze innym niż wskazany przez Uprawnionego?</label>
+                <div class="well well-sm well-wn ">
+                                                                    Tak                                    </div>
+            </div>
+
+                            <div class="form-title">
+                    Opis wdrożenia (jeśli dotyczy)
+                </div>
+
+                <div class="form-group">
+                    <label for="charakterystyka_pl">Przewidywana data zastosowania wyników projektu w praktyce/wdrożenia rezultatów projektu</label>
+                    <div class="well well-sm well-wn "> 2030-09-30 </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="charakterystyka_pl">Opis zastosowania wyników projektu w praktyce/wdrożenia rezultatów projektu</label>
+                    <div class="well well-sm well-wn "> Wynikiem projektu będzie system TRIP &ndash; zestaw modeli, algorytmów, procedur integracji danych oraz architektury aplikacyjnej.<br />
+<br />
+(1) Po stronie Uprawnionego (ministerstwa)<br />
+TRIP zostanie wdrożony i utrzymywany przez Uprawnionego jako ogólnokrajowa platforma monitorowania i prognozowania ruchu turystycznego, zgodnie z umową o dofinansowanie (wdrożenie w ciągu 3 lat od zakończenia projektu). Własność praw do systemu oraz krajowej bazy danych przysługuje Uprawnionemu, który decyduje o zakresie i parametrach publicznego TRIP API.<br />
+<br />
+(2) Po stronie Konsorcjum<br />
+Rezultaty projektu zostaną wykorzystane przede wszystkim jako:<br />
+&bull; najlepsza znajomość specyfikacji i sposobu działania TRIP API (modele danych, ograniczenia, zasady agregacji i anonimizacji),<br />
+&bull; zestaw powtarzalnych komponentów i wzorców (panele, integracje, moduły raportowe) do tworzenia:<br />
+  &ndash; specjalistycznych aplikacji i paneli dla JST, ROT/LOT, organizacji branżowych oraz przedsiębiorstw, opartych na publicznym TRIP API,<br />
+  &ndash; &bdquo;TRIP Local&rdquo; &ndash; rozwiązań regionalnych i miejskich, łączących dane z TRIP API z danymi lokalnymi odbiorców,<br />
+  &ndash; rozwiązań dla sektora HoReCa i dużych operatorów turystycznych (np. prognozy obłożenia, wskaźniki popytu, raporty dla sieci).<br />
+W praktyce oznacza to tworzenie i wdrażanie:<br />
+&bull; dodatkowych narzędzi analitycznych, dashboardów i aplikacji &bdquo;nakładkowych&rdquo; korzystających z publicznego TRIP API oraz danych klientów,<br />
+&bull; rozwiązań lokalnych i branżowych, które nie duplikują krajowego TRIP, ale ułatwiają jego wykorzystanie przez konkretne grupy odbiorców.<br />
+Potencjalne wdrożenia zagraniczne są opcjonalnym, długoterminowym kierunkiem &ndash; możliwym, jeśli pojawią się partnerzy (np. regiony/administracje innych państw), którym można zaoferować system inspirowany TRIP (architektura, podejście do danych, metodyka), dostosowany do ich danych i regulacji.<br />
+<br />
+Strumienie przychodów<br />
+(1) Aplikacje i panele oparte na TRIP API dla polskich JST/DMO/ROT/LOT:<br />
+(a) dedykowane panele, raporty i narzędzia decyzyjne dla gmin, powiatów, województw, regionalnych i lokalnych organizacji turystycznych,<br />
+(b) źródła danych: TRIP API (agregaty, wskaźniki, prognozy) + dane własne odbiorcy (np. opłata miejscowa, systemy rezerwacji, lokalne pomiary),<br />
+(c) przychody: jednorazowe opłaty wdrożeniowe (konfiguracja, integracje, dostosowanie interfejsu) + abonamenty za utrzymanie, aktualizacje i wsparcie.<br />
+(2) &bdquo;TRIP Local&rdquo; &ndash; lokalne systemy analityczne łączące TRIP API z danymi odbiorcy:<br />
+(a) dla miast/regionów/większych destynacji: TRIP API dostarcza standardowe wskaźniki i prognozy na poziomie danej jednostki, a dane lokalne (np. parkingowe, bilety, wydarzenia, systemy miejskie) są dokładane w osobnej warstwie,<br />
+(b) przychody: wdrożenie (analiza potrzeb, integracja danych, konfiguracja wskaźników) + abonament roczny za utrzymanie i rozwój.<br />
+(3) Rozwiązania branżowe dla operatorów turystycznych i sieci HoReCa:<br />
+(a) narzędzia do prognozowania popytu, planowania cen i obłożenia, analizy skuteczności kampanii marketingowych,<br />
+(b) oparte na danych klienta (rezerwacje, sprzedaż, POS) + publicznym TRIP API,<br />
+(c) przychody: abonamenty SaaS dla pojedynczych obiektów lub sieci + projekty integracyjne i konsultingowe.<br />
+(4) Usługi eksperckie i szkoleniowe:<br />
+(a) szkolenia i doradztwo: wykorzystanie TRIP API i danych turystycznych; projektowanie wskaźników i paneli dla JST i branży; wdrażanie narzędzi AI zgodnie z AI Act, ISO/IEC 27001 i ISO/IEC 42001,<br />
+(b) przychody: wynagrodzenia za warsztaty, ekspertyzy, udział w projektach pilotażowych.<br />
+Ewentualne przychody z usług utrzymania lub rozwoju krajowego TRIP dla Uprawnionego są możliwe, ale nie stanowią głównego założenia modelu biznesowego.<br />
+<br />
+Promocja i dystrybucja w Polsce<br />
+(1) Bezpośrednie dotarcie do JST, ROT/LOT i organizacji branżowych: panele i aplikacje &bdquo;TRIP-ready&rdquo; (działające od razu na TRIP API) oraz wdrożenia &bdquo;TRIP Local&rdquo; łączące TRIP API z danymi lokalnymi odbiorcy.<br />
+(2) Wykorzystanie ekosystemu HoReCa Lidera Konsorcjum (rynek docelowy części rozwiązań):<br />
+&bull; ok. 200 aktualnych klientów HoReCa w Polsce (restauracje, hotele, obiekty wypoczynkowe),<br />
+&bull; baza ok. 10 000 adresów e-mail z branży HoReCa (newslettery, kampanie edukacyjne i sprzedażowe),<br />
+&bull; własny podcast dla branży horeca (promocja narzędzi analitycznych i edukacja w zakresie danych turystycznych),<br />
+&bull; członkostwo w KRGiC,<br />
+&bull; członkostwo w California Restaurant Association (wiarygodność + dialog z rynkami zagranicznymi w perspektywie średnio- i długoterminowej),<br />
+&bull; sieć kontaktów dystrybucyjnych na terenie Niemiec,<br />
+&bull; status Meta Business Partner (narzędzia marketingowe dla HoReCa) &ndash; możliwość łączenia danych z TRIP API z rozwiązaniami do komunikacji i promocji w social media.<br />
+(3) Listy intencyjne i sieci referencyjne:<br />
+&bull; ok. 50 listów intencyjnych w Polsce (m.in. Konfederacja Lewiatan, Żywiec, Ptak Warsaw Expo, Grupa Anders, Ognisty Ptak, Jacks Bar &amp; Restaurant oraz inne obiekty hotelowe i gastronomiczne) &ndash; gotowość do testowania i wykorzystania narzędzi analitycznych opartych o dane turystyczne; naturalne środowisko pilotażowe dla rozwiązań na TRIP API.<br />
+(4) Dalsze narzędzia promocji:<br />
+&bull; udział w konferencjach i wydarzeniach (turystyka, smart city, dane/AI, samorząd, HoReCa),<br />
+&bull; publikacja case studies (np. &bdquo;TRIP Local&rdquo; w mieście/regionie, narzędzia dla sieci obiektów, wykorzystanie danych TRIP w decyzjach operacyjnych restauracji i hoteli).<br />
+<br />
+Polityka cenowa względem konkurencji<br />
+Na tle globalnych platform destination intelligence (np. Mabrian, Data Appeal, Mastercard Tourism Insights) w modelu enterprise (często kilkadziesiąt&ndash;kilkaset tysięcy euro rocznie za jeden region i z góry zdefiniowane panele), rozwiązania oparte na TRIP będą pozycjonowane jako:<br />
+&bull; elastyczne i modułowe (klient płaci głównie za wdrożenie, konfigurację i rozwój pod swoje potrzeby),<br />
+&bull; kosztowo dostępne dla polskich JST i przedsiębiorstw (publiczne TRIP API + dane klienta zamiast &bdquo;zamkniętej hurtowni danych&rdquo;),<br />
+&bull; komplementarne wobec krajowego TRIP, a nie konkurencyjne (ułatwiają wykorzystanie danych TRIP w zastosowaniach lokalnych i branżowych).<br />
+<br />
+Orientacyjne poziomy cen (podstawa do modelu finansowego)<br />
+(1) &bdquo;TRIP Local&rdquo; / panel analityczny dla JST lub DMO (miasto, powiat, ROT/LOT)<br />
+(a) Wdrożenie jednorazowe:<br />
+&bull; podstawowe (standardowe panele na TRIP API + podstawowa integracja danych lokalnych): 40 000&ndash;70 000 zł netto,<br />
+&bull; rozszerzone (więcej źródeł danych, więcej użytkowników, dodatkowe raporty): 70 000&ndash;120 000 zł netto.<br />
+(b) Abonament utrzymaniowy roczny (hosting, aktualizacje, support):<br />
+&bull; podstawowy: 8 000&ndash;15 000 zł netto/rok,<br />
+&bull; rozszerzony (krótsze SLA, dodatkowe wsparcie analityczne): 15 000&ndash;25 000 zł netto/rok.<br />
+(2) Panele &bdquo;TRIP-ready light&rdquo; dla małych JST / pojedynczych obiektów / lokalnych organizacji:<br />
+&bull; wdrożenie (głównie TRIP API, minimalne dane lokalne): 20 000&ndash;35 000 zł netto,<br />
+&bull; abonament roczny: 4 000&ndash;8 000 zł netto.<br />
+(3) Rozwiązania dla dużych operatorów turystycznych i sieci HoReCa:<br />
+(a) łączenie TRIP API (ruch w otoczeniu, sezonowość, prognozy) z danymi klienta (rezerwacje, sprzedaż, POS),<br />
+(b) Wdrożenie jednorazowe (integracje, modele, panele):<br />
+&bull; średni operator / sieć kilku obiektów: 60 000&ndash;120 000 zł netto,<br />
+&bull; duże sieci / rozbudowane integracje: 120 000&ndash;200 000 zł netto.<br />
+(c) Abonament roczny: typowo 30 000&ndash;90 000 zł netto/rok (zależnie od liczby lokalizacji i zakresu).<br />
+(4) Usługi szkoleniowe i doradcze (JST, branża, partnerzy)<br />
+&bull; jednodniowe szkolenie dla JST/DMO/branży: 8 000&ndash;15 000 zł netto/dzień,<br />
+&bull; konsulting/analityka ad hoc (wskaźniki, analizy scenariuszowe): ok. 1 200&ndash;2 000 zł netto/godzinę pracy eksperckiej (lub ryczałt za projekt).<br />
+<br />
+Planowane działania niezbędne do wdrożenia rezultatów (poza B+R)<br />
+(1) Standaryzacja pracy z TRIP API + &bdquo;toolkit deweloperski&rdquo;:<br />
+&bull; opis modeli danych TRIP API i najlepszych praktyk integracji,<br />
+&bull; biblioteki/komponenty klienckie (np. moduły do wizualizacji, map, wykresów) do szybkiego tworzenia aplikacji.<br />
+(2) Zdefiniowanie pakietów produktowych:<br />
+&bull; &bdquo;Panel JST na TRIP API&rdquo; &ndash; gotowe widoki i raporty dla gmin/powiatów,<br />
+&bull; &bdquo;TRIP Local&rdquo; &ndash; pakiet wdrożeniowy łączący TRIP API z danymi lokalnymi,<br />
+&bull; &bdquo;TRIP dla operatorów i sieci&rdquo; &ndash; moduły łączące dane o ruchu z danymi sprzedażowymi klienta.<br />
+(3) Materiały sprzedażowe i edukacyjne:<br />
+&bull; proste materiały dla decydentów (wartość TRIP API i narzędzi),<br />
+&bull; scenariusze wdrożeń, opisy korzyści, przykłady raportów i ekranów.<br />
+<br />
+Zasoby niezbędne do wdrożenia &ndash; ludzkie i techniczne<br />
+Zasoby ludzkie (Konsorcjum, FTE):<br />
+(1) 1,0 Specjalista ds. sprzedaży/rozwoju biznesu (B2G/B2B): rozmowy z JST, DMO, operatorami, oferty; relacje z potencjalnymi partnerami zagranicznymi.<br />
+(2) 1,0 Frontend Developer: projektowanie i implementacja paneli/interfejsów na TRIP API; dostosowanie widoków dla JST/branży/operatorów.<br />
+(3) 1,0 Backend Developer: integracja z TRIP API i danymi klienta; rozwój API pośrednich, logiki raportowania i przetwarzania danych.<br />
+W razie potrzeby (np. większe wdrożenia): okresowe wsparcie AI/ML, DevOps, bezpieczeństwo &ndash; bez budowania dużej stałej struktury.<br />
+<br />
+Zasoby techniczne:<br />
+&bull; środowisko developerskie/testowe do szybkiego prototypowania aplikacji na TRIP API,<br />
+&bull; środowisko demonstracyjne (panele i mapy na testowych danych z TRIP API),<br />
+&bull; możliwość skalowania infrastruktury (chmura/serwery) wraz z pozyskiwaniem klientów. </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="charakterystyka_en">Opis korzyści (społecznych/ekonomicznych/środowiskowych) wynikających z zastosowania wyników projektu w praktyce/wdrożenia rezultatów projektu</label>
+                    <div class="well well-sm well-wn"> Korzyści społeczne<br />
+(1) Lepsze zarządzanie ruchem turystycznym i jakością życia mieszkańców<br />
+TRIP umożliwi JST i administracji centralnej identyfikację miejsc przeciążonych ruchem oraz obszarów o niewykorzystanym potencjale, co przełoży się na:<br />
+&bull; kierowanie działań promocyjnych do mniej obciążonych destynacji,<br />
+&bull; lepsze planowanie transportu publicznego, infrastruktury, wydarzeń i zabezpieczenia służb,<br />
+&bull; redukcję konfliktów mieszkańcy&ndash;turyści (hałas, korki, przepełnione centra miast).<br />
+Jednolity system wskaźników (TRIP INDEX) i alertów (TRIP ALERTS) pozwoli prowadzić politykę opartą na danych, a nie intuicji.<br />
+<br />
+(2) Lepsze dopasowanie oferty do realnych potrzeb różnych grup<br />
+Analizy TRIP pokażą, jakie segmenty turystów (rodziny, seniorzy, turyści zagraniczni, turyści jednodniowi) pojawiają się w danych miejscach i okresach; umożliwi to JST oraz branży:<br />
+&bull; projektowanie bardziej inkluzywnych ofert (rodzinnych, senioralnych, prozdrowotnych),<br />
+&bull; rozwój usług poza szczytem sezonu,<br />
+&bull; lepsze dopasowanie infrastruktury (np. dostępność dla osób z niepełnosprawnościami).<br />
+<br />
+(3) Większa odporność sektora turystyki na kryzysy<br />
+Dane i prognozy TRIP pozwolą szybciej reagować na zmiany (pandemie, kryzysy geopolityczne, klęski żywiołowe, skoki cen): szybsze przełączanie kampanii, modyfikacja oferty i lepsze planowanie obciążenia da:<br />
+&bull; mniejsze spadki przychodów,<br />
+&bull; większą stabilność zatrudnienia,<br />
+&bull; lepsze wykorzystanie instrumentów wsparcia (np. subsydia kierowane tam, gdzie dane wskazują największe uderzenie).<br />
+<br />
+Korzyści ekonomiczne<br />
+(1) Wyższa efektywność wydatków publicznych na turystykę<br />
+MSiT i JST zyskają możliwość:<br />
+&bull; precyzyjnego targetowania kampanii (destynacje, rynki zagraniczne, sezony),<br />
+&bull; mierzenia efektów (ruch, długość pobytu, wydatki przed/po kampanii),<br />
+&bull; przesuwania środków z działań o niskiej efektywności na te generujące realny wzrost ruchu i przychodów.<br />
+Nawet poprawa efektywności o 5&ndash;10% w skali kraju oznacza dziesiątki mln zł rocznie lepiej wydanych środków.<br />
+<br />
+(2) Wzrost przychodów i lepsza rentowność przedsiębiorstw turystycznych i HoReCa<br />
+Dla hoteli, atrakcji i gastronomii TRIP (i rozwiązania na TRIP API) to m.in.:<br />
+&bull; lepsze planowanie obłożenia i cen (mniej &bdquo;pustych&rdquo; okresów i mniej przepełnienia),<br />
+&bull; optymalizacja kosztów personelu i zaopatrzenia na bazie prognoz ruchu,<br />
+&bull; skuteczniejsze kampanie (sezonowość, profile gości, tłok w okolicy).<br />
+Przy 2&ndash;3% wzroście przychodów u firm korzystających z narzędzi na TRIP (przy zbliżonej strukturze kosztów), skumulowany efekt sektora może przekroczyć wartość dofinansowania w pierwszych latach szerszego wdrożenia.<br />
+<br />
+(3) Nowe przychody i wzrost wartości konsorcjum dzięki produktom &bdquo;na TRIP API&rdquo;<br />
+Rezultaty umożliwią nową linię produktową:<br />
+&bull; licencje/SaaS dla JST, DMO i organizacji turystycznych (&bdquo;TRIP Local&rdquo;, panele na TRIP API),<br />
+&bull; rozwiązania branżowe dla operatorów turystycznych i sieci HoReCa (prognozy popytu, wskaźniki ruchu w otoczeniu, integracje z systemami sprzedaży i marketingu),<br />
+&bull; usługi analityczne i szkoleniowe.<br />
+<br />
+Korzyści środowiskowe<br />
+(1) Ograniczenie presji na najbardziej wrażliwe obszary<br />
+TRIP wskaże obszary, gdzie ruch przekracza pojemność środowiskową (parki narodowe, obszary nadmorskie, ścisłe centra miast) oraz te, które mogą bezpiecznie przejąć część ruchu; przekierowanie odwiedzających zmniejsza:<br />
+&bull; degradację przyrody,<br />
+&bull; nadmierne zużycie infrastruktury,<br />
+&bull; hałas i zanieczyszczenia.<br />
+<br />
+(2) Efektywniejszy i bardziej zrównoważony transport<br />
+Prognozy i alerty umożliwią:<br />
+&bull; lepsze planowanie częstotliwości kursów transportu zbiorowego,<br />
+&bull; optymalizację tras do atrakcji (mniej korków i &bdquo;krążenia&rdquo; za miejscem),<br />
+&bull; wspieranie rozwiązań proekologicznych (np. zachęcanie do transportu publicznego w szczytach).<br />
+Efekt: redukcja CO₂ i poprawa jakości powietrza w miejscowościach turystycznych.<br />
+<br />
+Konkurencyjność TRIP względem istniejących rozwiązań<br />
+Na tle globalnych platform destination/travel intelligence TRIP oferuje:<br />
+&bull; dopasowanie do polskiej struktury administracyjnej i potrzeb MSiT/JST,<br />
+&bull; pracę na wielu klasach danych (nie na jednym dominującym źródle),<br />
+&bull; możliwość budowy lokalnych rozwiązań na publicznym TRIP API (także dla mniejszych JST i firm poza zasięgiem drogich systemów enterprise),<br />
+&bull; konwersacyjny interfejs (TRIP ASYSTENT) i moduł alertów (TRIP ALERTS) obniżające barierę wejścia dla osób bez zaawansowanych kompetencji analitycznych.<br />
+W porównaniu z substytutami (pojedyncze raporty, silosy danych u dostawców, Excel) TRIP zapewnia:<br />
+&bull; jednolitą, krajową infrastrukturę danych i wskaźników,<br />
+&bull; prognozy i symulacje &bdquo;co-jeśli&rdquo;, a nie tylko opis przeszłości,<br />
+&bull; gotowe moduły raportowe dla konkretnych grup (MSiT, JST, branża).<br />
+<br />
+Projekcja korzyści i kosztów oraz strategia wdrożenia<br />
+W 5 lat od zakończenia projektu (konserwatywnie) możliwe jest:<br />
+&bull; wdrożenie &bdquo;TRIP Local&rdquo;/paneli na TRIP API u 20&ndash;30 JST/DMO,<br />
+&bull; pozyskanie 150&ndash;250 klientów biznesowych (hotele, sieci HoReCa, atrakcje) w abonamencie,<br />
+&bull; roczne przychody z licencji i utrzymania na poziomie kilku mln zł, przy marży operacyjnej typowej dla SaaS (kilkanaście&ndash;kilkadziesiąt %).<br />
+<br />
+Strategia wdrożenia:<br />
+(1) Pilotaż &ndash; 2&ndash;3 JST/DMO + kilkanaście obiektów z bazy HoReCa; cel: dopracowanie produktu, referencje, pierwsze case studies.<br />
+(2) Skalowanie w Polsce &ndash; sprzedaż do 40&ndash;60 kluczowych JST/DMO oraz bazy ok. 10 tys. podmiotów turystycznych i HoReCa (kampanie, webinary, podcast, kanały branżowe).<br />
+(3) Rozwój i konsolidacja &ndash; nowe źródła danych i raporty oraz (dalej) możliwość wykorzystania doświadczeń TRIP w projektach dla innych krajów/regionów, jeśli pojawi się zapotrzebowanie.</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="charakterystyka_pl">Ryzyka związane z zastosowaniem wyników projektu w praktyce/wdrożeniem rezultatów projektu</label>
+                    <div class="well well-sm well-wn "> (1) Ryzyka konkurencyjne<br />
+R1 &ndash; wejście globalnego dostawcy z ofertą dla Polski<br />
+&bull; Opis: globalna platforma (Mabrian/Data Appeal/Mastercard) wprowadza w PL mocno dostosowaną ofertę &bdquo;tourism intelligence&rdquo; dla JST.<br />
+&bull; Prawd.: średnie. &bull; Wpływ: wysoki (konkurencja o kluczowe JST). &bull; Charakter: zagrożenie.<br />
+&bull; Strategia: redukcja &ndash; pozycjonowanie TRIP jako &bdquo;narodowego&rdquo;, głęboko zintegrowanego z polskimi danymi publicznymi, strukturą JST i procesami MSiT; rozwój funkcji możliwych tylko przy znajomości lokalnych specyfik. Współdzielenie/wykorzystanie &ndash; przy ofercie globalnej: partnerstwa (np. użycie ich danych w TRIP) i współdzielenie ryzyka/korzyści.<br />
+<br />
+R2 &ndash; powstanie konkurencyjnej platformy krajowej<br />
+&bull; Opis: inne konsorcjum (uczelnia+firma IT) buduje podobne rozwiązanie, także ze środków publicznych.<br />
+&bull; Prawd.: średnie. &bull; Wpływ: średni (podział rynku, presja cenowa). &bull; Charakter: zagrożenie / częściowo szansa (rozwój kategorii).<br />
+&bull; Strategia: redukcja &ndash; szybkie pilotaże z pierwszymi JST i przedsiębiorcami + referencje. Przybliżenie szansy &ndash; konkurencja jako impuls do edukacji rynku; TRIP stawia na jakość modeli predykcyjnych i dopasowanie do polskich danych (przewaga merytoryczna).<br />
+<br />
+R3 &ndash; in-house u największych JST<br />
+&bull; Opis: największe miasta/regiony tworzą własne systemy analityczne.<br />
+&bull; Prawd.: niskie&ndash;średnie. &bull; Wpływ: średni. &bull; Charakter: zagrożenie.<br />
+&bull; Strategia: redukcja &ndash; TRIP także jako zestaw komponentów (modele, konsulting, integracje) do użycia w istniejącej infrastrukturze. Akceptacja + plan B &ndash; część dużych podmiotów poza zasięgiem; sprzedaż na średnie JST i przedsiębiorców; plan B: większy nacisk na HoReCa i obiekty turystyczne.<br />
+<br />
+(2) Ryzyka prawno&ndash;administracyjne<br />
+R4 &ndash; zmiany regulacji (RODO, AI Act, dane wrażliwe)<br />
+&bull; Opis: doprecyzowanie AI Act i możliwe zaostrzenie zasad dla danych geolokalizacyjnych, płatniczych, behawioralnych.<br />
+&bull; Prawd.: średnie. &bull; Wpływ: wysoki (dostosowania, koszty). &bull; Charakter: zagrożenie.<br />
+&bull; Strategia: redukcja &ndash; privacy by design/by default, ograniczanie danych osobowych, oparcie o agregaty/anonymizację. Przeniesienie &ndash; ryzyka dot. danych (np. anonimizacja) na dostawców przez zapisy umowne. Plan rezerwowy &ndash; wariant TRIP tylko na danych publicznych + danych własnych odbiorcy, gdy dane komercyjne staną się regulacyjnie zbyt obciążone.<br />
+<br />
+R5 &ndash; restrykcyjne warunki licencji od Uprawnionego (pomoc publiczna)<br />
+&bull; Opis: wysokie tantiemy/ograniczenia licencji utrudnią komercjalizację TRIP.<br />
+&bull; Prawd.: średnie. &bull; Wpływ: wysoki. &bull; Charakter: zagrożenie.<br />
+&bull; Strategia: redukcja &ndash; aktywny udział w zapisach licencyjnych przy umowie o dofinansowanie, benchmarki rynkowe i dobre praktyki NCBR. Współdzielenie &ndash; model, w którym sukces rynkowy TRIP jest korzystny dla Lidera i Uprawnionego (udział w przychodach jako zachęta, nie bariera). Plan rezerwowy &ndash; uproszczona komercjalizacja (np. tylko wdrożenia/consulting), jeśli licencja produktowa będzie ograniczona.<br />
+<br />
+R6 &ndash; wymogi certyfikacyjne i bezpieczeństwa IT<br />
+&bull; Opis: JST mogą wymagać certyfikatów (np. ISO 27001) lub niezależnych audytów bezpieczeństwa.<br />
+&bull; Prawd.: średnie. &bull; Wpływ: średni&ndash;wysoki. &bull; Charakter: zagrożenie / szansa.<br />
+&bull; Strategia: redukcja &ndash; dobre praktyki bezpieczeństwa już w projekcie (segmentacja danych, kontrola dostępu, szyfrowanie, backup). Przeniesienie &ndash; certyfikowana chmura (operatorzy spełniający normy). Wykorzystanie &ndash; wysokie standardy bezpieczeństwa jako przewaga konkurencyjna TRIP.<br />
+<br />
+(3) Ryzyka rynkowe i odbiorców<br />
+R7 &ndash; ograniczone budżety i niska dojrzałość cyfrowa części JST<br />
+&bull; Opis: mniejsze JST bez budżetu i zespołu do wdrożenia TRIP.<br />
+&bull; Prawd.: wysokie. &bull; Wpływ: średni (wolniejsze skalowanie). &bull; Charakter: zagrożenie.<br />
+&bull; Strategia: redukcja &ndash; uproszczone/tańsze pakiety dla mniejszych JST. Przybliżenie szansy &ndash; wsparcie JST w pozyskiwaniu środków (np. programy cyfryzacji). Akceptacja &ndash; założenie, że część najmniejszych jednostek będzie trudna do objęcia w pierwszej fazie.<br />
+<br />
+R8 &ndash; niska jakość i fragmentaryczność danych u odbiorców<br />
+&bull; Opis: nieuporządkowane/niekompletne dane (np. brak historii sprzedaży, niespójne formaty) obniżają jakość wyników TRIP.<br />
+&bull; Prawd.: wysokie. &bull; Wpływ: wysoki (gorsze prognozy, ryzyko rozczarowania). &bull; Charakter: zagrożenie.<br />
+&bull; Strategia: redukcja &ndash; moduły kontroli jakości danych w TRIP (alerty, raporty braków). Współdzielenie &ndash; umownie: odpowiedzialność za jakość danych wejściowych współdzielona (konsorcjum: narzędzia/wsparcie; odbiorca: rzetelne dane). Plan rezerwowy &ndash; usługi porządkowania danych jako dodatkowy komponent wdrożenia. </div>
+                </div>
+
+
+                <div class="form-title">
+                    Analiza rynku (jeśli dotyczy)
+                </div>
+                <div class="form-group">
+                    <label for="charakterystyka_en">Zapotrzebowanie rynkowe na rezultaty projektu</label>
+                    <div class="well well-sm well-wn"> Sektor turystyki i usług okołoturystycznych (w tym HoReCa) ma w Polsce rosnące znaczenie gospodarcze, ale pozostaje relatywnie słabo &bdquo;uzbrojony&rdquo; w nowoczesne narzędzia analityczne oparte na danych wysokiej częstotliwości. Według GUS na 31.07.2024 r. działały w Polsce 10 354 turystyczne obiekty noclegowe (+5,6% r/r). W 2023 r. przychody gastronomii wyniosły ok. 76,7 mld zł, liczba placówek ok. 93,3 tys. (+11,2% r/r). Dane WTTC wskazują, że w 2024 r. podróże i turystyka odpowiadały za ok. 4% polskiego PKB (144,5 mld zł) oraz setki tysięcy miejsc pracy, a sektor ma dalej rosnąć.<br />
+<br />
+Mimo tej skali utrzymuje się luka między potrzebami decydentów (JST, organizacje turystyczne, przedsiębiorcy) a dostępnością zintegrowanych narzędzi monitorowania i prognozowania ruchu. Obecnie dominuje statystyka publiczna (np. sprawozdawczość GUS o wykorzystaniu bazy noclegowej) &ndash; dane są agregowane, publikowane z opóźnieniem i nie pokazują bieżącego natężenia ruchu w konkretnych lokalizacjach. Istnieją też komercyjne źródła (GSM, karty płatnicze, portale rezerwacyjne), ale są kosztowne, negocjowane indywidualnie i wymagają dużych kompetencji analitycznych, co wyklucza większość JST i mniejszych podmiotów. Raport PIE &bdquo;Branża turystyczna w Polsce. Obraz sprzed pandemii&rdquo; podkreśla, że znaczenie turystyki jest większe niż wynikałoby z prostych wskaźników PKB (efekty mnożnikowe, zatrudnienie, inwestycje lokalne), a zarządzanie opiera się na tradycyjnych narzędziach i rozproszonych danych. Nowsze badania dot. skutków COVID-19 pokazują, że elastyczność i szybka reakcja na zmiany w strumieniach ruchu są kluczowe dla odporności branży, a brak dobrej informacji staje się jednym z głównych ograniczeń.<br />
+<br />
+Problem rynkowy:<br />
+(1) Brak bieżącej, przestrzennie szczegółowej informacji o ruchu &ndash; JST, ROT/LOT i przedsiębiorcy działają na danych historycznych (roczne/miesięczne GUS), pojedynczych raportach z portali lub intuicji, co utrudnia: planowanie infrastruktury i transportu; sterowanie ruchem (np. odciążanie przepełnionych atrakcji); dowodzenie skuteczności kampanii promocyjnych.<br />
+(2) Rozproszenie i wysoki koszt danych komercyjnych &ndash; GSM/płatności/rezerwacje są realnie dostępne głównie dla nielicznych dużych graczy (środki + zasoby do analizy); dla większości samorządów i firm, szczególnie w mniejszych destynacjach, bariera wejścia jest zbyt wysoka.<br />
+(3) Brak narzędzia integrującego różne źródła z danymi własnymi przedsiębiorców/JST &ndash; istnieją rozwiązania cząstkowe (np. panele dla jednej platformy/operatora), ale brakuje systemu, który: skonsoliduje wiele strumieni; zapewni ujednoliconą, bezpieczną warstwę przetwarzania; użyje AI do predykcji i scenariuszy &bdquo;co-jeśli&rdquo; dostępnych dla użytkownika nietechnicznego.<br />
+(4) Niewystarczające wykorzystanie danych w HoReCa &ndash; mimo dynamiki rynku (76,7 mld zł przychodów w 2023 r., 93,3 tys. placówek) większość lokali podejmuje decyzje (godziny, menu, zatrudnienie, marketing) na bazie doświadczenia, nie danych o przepływach turystów i wydatkach.<br />
+<br />
+Odpowiedź rezultatu projektu na potrzeby<br />
+Rezultatem będzie system łączący: metodologię integracji i przetwarzania wielu strumieni danych (w tym danych odbiorcy: JST/przedsiębiorcy); algorytmy AI do analizy przestrzenno-czasowego rozkładu ruchu i prognozowania zmian; gotowe moduły i interfejsy dla nietechnicznych (dashboardy, mapy ciepła, alerty, raporty okresowe). W praktyce: JST i organizacje turystyczne będą podejmować decyzje o kampaniach/inwestycjach/organizacji ruchu na podstawie jakościowych danych, nie intuicji lub nieaktualnych statystyk; przedsiębiorcy (hotele, atrakcje, HoReCa) połączą własne dane sprzedażowe z zewnętrznymi sygnałami popytu, by lepiej planować ceny, obłożenie i promocje; dzięki architekturze opartej na licencji i dostępie do zewnętrznych danych finansowanych przez samych odbiorców, koszt wejścia w zaawansowaną analitykę zostanie rozłożony i dopasowany do skali klienta, zamiast wymagać centralnego finansowania przez MSiT.<br />
+<br />
+Na rynku polskim brak obecnie rozwiązania, które tak kompleksowo łączy: dane statystyki publicznej; komercyjne strumienie (GSM, płatności, rezerwacje &ndash; tam, gdzie dostępne); dane własne odbiorców &mdash; w jednym systemie analityczno-predykcyjnym dla administracji i biznesu turystycznego. To innowacja znacząca na rynku krajowym: nowy standard zarządzania ruchem &bdquo;oparty na danych&rdquo; oraz nowa kategoria usług &ndash; dostępne cenowo, licencjonowane &bdquo;centrum analityczne&rdquo; dla JST i przedsiębiorców dotąd poza zasięgiem narzędzi data-driven.<br />
+<br />
+<br />
+W załączniku wnioskodawca przekazuje listy intencyjne, które potwierdzają zapotrzebowanie rynkowe proponowanego systemu, wyrażone przez wiodące instytucje i przedsiębiorstwa branżowe (Konfederacja Lewiatan, KRGiC, Grupa Anders, Żywiec).</div>
+                </div>
+                <div class="multiuploader " data-limit="0" data-usuwanie="0"><div class="" id="dropzone_upload-69938a6b3b6ac">Załącznik w formacie pdf (jeśli dotyczy)<br><ul id="upload-69938a6b3b6ac-files" class="multiuploader-files dd-list"></ul></div></div>
+                <div class="form-group">
+                    <label for="charakterystyka_en">Charakterystyka rynku docelowego</label>
+                    <div class="well well-sm well-wn"> TRIP jest ogólnopolskim systemem (TRIP APP + TRIP Mobile + TRIP API) do wysokoczęstotliwościowego monitorowania, prognozowania i zarządzania ruchem turystycznym w Polsce, opartym o wieloźródłowy rdzeń danych (m.in. GSM, rezerwacje/PMS/OTA, transport, pogoda, płatności, social/search, rejestry publiczne) oraz moduły operacyjne (mapa ciepła, prognozy i scenariusze &bdquo;co-jeśli&rdquo;, wskaźniki, alerty, asystent konwersacyjny). Rynek docelowy w rozumieniu wdrożenia TRIP jest świadomie zawężony do odbiorców, którzy podejmują decyzje w turystyce na poziomie instytucjonalnym lub operacyjnym i potrzebują danych szybszych oraz bardziej granularnych niż klasyczne statystyki okresowe.<br />
+<br />
+Kluczowe grupy odbiorców (wąsko zdefiniowane):<br />
+(1) Administracja centralna &ndash; MSiT oraz jednostki analityczne/strategiczne współpracujące:<br />
+&bull; Profil użytkownika: odbiorca &bdquo;właścicielski&rdquo; i referencyjny, wykorzystujący TRIP do zarządzania krajowego (polityki, interwencje, porównywalność regionów).<br />
+&bull; Skala: 1 podmiot wdrażający + wąskie zespoły analityczno-decyzyjne (kilkadziesiąt&ndash;kilkaset użytkowników w skali kraju; role-based access).<br />
+&bull; Potrzeby: jednolite definicje wskaźników, porównywalność danych, szybkie reagowanie na skoki popytu i zdarzenia, scenariusze &bdquo;co-jeśli&rdquo;, stabilny dostęp (SLA) i możliwość audytu.<br />
+&bull; Preferencje i możliwości: rozwiązanie krajowe z kontrolą standardów, wysokie wymagania formalne (metodyki, raportowanie, zgodność prawno-organizacyjna).<br />
+<br />
+(2) JST/DMO/ROT/LOT &ndash; wąska grupa &bdquo;zarządzających ruchem&rdquo; (odbiorcy operacyjni):<br />
+&bull; Skala rynku adresowalnego: 16 województw, 314 powiatów, 66 miast na prawach powiatu oraz 2479 gmin.<br />
+&bull; Wąskie ujęcie grupy docelowej: TRIP jest projektowany przede wszystkim dla (i) największych destynacji i ośrodków miejskich, (ii) gmin/powiatów z wysoką sezonowością i przeciążeniami, (iii) regionów prowadzących aktywną politykę turystyczną (kampanie, wydarzenia, zarządzanie transportem/ruchem).<br />
+&bull; Potrzeby: szybka diagnoza &bdquo;gdzie i kiedy jest tłoczno&rdquo;, alerty przeciążeń, wskaźniki porównawcze (benchmark), mierzenie efektów kampanii i wydarzeń, planowanie infrastruktury i usług publicznych &bdquo;na sezon&rdquo; oraz krótkoterminowo (weekendy, długie weekendy).<br />
+&bull; Preferencje i możliwości: gotowe panele i mapy (niska bariera wejścia), możliwość dołączania danych lokalnych, przewidywalny koszt, modułowość i jasne pakiety wdrożeniowe (dla zróżnicowanych kompetencji i budżetów).<br />
+<br />
+(3) Przedsiębiorcy i operatorzy rynku turystycznego (B2B) &ndash; hotele, atrakcje, duże obiekty i sieci HoReCa:<br />
+&bull; Skala rynku (twarde dane popytowe pośrednie): 10 354 turystyczne obiekty noclegowe (stan na 31 lipca 2024 r.; obiekty z &ge;10 miejsc) oraz 38,8 mln turystów korzystających z noclegów w 2024 r. (97,6 mln udzielonych noclegów).<br />
+&bull; Wąskie ujęcie grupy docelowej: (i) obiekty w destynacjach o wysokiej zmienności popytu (sezonowość, eventy, pogoda), (ii) sieci i operatorzy wielolokalizacyjni, (iii) podmioty posiadające dane własne (rezerwacje/POS) i chcące je wzmocnić sygnałami zewnętrznymi.<br />
+&bull; Potrzeby: prognozy popytu w otoczeniu, scenariusze &bdquo;co-jeśli&rdquo;, wskaźniki porównawcze, optymalizacja cen/obłożenia, planowanie personelu i zakupów.<br />
+&bull; Preferencje i możliwości: szybkie wdrożenie, integracja przez API, mierzalny efekt ekonomiczny, możliwość pracy na &bdquo;własnych danych + TRIP API&rdquo;, finansowanie abonamentowe/SaaS lub projekty integracyjne; wrażliwość na cenę i konieczność jasnych case studies.<br />
+<br />
+(4) Obywatele (turyści/mieszkańcy) &ndash; użytkownicy TRIP Mobile:<br />
+&bull; Profil użytkownika: rynek masowy, ale wąsko definiowany funkcjonalnie &ndash; osoby planujące krótkie wyjazdy i decyzje &bdquo;tu i teraz&rdquo; (weekend/długi weekend) oraz mieszkańcy obszarów przeciążonych ruchem, którzy chcą unikać tłoku.<br />
+&bull; Potrzeby: prosta mapa tłoku i jakości pobytu, rekomendacje &bdquo;kiedy i dokąd pojechać&rdquo; z alternatywami, powiadomienia/alerty, katalog obiektów z ocenami i rankingami w formie zrozumiałej dla nietechnicznych.<br />
+&bull; Preferencje: szybkość, czytelność, zaufanie (privacy-by-design), przewidywalna jakość rekomendacji.<br />
+<br />
+Spodziewane zmiany popytu w czasie (trendy):<br />
+&bull; Rosnące znaczenie danych alternatywnych i szybszych wskaźników jako uzupełnienia statystyki (mobile positioning, transakcje, sygnały cyfrowe) oraz rozwój podejść typu &bdquo;data hubs&rdquo; i współdzielenia danych.<br />
+&bull; Przesunięcie z raportowania historycznego do zarządzania popytem i odpornością: rosnąca presja na koordynację, reagowanie na przeciążenia i lepsze planowanie interwencji.<br />
+&bull; Wzrost zapotrzebowania na narzędzia kryzysowe i operacyjne w turystyce (zdarzenia, ekstremalne zjawiska, zakłócenia transportowe), co zwiększa wartość alertów, scenariuszy i prognoz krótkoterminowych.<br />
+<br />
+TRIP jest projektowany dla odbiorców, którzy ponoszą realny koszt błędnych decyzji (wydatki promocyjne, przeciążenia infrastruktury, utracone przychody), potrzebują prognoz i alertów (a nie wyłącznie statystyki historycznej), nie mają zasobów lub kompetencji do budowy własnych hurtowni i modeli, oraz oczekują gotowych, prostych modułów (mapa, wskaźniki, asystent) z możliwością integracji przez API. W efekcie popyt na TRIP ma charakter strukturalny i rośnie wraz z profesjonalizacją zarządzania destynacjami oraz wzrostem znaczenia danych alternatywnych.</div>
+                </div>
+                <div class="multiuploader " data-limit="0" data-usuwanie="0"><div class="" id="dropzone_upload-69938a6b3ba21">Załącznik w formacie pdf (jeśli dotyczy)<br><ul id="upload-69938a6b3ba21-files" class="multiuploader-files dd-list"></ul></div></div>
+                <div class="form-group">
+                    <label for="charakterystyka_en">Konkurencja</label>
+                    <div class="well well-sm well-wn"> Rynek narzędzi analitycznych dla turystyki i zarządzania ruchem jest rozdrobniony i dopiero się profesjonalizuje. 3 grupy konkurentów: (1) globalne platformy &bdquo;tourism/travel intelligence&rdquo;, (2) dostawcy danych/usług analitycznych poziomu infrastruktury, (3) publiczne panele/dashboardy statystyczne (częściowo substytucyjne).<br />
+<br />
+(1) Globalne platformy &bdquo;tourism intelligence&rdquo;<br />
+Mastercard Tourism Insights: łączy dane o wydatkach kartowych z danymi z wyszukiwarek, serwisów rezerwacyjnych i social mediów, dostarczając destynacjom trendy wyszukiwań i wydatków. W Polsce wykorzystywana przez POT, łącząc dane Mastercard z agregatami wyszukiwań i opinii.<br />
+Mabrian: globalna platforma travel intelligence integrująca 30+ źródeł (social listening, OTA, dane kartowe, mobilność, zrównoważony rozwój) w kokpicie dla destynacji i hoteli; model konsultingowy i wysokie ceny ograniczają dostępność dla polskich JST.<br />
+AirDNA: analityka rynku najmu krótkoterminowego (Airbnb, Vrbo), dashboard Tourism Insights prezentujący popyt, długość pobytów, pochodzenie turystów i trendy; dane wykorzystywane w analizach rynku polskiego.<br />
+SmartGuide (big data): moduły dashboardów, GPS heatmaps i analityki czasu spędzanego w lokalizacjach &ndash; używane przez DMO do analizy ruchu i optymalizacji tras.<br />
+Rozwiązania te są globalne, rzadko dopasowane do polskich JST (brak integracji danych własnych, kontekst krajowy pomijany).<br />
+<br />
+(2) Dostawcy danych/usług analitycznych poziomu infrastruktury<br />
+Nie zawsze oferują gotową platformę, lecz umożliwiają budowę własnego &bdquo;stosu&rdquo; analitycznego.<br />
+&bull; Mastercard, banki, operatorzy kart &ndash; dane o wydatkach turystów i trendach (raport Travel Industry Trends).<br />
+&bull; Dostawcy mobilności &ndash; telekomy, Google/Apple mobility, dataplor (dane o przemieszczeniach i footfall, model B2B).<br />
+&bull; GfK Geomarketing &ndash; dane przestrzenne i wskaźniki potencjału konsumpcyjnego.<br />
+Dla dużych JST możliwa jest własna budowa systemów (ETL, hurtownie danych), lecz dla większości mniejszych jednostek i firm bariera kosztowa i kompetencyjna pozostaje zbyt wysoka.<br />
+<br />
+(3) Publiczne i sektorowe dashboardy statystyczne<br />
+EU Tourism Dashboard (KE) &ndash; monitoruje wskaźniki turystyczne UE, lecz na poziomie krajowym/wojewódzkim (NUTS), bez zejścia do konkretnych destynacji ani integracji danych własnych JST.<br />
+Warszawa &ndash; lokalny panel danych: raporty nt. obłożenia hoteli, połączeń lotniczych, wpływu wydarzeń kulturalnych &ndash; często z danymi zewnętrznymi, ale rozproszone i trudne do replikacji.<br />
+Inicjatywy międzynarodowe &ndash; Singapore Tourism Analytics Network, portugalski Turism BI i francuski Data Tourisme wskazują kierunek rozwoju: krajowe platformy danych dla turystyki. W Polsce brak odpowiednika opartego o dane wysokiej częstotliwości.<br />
+<br />
+(4) Nowi konkurenci i nasycenie rynku<br />
+Rynek &bdquo;smart tourism analytics&rdquo; dynamicznie rośnie &ndash; duzi gracze cloud/AI (np. Amadeus, Microsoft) oferują pakiety analityczne z prognozami obłożenia i mapami ruchu, a organizacje narodowe rozwijają własne systemy &bdquo;smart destination&rdquo;. Raporty Banku Światowego i UE wskazują rosnącą liczbę prywatnych dostawców danych (Mabrian, Data Appeal, ForwardKeys, AirDNA, telekomy, Google) i trend w kierunku zintegrowanych platform analitycznych.<br />
+W Polsce zaawansowane rozwiązania (np. POT + Mastercard) są stosowane punktowo, a większość JST i przedsiębiorstw nadal korzysta z prostych raportów GUS. Rynek jest częściowo zagospodarowany na poziomie komponentów (dane, raporty), lecz nadal brakuje kompleksowych systemów dostosowanych do struktury JST i wymagań MSiT. Tę lukę wypełnia rezultat projektu.<br />
+<br />
+Źródła:<br />
+&bull; Mastercard (2024) &ndash; Tourism Insights Platform &amp; Travel Industry Trends 2023<br />
+&bull; POT (2023) &ndash; Mastercard Supports POT in Drawing Tourists Back to Poland<br />
+&bull; Mabrian (2024) &ndash; Tourism Intelligence Platform Overview<br />
+&bull; AirDNA (2024) &ndash; Tourism Insights Dashboard, Short-term rental market data<br />
+&bull; SmartGuide (2023) &ndash; Big Data Analytics in Destination Management<br />
+&bull; European Commission (2024) &ndash; EU Tourism Dashboard<br />
+&bull; World Bank (2024) &ndash; Mapping of Digital along the Tourism Value Chain<br />
+&bull; Amadeus (2024) &ndash; Smart Destinations Data Platform<br />
+&bull; Civil Protection Knowledge Network (2024) &ndash; Crisis Management and Governance in Tourism<br />
+<br />
+<br />
+W załączniku przedstawiono wyniki analizy konkurencji dla proponowanego przez wnioskodawcę rozwiązania w formie tabeli. Więcej informacji dostępnych jest pod adresem: www.trip.info.pl/konkurencja</div>
+                </div>
+                <div class="multiuploader " data-limit="0" data-usuwanie="0"><div class="" id="dropzone_upload-69938a6b3bc2c">Załącznik w formacie pdf (jeśli dotyczy)<br><ul id="upload-69938a6b3bc2c-files" class="multiuploader-files dd-list"><li id="plik-202783" class="multiuploader-file dd-item dd2-item"><div class="dd2-content"><a href="/plik.php?t=d&p=202783&e=rXybwkunqlQekOyZwXzxWCOuPFYSC419iEm71Gs65VI" target="_blank">Zalacznik nr 8 - konkurencja</a></div></li></ul></div></div>
+                    </div>
+    </div>
+</div>                        
+                                        
+                                                                                
+                                                
+                        
+        
+                                
+                    
+    </div>
+
+</div>
+<!-- footer --->
+</div>
+<!-- /kontener treci -->
+<!-- glowny kontner -->
+</div>
+
+<script src="../assets/js/jquery-3.6.0.min.js?1770999189"></script>
+<script src="../assets/js/jquery-migrate-3.3.2.min.js?1770999189"></script>
+<script src="../assets/js/bootstrap.min.js?1770999189"></script>
+<script src="../assets/js/slimscroll/jquery.slimscroll.min.js?1770999189"></script>
+<script src="../assets/js/szafirsdk-module.js?1770999189"></script>
+
+<script src="../assets/js/beyond.js?1770999189"></script>
+<script src="../assets/js/logoutonclose.js?1770999189"></script>
+<script src="../assets/js/sessionUpdater.js?1770999189"></script>
+<script src="../assets/js/jquery.cookie.js?1770999189"></script>
+<script type="text/javascript" src="../assets/js/wcag.js?1770999189"></script>
+
+
+
+
+<script src="assets/js/ncbr.js"></script>
+<script>
+
+    $(document).ready(function () {
+
+        $("#odswiezAlokacje").click(function () {
+            $.getJSON('wniosek_ajax.php?a=get_uzyta_alokacja&id=1099', function (data) {
+                if(data.alokacja.length){
+                    $('#uzytaAlokacja').html(data.alokacja);
+                    $('#limitAlokacji').html(data.procent_limitu);
+                    $('#czasNaZlozenie').html(data.czas_do_konca);
+                }
+            });
+        });
+    });
+</script>
+</div>
+</div>
+ <div class="modal fade bs-example-modal-sm"
+     tabindex="-1"
+     role="dialog"
+     aria-labelledby="mySmallModalLabel"
+     aria-hidden="true"
+     id="session-destroyed-modal">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+
+            <div class="modal-header bordered-blue">
+                <h4 class="modal-title" id="mySmallModalLabel">Sesja</h4>
+            </div>
+            <div class="modal-body">
+                <p>
+                    Twoja sesja wygasła.</br>
+                    Zaloguj się ponownie.                </p>
+            </div>
+            <div class="modal-footer">
+                <a href="/login.php" class="btn btn-success">Ok</a>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div> <div class="modal fade bs-example-modal-sm"
+     tabindex="-1"
+     role="dialog"
+     aria-labelledby="mySmallModalLabel"
+     aria-hidden="true"
+     id="session-timeout-modal">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+
+            <div class="modal-header bordered-blue">
+                <h4 class="modal-title" id="mySmallModalLabel">Sesja</h4>
+            </div>
+            <div class="modal-body">
+                <p>
+                    Twoja sesja wygaśnie.<br>
+                    Niezapisane dane zostaną utracone.                </p>
+            </div>
+            <div class="modal-footer">
+                <a href="/logout.php" class="btn btn-success">Wyloguj</a>
+                <button type="button" class="btn btn-info" data-dismiss="modal">OK</button>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div>
+ <script type="text/javascript">
+  $('#session-counter').hide();
+  let documentTitle = document.title;
+    var sessionUpdater = new sessionUpdater('applicant');
+  sessionUpdater
+          .onInit(function() {
+           $('#session-counter').css('display', 'inline-block');
+           console.log('init called');
+          })
+          .onSessionDestroy(function() {
+           $('#session-timeout-modal').modal('hide');
+           $('#session-destroyed-modal').modal({
+            keyboard: false,
+            backdrop: 'static'
+           });
+          })
+          .onCountDown(function(updater) {
+           let counter = $('#session-counter-time');
+           let min = Math.floor(parseInt(updater.sessionLifeTime) / 60);
+           let sec = parseInt(updater.sessionLifeTime) % 60;
+           let text = min + ':' + (sec < 10 ? '0' : '') + sec;
+           counter.text(text);
+           if (min >= 1) {
+            counter.css('color', 'white');
+            document.title = documentTitle;
+           } else {
+            counter.css('color', 'red');
+            counter.css('font-size', '17px');
+            document.title = text;
+            $('#session-timeout-modal').modal({
+             keyboard: false,
+             backdrop: 'static'
+            });
+           }
+
+          })
+          .listen();
+   </script>
+<footer class="footer bg-white padding-10" style="position: relative; bottom: 0; width: 100%">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Przydatne linki</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <a href="dokumenty/Instrukcja_uzytkownika_systemuLSI_2025.pdf" target="_blank">
+                            Instrukcja użytkownika
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Regulamin_Uzytkownika_Systemu_LSI_w_NCBR.pdf?20250124" target="_blank">
+                            Regulamin użytkownika
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Deklaracja_dostepnosci_serwisu_LSI1.pdf" target="_blank">
+                            Deklaracja dostępności
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Polityka_cookies_LSI1_2025.pdf" target="_blank">
+                            Polityka cookies
+                        </a>
+                    </li>
+                </ul>
+                <div class="row social-icons text-center">
+                    <div class="col-xs-2">
+                        <a href="https://x.com/NCBR_pl" target="_blank" aria-label="Platforma X" title="Platforma X">
+                            <img src="img/social-media/twitter-24x24.svg" alt="Platforma X">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://www.linkedin.com/company/ncbr" target="_blank" aria-label="LinkedIn" title="LinkedIn">
+                            <img src="img/social-media/linkedin-24x24.svg" alt="LinkedIn">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://facebook.com/NCBiR" target="_blank" aria-label="Facebook" title="Facebook">
+                            <img src="img/social-media/facebook-24x24.svg" alt="Facebook">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://www.youtube.com/channel/UCSwYM51VWLABKpUooM-enMg" target="_blank" aria-label="Youtube" title="Youtube">
+                            <img src="img/social-media/youtube-24x24.svg" alt="Youtube">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Punkt Kontaktowy</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <i class="fa fa-envelope-o"></i>
+                        <a href="mailto:info@ncbr.gov.pl">info@ncbr.gov.pl</a>
+                    </li>
+                    <li>
+                        <i class="fa fa-phone"></i>
+                        <a href="tel:+48 22 39 07 170">
+                            +48 22 39 07 170
+                        </a>
+                    </li>
+                    <li>
+                        <i class="fa fa-phone"></i>
+                        <a href="tel:+48 22 39 07 191">
+                            +48 22 39 07 191
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Obsługa generatora</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <i class="fa fa-envelope-o"></i>
+                        <a href="mailto:generator@ncbr.gov.pl">generator@ncbr.gov.pl</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <img src="img/ncbr_logo_nowe.png" alt="NCBR" class="img-responsive margin-top-10">
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const sideMenu = document.querySelector('.page-sidebar');
+    if (sideMenu) {
+        const footerRow = document.querySelector('footer');
+
+        function updateFooterWidth() {
+            const menuW = sideMenu.offsetWidth;
+            if (menuW > 0) {
+                footerRow.style.marginLeft = menuW + 'px';
+                footerRow.style.width = `calc(100% - ${ menuW }px)`;
+            } else {
+                footerRow.style.marginLeft = '0';
+                footerRow.style.width = '100%';
+            }
+        }
+
+        const ro = new ResizeObserver(updateFooterWidth);
+        ro.observe(sideMenu);
+
+        updateFooterWidth();
+    }
+</script>
+
+    <div id="cookie-banner" style="z-index: 2000; width: 100vw; min-height: 10vh; position: fixed; bottom: 0; background: white;">
+    <div class="container padding-5">
+        <div class="row">
+            <div class="col-lg-2"></div>
+            <div class="col-lg-8 text-left">
+                                    <h4><p>
+                        W celu świadczenia usług na najwyższym poziomie stosujemy pliki cookies. Korzystanie z naszej witryny oznacza,
+                        że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki.
+                        <a href="dokumenty/Polityka_cookies_LSI1_2025.pdf" target="_blank">Zobacz politykę cookies.</a>
+                    </p></h4>
+                            </div>
+            <div class="col-lg-2 text-left">
+                <div id="cookie-banner-close">
+                    <h5><i class="fa fa-times" style="cursor: pointer;"></i></h5>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.getElementById('cookie-banner-close').addEventListener('click', () => {
+        const nextYear = new Date();
+        nextYear.setUTCFullYear(nextYear.getUTCFullYear() + 1);
+
+        document.cookie = `cookies_info=displayed; path=/; expires=${ nextYear.toUTCString() };`;
+        document.getElementById('cookie-banner').remove();
+    });
+</script><a href="/botdeception.html" style='display:none'>login</a></body>
+</html>

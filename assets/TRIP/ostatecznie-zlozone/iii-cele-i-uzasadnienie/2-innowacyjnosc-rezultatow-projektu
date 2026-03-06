@@ -1,0 +1,1804 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta charset="utf-8"/>
+        <title>Generator Wniosków o Dofinansowanie NCBR</title>
+        <base href="https://lsi.ncbr.gov.pl/">
+        <!--[if lte IE 9]>
+    <script type="text/javascript">
+        window.location = "ie.html";
+    </script>
+    <![endif]-->
+        <meta name="description" content="Generator Wniosków o Dofinansowanie NCBR"/>
+        <meta name="format-detection" content="telephone=no">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+        <meta name="author" content="Lamers.pl Maciej Strzałkowski "/>
+        <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+        <!--Style-->
+        <link href="assets/css/bootstrap.min.css" rel="stylesheet"/>
+        <link href="assets/css/font-awesome.min.css" rel="stylesheet"/>
+        <!--design style-->
+        <link id="beyond-link" href="assets/css/beyond.min.css" rel="stylesheet"/>
+        <link href="assets/css/typicons.min.css" rel="stylesheet"/>
+        <link href="assets/css/animate.min.css" rel="stylesheet"/>
+        <link id="skin-link" href="assets/css/skins/green.css" rel="stylesheet" type="text/css"/>
+        <script src="assets/js/skins.min.js"></script>
+        <link href="assets/css/normal.css?1770999189" rel="stylesheet"/>
+        <link href="assets/css/normal_font.css?1770999189" class="fonts_style" rel="stylesheet"/>
+        <link href="assets/css/ncbr.css?1770999189" rel="stylesheet"/>
+        <link href="assets/css/szafirsdk-styles.css?1770999189" rel="stylesheet"/>
+        <link href="assets/js/toastr/toastr.min.css" rel="stylesheet"/>
+        <noscript>
+            <meta http-equiv="refresh" content="0; url=nojs.html">
+        </noscript>
+        <noscript>
+            <style type="text/css">
+                .navbar {
+                    display: none;
+                }
+
+                .main-container {
+                    display: none;
+                }
+            </style>
+            <div class="noscriptmsg">Aby korzystać z serwisu musisz mieć włączoną w przeglądarce obsługę skryptów javascript.</div>
+        </noscript>
+    </head>
+    <body data-szafirsdk-ready="yes">
+        <!-- ładowanie -->
+        <div class="loading-container">
+            <div class="loader"></div>
+        </div>
+        <!--  /ładowanie -->
+        <div id="informacje-kotwica_gora_strony"></div>
+        <div id="uwagi-kotwica_gora_strony"></div>
+        <div id="zalaczniki-kotwica_gora_strony"></div>
+        <div id="umowa-kotwica_gora_strony"></div>
+        <div id="korespondencja-kotwica_gora_strony"></div>
+        <!-- Navbar -->
+        <div class="navbar">
+            <div class="navbar-inner">
+                <div class="navbar-container">
+                    <!-- logo -->
+                    <div class="navbar-header pull-left">
+                        <a href="/" class="navbar-brand">
+                            <small>
+                                <img src="img/logo.png?1" alt=""/>
+                            </small>
+                        </a>
+                    </div>
+                    <!-- /logo -->
+                    <!-- Sidebar Collapse -->
+                    <div class="sidebar-collapse" id="sidebar-collapse">
+                        <i class="collapse-icon fa fa-bars"></i>
+                    </div>
+                    <div class="header-flex">
+                        <!-- /Sidebar Collapse -->
+                        <!-- konto --->
+                        <div class="navbar-header pull-right">
+                            <div class="navbar-account">
+                                <ul class="account-area">
+                                    <li>
+                                        <a class="login-area dropdown-toggle" data-toggle="dropdown">
+                                            <div class="avatar" title=""></div>
+                                            <section>
+                                                <h2>
+                                                    <span class="profile">
+                                                        <span>JETLABS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ</span>
+                                                    </span>
+                                                </h2>
+                                            </section>
+                                        </a>
+                                        <!--konto Dropdown-->
+                                        <ul class="pull-right dropdown-menu dropdown-arrow dropdown-login-area">
+                                            <li class="username">
+                                                <a>Instytucja</a>
+                                            </li>
+                                            <li class="email">
+                                                <a>p.pijanowski@mysite.ai</a>
+                                            </li>
+                                            <li class="edit">
+                                                <a href="profil.php" class="pull-right">Ustawienia</a>
+                                            </li>
+                                            <li class="dropdown-footer">
+                                                <a href="logout.php">Wyloguj                                        </a>
+                                            </li>
+                                        </ul>
+                                        <!--/konto  Dropdown-->
+                                    </li>
+                                    <!-- / -->
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- /konto -->
+                    </div>
+                    <div class="navbar-header-text ">
+                        <span>Generator Wniosków o Dofinansowanie</span>
+                        <p id="session-counter">
+                            Do końca sesji: <span id="session-counter-time">15 min</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- /Navbar -->
+        <!-- głowny kontener -->
+        <div class="main-container container-fluid">
+            <!-- kontener tresci -->
+            <div class="page-container page-container-min-height">
+                <!-- Sidebar -->
+                <div class="page-sidebar page-sidebar-wide" id="sidebar">
+                    <!-- naglowek menu-->
+                    <div class="sidebar-header-wrapper page-sidebar-wide">
+                        <div id="header_wcag">
+                            <button class="btn btn-xs btn-orange" id='contrast' onclick="setContrast('on')">wersja kontrastowa</button>
+                            <button class="btn btn-xs btn-default" id="contrast_off" onclick="setContrast('off')">wersja standardowa</button>
+                            <a class="btn btn-xs btn-default font_change normal_font" href="javascript:void(0);" onclick="setFont('normal')" title="zmniejsz rozmiar czcionki">A</a>
+                            <a class="btn btn-xs btn-default font_change bigger_font" href="javascript:void(0);" onclick="setFont('bigger')" title="powiększ rozmiar czcionki">A+</a>
+                            <a class="btn btn-xs btn-default font_change the_bigest_font" href="javascript:void(0);" onclick="setFont('biggest')" title="powiększ rozmiar czcionki">A++</a>
+                        </div>
+                    </div>
+                    <!-- /naglowek menu -->
+                    <!-- Sidebar Menu -->
+                    <ul class="nav sidebar-menu sidebar-wide">
+                        <!--panel-->
+                        <li style="margin-top: 13px;">
+                            <a href="index.php">
+                                <i class="menu-icon glyphicon glyphicon-home"></i>
+                                <span class="menu-text">Panel</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="wniosek.php" class="menu-dropdown">
+                                <i class="menu-icon glyphicon glyphicon-list"></i>
+                                <span class="menu-text">I. PROJEKT </span>
+                                <i class="menu-expand"></i>
+                            </a>
+                            <ul class="submenu">
+                                <li>
+                                    <a href="wniosek.php?a=v&s=1&d=1&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">1. Podstawowe informacje o projekcie </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=1&d=2&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">2. Klasyfikacja projektu</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=1&d=3&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">3. Okres realizacji projektu</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="wniosek.php" class="menu-dropdown">
+                                <i class="menu-icon glyphicon glyphicon-list"></i>
+                                <span class="menu-text">II. Wnioskodawca </span>
+                                <i class="menu-expand"></i>
+                            </a>
+                            <ul class="submenu">
+                                <li>
+                                    <a href="wniosek.php?a=v&s=2&d=1&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=eOGb_bO77T817QTVJT9cs3m7xcpzfQOc2YyhGTxi1s0">
+                                        <span class="menu-text">Informacje o Wnioskodawcy 1</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=2&d=1&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=1xgwtHH56--8KtJ1zUexwqFL8Bbc9UqnO0QYoISyLVc">
+                                        <span class="menu-text">Informacje o Wnioskodawcy 2</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="active open">
+                            <a href="wniosek.php" class="menu-dropdown">
+                                <i class="menu-icon glyphicon glyphicon-list"></i>
+                                <span class="menu-text">III. CEL i UZASADNIENIE</span>
+                                <i class="menu-expand"></i>
+                            </a>
+                            <ul class="submenu">
+                                <li>
+                                    <a href="wniosek.php?a=v&s=3&d=1&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">1. Cele i założenia projektu  </span>
+                                    </a>
+                                </li>
+                                <li class="active">
+                                    <a href="wniosek.php?a=v&s=3&d=2&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">2. Innowacyjność rezultatów projektu</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=3&d=3&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">3. Korzyści z zastosowania wyników projektu w praktyce (wdrożenie wyników projektu)</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=3&d=4&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">4. Prawa własności intelektualnej </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=3&d=5&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">5. Efekt dyfuzji (jeśli dotyczy)</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="wniosek.php" class="menu-dropdown">
+                                <i class="menu-icon glyphicon glyphicon-list"></i>
+                                <span class="menu-text">IV. OPIS PRAC BAD.-ROZW.</span>
+                                <i class="menu-expand"></i>
+                            </a>
+                            <ul class="submenu">
+                                <li>
+                                    <a href="wniosek.php?a=v&s=4&d=1&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">1. Metodologia realizacji projektu</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=4&d=2&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">2. Opis prac badawczo-rozwojowych</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=4&d=3&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">3. Ryzyka w projekcie</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=4&d=4&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">4. Harmonogram realizacji projektu (wykres Gantta)</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="wniosek.php" class="menu-dropdown">
+                                <i class="menu-icon glyphicon glyphicon-list"></i>
+                                <span class="menu-text">V. ZDOLNOŚĆ WNIOSKO. </span>
+                                <i class="menu-expand"></i>
+                            </a>
+                            <ul class="submenu">
+                                <li>
+                                    <a href="wniosek.php" class="menu-dropdown">
+                                        <span class="menu-text">1. Doświadczenie Wnioskodawcy/Lidera konsorcjum/Konsorcjanta</span>
+                                        <i class="menu-expand"></i>
+                                    </a>
+                                    <ul class="submenu">
+                                        <li>
+                                            <a href="wniosek.php?a=v&s=5&d=1&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=eOGb_bO77T817QTVJT9cs3m7xcpzfQOc2YyhGTxi1s0">
+                                                <span class="menu-text">Wnioskodawca 1 </span>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="wniosek.php?a=v&s=5&d=1&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=1xgwtHH56--8KtJ1zUexwqFL8Bbc9UqnO0QYoISyLVc">
+                                                <span class="menu-text">Wnioskodawca 2 </span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=5&d=2&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">2. Kadra naukowo-badawcza zaangażowana w projekt</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=5&d=3&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">3. Kadra zarządzająca projektem</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=5&d=4&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">4. Opis sposobu zarządzania projektem</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=5&d=5&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">5. Zasoby techniczne, WNiP</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php" class="menu-dropdown">
+                                        <span class="menu-text">6. Podwykonawcy (jeśli dotyczy)</span>
+                                        <i class="menu-expand"></i>
+                                    </a>
+                                    <ul class="submenu">
+                                        <li>
+                                            <a href="wniosek.php?a=v&s=5&d=6&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=eOGb_bO77T817QTVJT9cs3m7xcpzfQOc2YyhGTxi1s0">
+                                                <span class="menu-text">Wnioskodawca 1 </span>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="wniosek.php?a=v&s=5&d=6&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=1xgwtHH56--8KtJ1zUexwqFL8Bbc9UqnO0QYoISyLVc">
+                                                <span class="menu-text">Wnioskodawca 2 </span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php" class="menu-dropdown">
+                                        <span class="menu-text">7. Analiza zdolności do finansowej realizacji projektu</span>
+                                        <i class="menu-expand"></i>
+                                    </a>
+                                    <ul class="submenu">
+                                        <li>
+                                            <a href="wniosek.php?a=v&s=5&d=7&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=eOGb_bO77T817QTVJT9cs3m7xcpzfQOc2YyhGTxi1s0">
+                                                <span class="menu-text">Wnioskodawca 1 </span>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="wniosek.php?a=v&s=5&d=7&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=1xgwtHH56--8KtJ1zUexwqFL8Bbc9UqnO0QYoISyLVc">
+                                                <span class="menu-text">Wnioskodawca 2 </span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php" class="menu-dropdown">
+                                        <span class="menu-text">8. Etyka w zakresie sztucznej inteligencji</span>
+                                        <i class="menu-expand"></i>
+                                    </a>
+                                    <ul class="submenu">
+                                        <li>
+                                            <a href="wniosek.php?a=v&s=5&d=8&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=eOGb_bO77T817QTVJT9cs3m7xcpzfQOc2YyhGTxi1s0">
+                                                <span class="menu-text">Wnioskodawca 1 </span>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="wniosek.php?a=v&s=5&d=8&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=1xgwtHH56--8KtJ1zUexwqFL8Bbc9UqnO0QYoISyLVc">
+                                                <span class="menu-text">Wnioskodawca 2 </span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=5&d=9&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">9. Wpływ projektu na realizację zasady równości szans</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=5&d=10&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">10. Wpływ projektu na realizację zasady zrównoważonego rozwoju</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="wniosek.php?a=v&s=6&d=1&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U" class="menu-dropdown">
+                                <i class="menu-icon glyphicon glyphicon-list"></i>
+                                <span class="menu-text">VI. CZĘŚĆ FINANSOWA </span>
+                                <i class="menu-expand"></i>
+                            </a>
+                            <ul class="submenu">
+                                <li>
+                                    <a href="wniosek.php" class="menu-dropdown">
+                                        <span class="menu-text">Wnioskodawca 1 </span>
+                                        <i class="menu-expand"></i>
+                                    </a>
+                                    <ul class="submenu">
+                                        <li>
+                                            <a href="wniosek.php?a=v&s=6&d=1&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=eOGb_bO77T817QTVJT9cs3m7xcpzfQOc2YyhGTxi1s0">
+                                                <span class="menu-text">1. WYNAGRODZENIA (W)</span>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="wniosek.php?a=v&s=6&d=2&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=eOGb_bO77T817QTVJT9cs3m7xcpzfQOc2YyhGTxi1s0">
+                                                <span class="menu-text">2. PODWYKONAWSTWO (E)</span>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="wniosek.php?a=v&s=6&d=3&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=eOGb_bO77T817QTVJT9cs3m7xcpzfQOc2YyhGTxi1s0">
+                                                <span class="menu-text">3. POZOSTAŁE KOSZTY BEZPOŚREDNIE (Op)</span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php" class="menu-dropdown">
+                                        <span class="menu-text">Wnioskodawca 2 </span>
+                                        <i class="menu-expand"></i>
+                                    </a>
+                                    <ul class="submenu">
+                                        <li>
+                                            <a href="wniosek.php?a=v&s=6&d=1&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=1xgwtHH56--8KtJ1zUexwqFL8Bbc9UqnO0QYoISyLVc">
+                                                <span class="menu-text">1. WYNAGRODZENIA (W)</span>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="wniosek.php?a=v&s=6&d=2&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=1xgwtHH56--8KtJ1zUexwqFL8Bbc9UqnO0QYoISyLVc">
+                                                <span class="menu-text">2. PODWYKONAWSTWO (E)</span>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="wniosek.php?a=v&s=6&d=3&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=1xgwtHH56--8KtJ1zUexwqFL8Bbc9UqnO0QYoISyLVc">
+                                                <span class="menu-text">3. POZOSTAŁE KOSZTY BEZPOŚREDNIE (Op)</span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=6&d=6&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">Budżet projektu podsumowanie</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="wniosek.php" class="menu-dropdown">
+                                <i class="menu-icon glyphicon glyphicon-list"></i>
+                                <span class="menu-text">VII. WSKAŹNIKI </span>
+                                <i class="menu-expand"></i>
+                            </a>
+                            <ul class="submenu">
+                                <li>
+                                    <a href="wniosek.php?a=v&s=7&d=1&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">1. WSKAŹNIKI PRODUKTU </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=7&d=2&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">2. WSKAŹNIKI REZULTATU</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=7&d=3&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">
+                                        <span class="menu-text">3. WSKAŹNIKI WPŁYWU</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="wniosek.php" class="menu-dropdown">
+                                <i class="menu-icon glyphicon glyphicon-list"></i>
+                                <span class="menu-text">VIII. OŚWIADCZENIA </span>
+                                <i class="menu-expand"></i>
+                            </a>
+                            <ul class="submenu">
+                                <li>
+                                    <a href="wniosek.php?a=v&s=8&d=1&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=eOGb_bO77T817QTVJT9cs3m7xcpzfQOc2YyhGTxi1s0">
+                                        <span class="menu-text">Wnioskodawca 1 </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=8&d=1&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=1xgwtHH56--8KtJ1zUexwqFL8Bbc9UqnO0QYoISyLVc">
+                                        <span class="menu-text">Wnioskodawca 2 </span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="wniosek.php?a=v&s=9&d=1&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U" class="menu-dropdown">
+                                <i class="menu-icon glyphicon glyphicon-list"></i>
+                                <span class="menu-text">IX. ZAŁĄCZNIKI </span>
+                                <i class="menu-expand"></i>
+                            </a>
+                            <ul class="submenu">
+                                <li>
+                                    <a href="wniosek.php?a=v&s=9&d=1&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=eOGb_bO77T817QTVJT9cs3m7xcpzfQOc2YyhGTxi1s0">
+                                        <span class="menu-text">Wnioskodawca 1 </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=9&d=1&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=1xgwtHH56--8KtJ1zUexwqFL8Bbc9UqnO0QYoISyLVc">
+                                        <span class="menu-text">Wnioskodawca 2 </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=9&d=3&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=eOGb_bO77T817QTVJT9cs3m7xcpzfQOc2YyhGTxi1s0">
+                                        <span class="menu-text">Ewaluacja - Wnioskodawca 1</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="wniosek.php?a=v&s=9&d=3&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U&w=1xgwtHH56--8KtJ1zUexwqFL8Bbc9UqnO0QYoISyLVc">
+                                        <span class="menu-text">Ewaluacja - Wnioskodawca 2</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <!-- /Sidebar Menu -->
+                </div>
+                <!-- /Sidebar -->
+                <div class="page-content">
+                    <!-- sciezka -->
+                    <div class="page-breadcrumbs">
+                        <ul class="breadcrumb">
+                            <li>
+                                <i class="fa fa-home"></i>
+                                <a href="index.php">Główna</a>
+                            </li>
+                            <li class="active">INFOSTRATEG VIII</li>
+                            <li class="active">
+                                <a href="wniosek.php?a=v&s=1&d=1&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U">Wniosek</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <!-- /sciezka -->
+                    <!-- Page Head-->
+                    <div class="page-header position-relative">
+                        <div class="header-title">
+                            <h1>Wniosek o dofinansowanie
+            </h1>
+                        </div>
+                        <span style="padding-left: 20px">
+                            <a href="pdf-ajax.php?e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U" class="btn btn-default btn-xs" target="_blank">
+                                <i class="fa fa-save"></i>
+                                generuj pdf
+                            </a>
+                            <a href="wniosek_wydruk.php?a=w&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U" class="btn btn-default btn-xs" target="_blank">
+                                <i class="fa fa-print"></i>
+                                wydruk
+                            </a>
+                            <a href="ewaluacja_wydruk.php?a=w&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U" class="btn btn-default btn-xs" target="_blank">
+                                <i class="fa fa-print"></i>
+                                wydruk ankiety ewaluacyjnej
+                            </a>
+                            <a href="wniosek.php?a=analiza_finansowa&e=RzmIALZovE-FN4nJjvcEsSsGFBU6YtHPzugSfECIN0U" class="btn btn-default btn-xs" target="_blank">
+                                <i class="fa fa-print"></i>
+                                sytuacja finansowa
+                            </a>
+                        </span>
+                        <!--Head Button-->
+                        <div class="header-buttons">
+                            <a class="sidebar-toggler" href="#">
+                                <i class="fa fa-arrows-h"></i>
+                            </a>
+                            <a class="fullscreen" id="fullscreen-toggler" href="#">
+                                <i class="glyphicon glyphicon-fullscreen"></i>
+                            </a>
+                        </div>
+                        <!--/Head Button-->
+                    </div>
+                    <!-- /Page Head -->
+                    <div class="page-body">
+                        <div id="pdf_loading" style="display: none;" class="alert alert-info"></div>
+                        <div class="widget">
+                            <div class="widget-header bordered-bottom bordered-palegreen bg-purple">
+                                <span class="widget-caption">2.	Innowacyjność rezultatów projektu</span>
+                            </div>
+                            <div class="widget-body">
+                                <div>
+                                    <div class="form-title">Rodzaj innowacji
+            </div>
+                                    <div class="form-group">
+                                        <div class="well well-sm well-wn">innowacja produktowa                                    </div>
+                                    </div>
+                                    <div class="form-title">Poziom innowacyjności projektu
+            </div>
+                                    <div class="form-group">
+                                        <div class="well well-sm well-wn">innowacyjność na skalę europejską/światową                                                                                                </div>
+                                    </div>
+                                    <div class="form-title">Oczekiwany rezultat projektu
+            </div>
+                                    <div class="form-group">
+                                        <label for="opis_rezultatow">Oczekiwany rezultat projektu </label>
+                                        <div class="well well-sm well-wn ">
+                                            Oczekiwanym rezultatem projektu będzie wdrożony, gotowy do eksploatacji ogólnopolski system TRIP (środowisko produkcyjne + komplet modułów), zapewniający wysokoczęstotliwościową analizę, prognozowanie i zarządzanie ruchem turystycznym w Polsce w oparciu o wieloźródłowy rdzeń danych. Rezultat zostanie dostarczony w dwóch głównych kanałach: (1) aplikacji webowej TRIP APP jako narzędziu operacyjnym dla MSiT/JST/branży oraz (2) aplikacji TRIP Mobile jako e-usłudze dla obywateli i przedsiębiorców, a także jako źródle zagregowanych sygnałów aktywności w reżimie prywatności.<br/>
+                                            <br/>
+                                            Kluczowe komponenty rezultatu:<br/>
+                                            (1) TRIP APP (web) &ndash;centralna warstwa operacyjna i analityczno-raportowa systemu, obejmująca:<br/>
+                                            &bull;dane i integracje (import, czyszczenie, ujednolicanie, wersjonowanie oraz spójny model danych),<br/>
+                                            &bull;panele, raporty i eksporty dla użytkowników instytucjonalnych (w tym porównywalność między regionami i w czasie),<br/>
+                                            &bull;TRIP MAP (krajowa mapa ciepła &bdquo;dziś/historia/prognoza &rdquo;z warstwami analitycznymi),<br/>
+                                            &bull;TRIP FORECAST (prognozy i scenariusze &bdquo;co-jeśli &rdquo;, projektowane pod zastosowania decyzyjne w administracji i branży),<br/>
+                                            &bull;TRIP INDEX (zestandaryzowane wskaźniki wraz z definicjami i metodyką liczenia),<br/>
+                                            &bull;TRIP ASYSTENT (dostęp do danych i wniosków w języku naturalnym, obniżający barierę użycia),<br/>
+                                            &bull;TRIP API (standaryzowany i kontrolowany dostęp do danych i prognoz &ndash;pod integracje i rozwój ekosystemu),<br/>
+                                            &bull;TRIP ALERTS (alerty przeciążeń/ryzyk i rekomendacje działań).<br/>
+                                            <br/>
+                                            (2) TRIP Mobile (Android/iOS) &ndash;e-usługa zapewniająca w szczególności:<br/>
+                                            &bull;uproszczoną prezentację TRIP MAP (ruch + jakość pobytu + prognozy) w formie czytelnej dla użytkowników nietechnicznych,<br/>
+                                            &bull;rekomendacje &bdquo;kiedy i dokąd pojechać &rdquo;oparte o prognozy i wskaźniki, z alternatywami wyboru,<br/>
+                                            &bull;moduł &bdquo;Obiekty &rdquo;(katalog atrakcji/restauracji/hoteli z ocenami i rankingami),<br/>
+                                            &bull;mechanizmy pozyskiwania zagregowanych sygnałów aktywności (za zgodą użytkownika) wzmacniających aktualność analiz &ndash;bez identyfikacji osób i zgodnie z zasadami prywatności (privacy-by-design).  <br/>
+                                            <br/>
+                                            <br/>
+                                            Dane &ndash;skala i różnorodność:<br/>
+                                            Konkurencyjność TRIP wynika z przejścia od rozproszonych, jednowymiarowych dashboardów/raportów do zintegrowanej infrastruktury analitycznej opartej o wiele klas danych w jednym modelu (w tym m.in. GSM, rezerwacje/PMS, rejestry publiczne, transport, pogoda, makroekonomia, płatności kartowe, social/search). System jest projektowany dla pełnej Polski (kraj/16 województw/powiaty/gminy/destynacje), przy docelowym pokryciu &ge;90% powierzchni kraju i &ge;95% kluczowych obszarów turystycznych oraz dostępności warstwy aplikacyjnej na poziomie &ge;99,5% rocznie.  <br/>
+                                            <br/>
+                                            W ramach projektu rozszerzono katalog danych do 67 potencjalnych źródeł, pogrupowanych zgodnie z wymaganiami konkursowymi w kategorie danych (pełna lista w załączniku oraz pod www.trip.info.pl/dane). Zgodnie z aktualnymi statystykami katalogu, liczba źródeł w kategoriach wymaganych przez konkurs przedstawia się następująco:<br/>
+                                            &bull;Dane z rejestrów państwowych i samorządowych &ndash;14 źródeł (np. KRS, CEIDG, CWOH, CEOTiPUPUT, CWPG, POT, TERYT, GUS).<br/>
+                                            &bull;Dane gromadzone przez administrację &ndash;7 źródeł (np. System Analiz Samorządowych (SAS), System e-TOLL / KAS, GDDKiA &ndash;natężenie ruchu drogowego, Polregio / koleje regionalne)  <br/>
+                                            &bull;Dane z portali rezerwacyjnych &ndash;7 źródeł (np. Booking.com &ndash;dane rezerwacyjne, Airbnb &ndash;dane o najmach krótkoterminowych, Expedia Group (Hotels.com), AirDNA &ndash;Short-Term Rental Analytics)  <br/>
+                                            &bull;Dane o ruchu kartowym &ndash;2 źródła (np. Visa &ndash;zagregowane dane transakcyjne, Mastercard &ndash;zagregowane dane transakcyjne)  <br/>
+                                            &bull;Dane GSM (operatorzy telekomunikacyjni) &ndash;2 źródła (np. Orange Polska &ndash;dane lokalizacyjne GSM, T-Mobile Polska &ndash;dane lokalizacyjne GSM)  <br/>
+                                            &bull;Dane z mediów społecznościowych &ndash;5 źródeł (np. Meta (Facebook/Instagram), TikTok, Google Reviews / Google Maps, TripAdvisor)  <br/>
+                                            &bull;Dane z trendów w przeglądarkach &ndash;7 źródeł (np. Google Trends, Google Ads (Keyword Planner), Bing Search &ndash;trendy wyszukiwań, Tavily &ndash;AI Web Search API)  <br/>
+                                            &bull;Dane z bazy turystycznej (Uprawnionego) &ndash;3 źródła (np. Baza obiektów hotelarskich MSiT, Badania turystyki MSiT (zlecane GUS), Polska Organizacja Turystyczna)  <br/>
+                                            Dodatkowo, TRIP obejmuje 20 źródeł &bdquo;poza wymaganiami &rdquo;(np. TRIP Mobile &ndash;zagregowane sygnały aktywności, Google Traffic Layer API / Roads API, Flightradar24 &ndash;dane lotnicze real-time, Regionalne Organizacje Turystyczne (ROT)) &ndash;rozszerzenia zwiększające trafność analiz i predykcji oraz użyteczność operacyjną systemu.<br/>
+                                            <br/>
+                                            Jednocześnie zakres prac obejmuje formalny katalog i kwalifikacje wraz z oceną techniczną, prawną i kosztową (częstotliwość, opóźnienia, formaty, sposób dostępu, koszty utrzymania i ograniczenia licencyjne), co bezpośrednio wzmacnia opłacalność wdrożenia oraz przewidywalność kosztów utrzymania systemu.<br/>
+                                            <br/>
+                                            <br/>
+                                            Innowacyjność na tle konkurencji:<br/>
+                                            Rynek &bdquo;tourism/travel intelligence &rdquo;jest częściowo zagospodarowany przez rozwiązania globalne (platformy komercyjne) oraz przez pojedyncze komponenty danych (telekomy, dane kartowe, serwisy rezerwacyjne). TRIP wyróżnia się tym, że:<br/>
+                                            &bull;integruje wiele klas danych w jednym, krajowym systemie operacyjnym (zamiast silosów raportowych),<br/>
+                                            &bull;zapewnia prognozowanie wieloźródłowe oraz scenariusze &bdquo;co-jeśli &rdquo;projektowane pod politykę publiczną (a nie wyłącznie obłożenie noclegów),<br/>
+                                            &bull;&bdquo;opakowuje &rdquo;zaawansowaną analitykę w moduły łatwe w użyciu (mapa, asystent konwersacyjny, alerty), obniżając barierę wejścia dla użytkowników nietechnicznych,<br/>
+                                            &bull;standaryzuje definicje wskaźników (TRIP INDEX), umożliwiając porównywalność wyników w skali kraju,<br/>
+                                            &bull;udostępnia TRIP API jako bezpieczną warstwę integracji i podstawę do budowy rozwiązań lokalnych/branżowych (ekosystem). <br/>
+                                            <br/>
+                                            Przykładowo, TRIP FORECAST działa na pełnym, wieloźródłowym silniku (m.in. GSM, noclegi, transport, finanse, pogoda) i jest projektowany dla poziomów administracyjnych istotnych dla MSiT/JST oraz scenariuszy &bdquo;co-jeśli &rdquo;, a jednocześnie jest zintegrowany z TRIP MAP i TRIP ASYSTENT (użyteczność operacyjna). Dodatkowo, w rozwiązaniu przewidziano jawne raportowanie niepewności prognoz, co podnosi wiarygodność i bezpieczeństwo zastosowań decyzyjnych.<br/>
+                                            <br/>
+                                            <br/>
+                                            Opłacalność i wpływ ekonomiczny:<br/>
+                                            Turystyka ma istotną wagę makroekonomiczną (ok. 4% PKB Polski; 144,5 mld PLN w 2023 r. wg przyjętej w projekcie estymacji).<br/>
+                                            Rezultat TRIP podnosi opłacalność działań publicznych i prywatnych poprzez:<br/>
+                                            &bull;lepsze targetowanie i rozliczalność wydatków promocyjnych (MSiT/JST) &ndash;nawet 5 &ndash;10% poprawy efektywności oznacza dziesiątki mln PLN rocznie lepiej alokowanych środków, przy jednoczesnym wzroście jakości zarządzania ruchem.<br/>
+                                            &bull;wzrost rentowności branży dzięki prognozom i wskaźnikom (planowanie zasobów, zaopatrzenia, cen, kampanii) &ndash;efekt 2 &ndash;3% wzrostu przychodów u użytkowników narzędzi klasy TRIP przekłada się na istotny skumulowany wpływ sektorowy.<br/>
+                                            &bull;możliwość monetyzacji poprzez produkty i usługi &bdquo;na TRIP API &rdquo;(licencje/SaaS dla JST/DMO &ndash;np. &bdquo;TRIP Local &rdquo;, rozwiązania branżowe, usługi analityczne i szkoleniowe). Konserwatywny scenariusz wdrożeniowy zakłada m.in. 20 &ndash;30 JST/DMO oraz 150 &ndash;250 klientów biznesowych, z przychodami rzędu kilku mln PLN rocznie (licencje i utrzymanie) przy marży typowej dla SaaS.  <br/>
+                                            <br/>
+                                            W ujęciu makro, nawet niewielkie przesunięcie efektywności sektora (np. 0,5 &ndash;1,0% wzrost wartości dodanej generowanej przez turystykę dzięki lepszemu rozłożeniu ruchu, stabilizacji popytu i ograniczeniu strat w okresach przeciążeń) odpowiada rzędom 0,7 &ndash;1,4 mld PLN rocznie (licząc od 144,5 mld PLN).<br/>
+                                            <br/>
+                                            <br/>
+                                            User stories:<br/>
+                                            (1) Persona: Obywatel (turysta / mieszkaniec)<br/>
+                                            &bull;Jako Obywatel chcę zobaczyć na mapie, gdzie jest tłoczno i jaka jest jakość pobytu &bdquo;dziś / historia / prognoza &rdquo;, żebym wybrał lepsze miejsce i godzinę (Faza III; Zadania: 11, 15; Cechy: 2, 9)<br/>
+                                            &bull;Jako Obywatel chcę dostać prostą rekomendację &bdquo;kiedy i dokąd jechać &rdquo;z alternatywami, żebym uniknął tłoku (Faza II; Zadania: 8, 10; Cechy: 3, 7)<br/>
+                                            &bull;Jako Obywatel chcę zadać pytanie w języku naturalnym (np. &bdquo;gdzie będzie tłoczno w weekend?&rdquo;) i dostać krótką odpowiedź, żebym szybko podjął decyzję (Faza II; Zadania: 7, 9; Cechy: 4)<br/>
+                                            &bull;Jako Obywatel chcę dostać alert o przeciążeniu/ryzyku (tłok, zdarzenia) wraz z sugestią działania, żebym czuł się bezpiecznie i nie tracił czasu (Faza III; Zadania: 14, 15; Cechy: 7, 9)<br/>
+                                            &bull;Jako Obywatel chcę mieć katalog obiektów (atrakcje/restauracje/hotele) z ocenami i rankingami, żebym mógł coś sensownie wybrać na miejscu (Faza III; Zadania: 15; Cechy: 9)<br/>
+                                            &bull;Jako Obywatel chcę widzieć informację o niepewności prognoz, żebym rozumiał, na ile wynik jest pewny (Faza II; Zadania: 10; Cechy: 3)<br/>
+                                            &bull;Jako Obywatel chcę mieć pewność, że moje sygnały z aplikacji są przetwarzane wyłącznie zagregowanie i bez identyfikacji, żebym ufał systemowi (Faza III; Zadania: 14; Cechy: 9, 11)<br/>
+                                            <br/>
+                                            (2) Persona: Przedsiębiorca (hotel, restauracja, atrakcja)<br/>
+                                            &bull;Jako Przedsiębiorca chcę widzieć trendy popytu i sezonowość dla mojego obszaru, żebym planował personel, ofertę i marketing (Faza III; Zadania: 12, 15; Cechy: 3, 6, 9)<br/>
+                                            &bull;Jako Przedsiębiorca chcę porównać mój obszar do innych (benchmark), żebym ocenił, czy &bdquo;u mnie jest dobrze czy słabo &rdquo;(Faza III; Zadania: 11, 15; Cechy: 6, 10)<br/>
+                                            &bull;Jako Przedsiębiorca chcę mieć prognozę i scenariusze &bdquo;co-jeśli &rdquo;(np. event, pogoda, długi weekend), żebym podjął decyzję o budżecie i zakupach (Faza II; Zadania: 8; Cechy: 3)<br/>
+                                            &bull;Jako Przedsiębiorca chcę dostawać alerty o nagłych skokach/spadkach ruchu, żebym szybko dostosował operacje (Faza III; Zadania: 14, 15; Cechy: 7)<br/>
+                                            &bull;Jako Przedsiębiorca chcę pobierać proste raporty/eksporty dla mojej okolicy, żebym mógł je wykorzystać w działaniach biznesowych (Faza III; Zadania: 15; Cechy: 1, 6)<br/>
+                                            &bull;Jako Przedsiębiorca chcę korzystać z TRIP API, żebym integrował dane z własnymi narzędziami (Faza III; Zadania: 14; Cechy: 5)<br/>
+                                            &bull;Jako Przedsiębiorca chcę rozumieć ograniczenia danych (np. braki/opóźnienia), żebym nie podejmował decyzji na &bdquo;zepsutych &rdquo;wynikach (Faza III; Zadania: 13, 14; Cechy: 8, 11)<br/>
+                                            <br/>
+                                            (3) Persona: Decydent / analityk publiczny (MSiT, administracja centralna, JST)<br/>
+                                            &bull;Jako Decydent chcę korzystać z jednolitego &bdquo;źródła prawdy &rdquo;, które integruje wiele strumieni danych w spójnym modelu, abym podejmował decyzje na podstawie porównywalnych i ustandaryzowanych informacji (Faza I; Zadania: 3, 4, 6; Cechy: 1, 10)<br/>
+                                            &bull;Jako Decydent chcę mieć dostęp do standardowych wskaźników i indeksów liczonych jednolicie w skali kraju, abym mógł rzetelnie porównywać regiony i monitorować trendy (Faza III; Zadania: 11, 14; Cechy: 6, 10)<br/>
+                                            &bull;Jako Decydent chcę uruchamiać prognozy oraz scenariusze &bdquo;co-jeśli &rdquo;dla wybranych regionów i okresów, abym mógł planować interwencje i polityki publiczne w oparciu o dane (Faza II; Zadania: 8; Cechy: 3)<br/>
+                                            &bull;Jako Decydent chcę otrzymywać alerty o przeciążeniach i ryzykach wraz z rekomendacją działań, abym szybciej reagował i minimalizował negatywne skutki zjawisk (Faza III; Zadania: 14; Cechy: 7)<br/>
+                                            &bull;Jako Decydent chcę mieć dostęp do mapy ciepła ruchu i jakości pobytu z warstwami analitycznymi, abym mógł szybko diagnozować sytuację bieżącą oraz obserwować zmiany w czasie (Faza III; Zadania: 11, 15; Cechy: 2)<br/>
+                                            &bull;Jako Decydent chcę widzieć informację o niepewności predykcji, abym mógł ocenić ryzyko błędu i właściwie kalibrować decyzje publiczne (Faza II; Zadania: 10; Cechy: 3)<br/>
+                                            &bull;Jako Decydent chcę udostępniać dane przez TRIP API w sposób kontrolowany, abym umożliwiał rozwój ekosystemu usług bez ryzyka uzależnienia od jednego dostawcy (Faza III; Zadania: 14; Cechy: 5)<br/>
+                                            &bull;Jako Decydent chcę mieć mechanizmy kontroli dostępu (role, zakresy, audyt), abym bezpiecznie udostępniał dane i funkcje systemu uprawnionym podmiotom (Faza III; Zadania: 14; Cechy: 9, 11)<br/>
+                                            <br/>
+                                            (4) Persona: Zamawiający (zespół realizujący TRIP oraz odbiorca wdrożenia po stronie MSiT)<br/>
+                                            &bull;Jako Zamawiający chcę zarządzać dostępami do systemu (role, obszary, zakres danych), abym zapewnił bezpieczne udostępnianie funkcji i danych właściwym osobom oraz spełnił wymagania nadzoru i kontroli (Faza III; Zadania: 14; Cechy: 9, 11)<br/>
+                                            &bull;Jako Zamawiający chcę mieć jednolitą metodykę liczenia wskaźników i raportów wraz z historią zmian, abym utrzymał porównywalność wyników w czasie i mógł jednoznacznie uzasadniać prezentowane wartości (Faza I; Zadania: 3, 4, 6; Cechy: 10)<br/>
+                                            &bull;Jako Zamawiający chcę dysponować kompletem instrukcji dla użytkowników i administratorów (pierwsze kroki, scenariusze, FAQ, procedury obsługi zgłoszeń), abym zapewnił efektywne korzystanie z systemu bez konieczności posiadania wiedzy technicznej (Faza III; Zadania: 15; Cechy: 1, 9)<br/>
+                                            &bull;Jako Zamawiający chcę mieć dostęp do panelu monitorującego stan systemu (status źródeł, aktualność danych, błędy integracji, obciążenie, dostępność usług), abym szybko identyfikował problemy i priorytetyzował działania naprawcze (Faza III; Zadania: 13, 14; Cechy: 7, 11)<br/>
+                                            &bull;Jako Zamawiający chcę posiadać wdrożone procedury ciągłości działania (kopie zapasowe, odtwarzanie, obsługa incydentów), abym minimalizował przestoje i zapewnił stabilność świadczenia e-usługi (Faza III; Zadania: 14; Cechy: 11)<br/>
+                                            &bull;Jako Zamawiający chcę, aby dane tekstowe wykorzystywane przez asystenta były automatycznie oczyszczane z informacji wrażliwych oraz możliwe do audytu, abym spełnił wymagania prywatności i zapewnił bezpieczeństwo przetwarzania (Faza III; Zadania: 14; Cechy: 11)<br/>
+                                            &bull;Jako Zamawiający chcę utrzymywać ciągłą kontrolę jakości prognoz i modeli (monitoring, ostrzeżenia, mechanizmy reakcji na spadek jakości), abym unikał błędów wpływających na wiarygodność systemu (Faza III; Zadania: 13; Cechy: 11)<br/>
+                                            <br/>
+                                            <br/>W celu prezentacji wstępnie zakwalifikowanych przez wnioskodawcę źródeł danych, załączamy szczegółową listę tych źródeł. Więcej informacji można znaleźć na stronie www.trip.info.pl/dane.
+                                        </div>
+                                    </div>
+                                    <div class="multiuploader " data-limit="0" data-usuwanie="0">
+                                        <div class="" id="dropzone_upload-69938a54ec406">
+                                            Załącznik w formacie pdf (jeśli dotyczy)<br>
+                                            <ul id="upload-69938a54ec406-files" class="multiuploader-files dd-list">
+                                                <li id="plik-202767" class="multiuploader-file dd-item dd2-item">
+                                                    <div class="dd2-content">
+                                                        <a href="/plik.php?t=d&p=202767&e=dH5d8dAr1KVSJxFcnxmExjPiVewM-hUtvsbR92C6fAY" target="_blank">Zalacznik nr 2 - rezultat-projektu</a>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Oczekiwany rezultat fazy I</label>
+                                        <div class="well well-sm well-wn ">
+                                            W wyniku realizacji fazy I zostanie opracowany i przekazany kompletny pakiet dokumentacji projektowej oraz artefaktów technicznych, stanowiący formalną i merytoryczną podstawę do budowy prototypu (PoC) w fazie II oraz wdrożenia rozwiązania w fazie III. Pakiet ten w sposób jednoznaczny definiuje: (a) zakres i zasady zasilania TRIP danymi, (b) docelową architekturę systemu i jego modułów, (c) standard przygotowania danych do analiz i modeli, (d) wymagania bezpieczeństwa i ochrony prywatności oraz (e) plan przejścia do PoC i wdrożenia. Zgodnie z logiką wytycznych fazy I, etap ten nie kończy się uruchomieniem produktu produkcyjnego &ndash;kończy się dostarczeniem weryfikowalnych rezultatów, które eliminują kluczowe niejednoznaczności projektowe i umożliwiają rozpoczęcie implementacji w trybie kontrolowanym.<br/>
+                                            <br/>
+                                            Lista wyników do przekazania po fazie I (pliki/artefakty &ndash;bezpośrednie rezultaty fazy):<br/>
+                                            (1) Rejestr źródeł danych TRIP (.xlsx/.csv).<br/>
+                                            (2) Dokument &bdquo;Kwalifikacja i ocena jakości danych kluczowych &rdquo;(.pdf/.docx).<br/>
+                                            (3) Specyfikacja architektury TRIP APP i komponentów systemu (.pdf + diagramy .png/.svg).<br/>
+                                            (4) Specyfikacja modelu danych i standardów wymiany (.pdf + schematy .json/.yaml).<br/>
+                                            (5) Specyfikacja &bdquo;Przestrzeń cech i standard wejścia dla modeli &rdquo;(.pdf/.docx).<br/>
+                                            (6) Repozytorium kodu prototypowego pipeline &rsquo;u przygotowania danych (repo + instrukcja .md).<br/>
+                                            (7) Specyfikacja architektury multimodalnej bazy wektorowej (.pdf + schematy indeksów).<br/>
+                                            (8) Projekt systemu obserwowalności jakości danych i modeli (.pdf/.docx).<br/>
+                                            (9) Dokument &bdquo;Cykl życia modeli i kontrakty danych w środowisku wieloźródłowym &rdquo;(.pdf/.docx).<br/>
+                                            (10) Specyfikacja bezpieczeństwa i prywatności TRIP (.pdf/.docx).<br/>
+                                            (11) Plan realizacji PoC i przejścia do faz II &ndash;III (.pdf/.docx).<br/>
+                                            <br/>W załączniku przedstawiono infografikę prezentującą logiczne powiązania: zadania &rarr;cechy rozwiązania &rarr;artefakty, wraz z przepływem zależności pomiędzy rezultatami fazy I. 
+                                        </div>
+                                    </div>
+                                    <div class="multiuploader " data-limit="0" data-usuwanie="0">
+                                        <div class="" id="dropzone_upload-69938a54ec585">
+                                            Załącznik w formacie pdf (jeśli dotyczy)<br>
+                                            <ul id="upload-69938a54ec585-files" class="multiuploader-files dd-list">
+                                                <li id="plik-202773" class="multiuploader-file dd-item dd2-item">
+                                                    <div class="dd2-content">
+                                                        <a href="/plik.php?t=d&p=202773&e=9rBfh3A5_zAQSWBoCcdxE75X0Ooo9LmY8DVRGQJrFWg" target="_blank">Zalacznik nr 3 - rezultat-faza-I</a>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Oczekiwany rezultat fazy II</label>
+                                        <div class="well well-sm well-wn ">
+                                            W wyniku realizacji fazy II powstanie działający prototyp (PoC) kluczowych elementów systemu TRIP, potwierdzający wykonalność rozwiązań o najwyższym ryzyku technicznym i integracyjnym oraz przygotowujący bezpośrednio wdrożenie wersji eksploatacyjnej w fazie III. Faza II kończy się weryfikowalnym demonstratorem obejmującym: (a) uruchamialne, odtwarzalne środowisko PoC ze śladem uruchomień, (b) PoC modułu prognozowania TRIP FORECAST wraz z porównaniem podejść jednoźródłowych i wieloźródłowych, (c) zaimplementowaną i zoptymalizowaną warstwę wyszukiwania (baza wektorowa) dla TRIP ASYSTENT, (d) działające integracje TRIP API z kontraktami danych i walidacją wejść oraz (e) moduł kwantyfikacji niepewności prognoz, zwiększający wiarygodność wyników w zastosowaniach decyzyjnych. <br/>
+                                            <br/>
+                                            Lista wyników do przekazania po fazie II (pliki/artefakty &ndash;bezpośrednie rezultaty fazy):<br/>
+                                            (1) Repozytorium PoC TRIP (repo + instrukcja .md + konfiguracje środowiska, np. .yaml/.env + run log).<br/>
+                                            (2) Implementacja wstępnej bazy wektorowej dla TRIP ASYSTENT (kod w repo + opis architektury .pdf/.docx).<br/>
+                                            (3) Zestaw endpointów PoC TRIP API + kontrakty danych + walidacja wejść (OpenAPI .yaml/.json + kod + testy).<br/>
+                                            (4) PoC TRIP FORECAST: modele (DL) + skrypty treningu i inferencji (repo + instrukcje .md).<br/>
+                                            (5) Raport porównawczy jakości prognoz i &bdquo;dowód wartości fuzji danych &rdquo;(.pdf/.docx).<br/>
+                                            (6) Benchmark domenowy TRIP dla bazy wektorowej + raport ewaluacji jakości retrievalu (zestaw zapytań/zbiór testowy + .pdf/.docx).<br/>
+                                            (7) Raport optymalizacji indeksu wektorowego i efektywności zasobowej (.pdf/.docx).<br/>
+                                            (8) Moduł kwantyfikacji niepewności predykcji + raport kalibracji (repo + .pdf/.docx).<br/>
+                                            (9) Raport podsumowujący wyniki PoC i gotowość do fazy III (.pdf/.docx).<br/>
+                                            <br/>W załączniku przedstawiono infografikę prezentującą zależności między artefaktami fazy II (środowisko PoC &rarr;integracje i modele &rarr;wyniki ewaluacji &rarr;decyzje wdrożeniowe), wraz z mapowaniem na cechy rozwiązania. 
+                                        </div>
+                                    </div>
+                                    <div class="multiuploader " data-limit="0" data-usuwanie="0">
+                                        <div class="" id="dropzone_upload-69938a54ec69c">
+                                            Załącznik w formacie pdf (jeśli dotyczy)<br>
+                                            <ul id="upload-69938a54ec69c-files" class="multiuploader-files dd-list">
+                                                <li id="plik-202775" class="multiuploader-file dd-item dd2-item">
+                                                    <div class="dd2-content">
+                                                        <a href="/plik.php?t=d&p=202775&e=9yvK4c7pwrDlmnF4SLftSgNW5nhvygHzRsUu5QYSSVk" target="_blank">Zalacznik nr 4 - rezultat-faza-II</a>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Oczekiwany rezultat fazy III</label>
+                                        <div class="well well-sm well-wn ">
+                                            W wyniku realizacji fazy III powstanie gotowy do eksploatacji system TRIP w wersji wdrożeniowej: uruchomione środowisko produkcyjne oraz komplet modułów: TRIP APP, TRIP MAP, TRIP FORECAST, TRIP INDEX, TRIP ASYSTENT, TRIP API i TRIP ALERTS. Równolegle zostanie wdrożona aplikacja TRIP Mobile jako e-usługa dla obywateli i branży oraz źródło zagregowanych sygnałów aktywności, pozyskiwanych w reżimie prywatności. Faza III kończy się uruchomieniem produkcyjnym (po testach końcowych) oraz przekazaniem dokumentacji, procedur utrzymania i przygotowaniem użytkowników do pracy operacyjnej.<br/>
+                                            <br/>
+                                            Lista wyników do przekazania po fazie III (pliki/artefakty &ndash;bezpośrednie rezultaty fazy):<br/>
+                                            (1) Wdrożona TRIP APP (web) &ndash;wersja produkcyjna + pakiet releasowy (release + opis wdrożenia .pdf/.docx).<br/>
+                                            (2) TRIP MAP &ndash;moduł produkcyjny w TRIP APP + opis warstw/mapy (.pdf/.docx).<br/>
+                                            (3) TRIP FORECAST &ndash;modele + pipeline inferencji + opis eksploatacji (.pdf/.docx).<br/>
+                                            (4) TRIP INDEX &ndash;katalog wskaźników, definicje i implementacja w raportach (.pdf/.docx + konfiguracje).<br/>
+                                            (5) TRIP API &ndash;wersja produkcyjna (OpenAPI .yaml/.json + endpointy + testy + instrukcja integracji).<br/>
+                                            (6) TRIP ALERTS &ndash;konfiguracje alertów + logika zdarzeń + instrukcja operacyjna (.pdf/.docx).<br/>
+                                            (7) TRIP ASYSTENT &ndash;komponent w TRIP APP + konfiguracje bazy wektorowej + polityki bezpieczeństwa.<br/>
+                                            (8) TRIP Mobile (Android/iOS) &ndash;wersja wdrożeniowa + pakiet releasowy (release + opis funkcji .pdf/.docx).<br/>
+                                            (9) Środowiska testowe i produkcyjne + infrastruktura utrzymaniowa (IaC/konfiguracje + runbook .pdf/.docx).<br/>
+                                            (10) Dokumentacja powdrożeniowa (.pdf/.docx).<br/>
+                                            (11) Pakiet materiałów szkoleniowych i instruktażowych (.pptx/.pdf + instrukcje + protokół).<br/>
+                                            <br/>W załączniku przedstawiono infografikę obrazującą spójny łańcuch realizacji: artefakty faz I &ndash;II &rarr;finalne komponenty wdrożeniowe fazy III &rarr;gotowość eksploatacyjna (środowisko, bezpieczeństwo, dokumentacja i szkolenia). 
+                                        </div>
+                                    </div>
+                                    <div class="multiuploader " data-limit="0" data-usuwanie="0">
+                                        <div class="" id="dropzone_upload-69938a54ec7ca">
+                                            Załącznik w formacie pdf (jeśli dotyczy)<br>
+                                            <ul id="upload-69938a54ec7ca-files" class="multiuploader-files dd-list">
+                                                <li id="plik-202777" class="multiuploader-file dd-item dd2-item">
+                                                    <div class="dd2-content">
+                                                        <a href="/plik.php?t=d&p=202777&e=xyEi4b8TAl9qFtQAG_ErLC0em1asM8BQ2jhZLDRMq4M" target="_blank">Zalacznik nr 5 - rezultat-faza-III</a>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="form-title">Opis innowacyjności rezultatu projektu
+            </div>
+                                    <div class="form-group">
+                                        <label>Opis innowacyjności rezultatu projektu</label>
+                                        <div class="well well-sm well-wn ">
+                                            Rezultatem projektu będzie ogólnopolski system TRIP &ndash;Turystyczny Radar Informacji i Prognoz &ndash;krajowa platforma danych, analityki i sztucznej inteligencji służąca do monitorowania, prognozowania i zarządzania ruchem turystycznym w Polsce. W literaturze oraz raportach międzynarodowych, takich jak raport OECD &bdquo;Using Alternative Data Sources and Tools to Measure and Monitor Tourism &rdquo;(2025), seria &bdquo;OECD Tourism Trends and Policies &rdquo;(2020, 2024) oraz wspólny raport UNWTO i Asian Development Bank &bdquo;Big Data for Better Tourism Policy, Management and Sustainable Recovery from COVID-19 &rdquo;(2021), podkreśla się, że wykorzystanie danych masowych (w szczególności danych GSM, transakcyjnych, rezerwacyjnych i sygnałów cyfrowych) oraz AI staje się kluczowym narzędziem kształtowania polityki turystycznej i zarządzania destynacjami, jednak wdrożenia są fragmentaryczne, często pilotażowe i oparte na pojedynczych źródłach danych. ￼ TRIP odpowiada na te ograniczenia, tworząc jednolity, państwowy system obejmujący wiele klas danych, zaawansowane modele prognostyczne, warstwę wskaźników oraz konwersacyjnego asystenta danych, rozwijany w reżimie bezpieczeństwa zgodnym z ISO/IEC 27001, ISO/IEC 42001:2023 oraz wymogami AI Act (propozycja Komisji Europejskiej z 2021 r., wejście w życie 2024 r.). ￼<br/>
+                                            <br/>
+                                            Dostępne obecnie na rynku rozwiązania typu &bdquo;destination intelligence &rdquo;(np. platformy Mabrian &ndash;&bdquo;Data Intelligence for Travel &amp;Tourism &rdquo;(materiały 2023 &ndash;2024), Data Appeal, Mastercard Tourism Insights &ndash;&bdquo;Big Data for Tourism Intelligence &rdquo;(ok. 2020)) dostarczają wartościowych usług analitycznych, jednak działają przede wszystkim jako komercyjne platformy SaaS, oparte na wybranych typach danych (transakcje kartowe, OTA, opinie online) i zorientowane na poziom pojedynczej destynacji lub kraju, a nie na ogólnokrajowy, publiczny system danych. ￼ Dane źródłowe są przetwarzane w infrastrukturze dostawcy, a metodyka i modele pozostają własnością komercyjną. Tymczasem raporty OECD &ndash;w szczególności &bdquo;Using Alternative Data Sources and Tools to Measure and Monitor Tourism &rdquo;(OECD Tourism Papers, No. 2025/11), studia przypadków dotyczące Turcji, Włoch i Arabii Saudyjskiej (2024 &ndash;2025) &ndash;oraz raport UNWTO/ADB (2021) pokazują, że dla administracji publicznej kluczowe stają się: kontrola nad całością cyklu danych, zgodność z reżimami prawnymi (RODO, AI Act) i możliwość łączenia wielu źródeł w jednym modelu krajowym. ￼<br/>
+                                            <br/>
+                                            Proponowany rezultat projektu &ndash;system TRIP &ndash;znacząco przekracza te ograniczenia. Rdzeniem rozwiązania jest TRIP APP, czyli centralna aplikacja statystyczno-analityczna, która integruje kilka warstw funkcjonalnych: (1) ogólnokrajowy, wieloźródłowy model danych o ruchu turystycznym, (2) moduł analityczno-raportowy z panelami dla MSiT, JST i partnerów, (3) moduł prognostyczno-scenariuszowy TRIP FORECAST, (4) moduł mapowy TRIP MAP, prezentujący krajową &bdquo;mapę ciepła &rdquo;ruchu, (5) moduł wskaźników i indeksów TRIP INDEX, (6) moduł konwersacyjny TRIP ASYSTENT oparty na lokalnie uruchomionym LLM, oraz (7) moduł integracyjny TRIP API, umożliwiający budowę usług zewnętrznych na danych TRIP. Tak skonstruowana architektura nie ma obecnie odpowiednika w Polsce, a w literaturze międzynarodowej pojawia się raczej jako postulat &bdquo;smart data hubu turystycznego &rdquo;(m.in. UNWTO &bdquo;Tourism: From Crisis to Transformation &rdquo;, 2021; World Economic Forum &bdquo;Travel &amp;Tourism Development Index 2021 &rdquo;) niż zrealizowany system krajowy. ￼<br/>
+                                            <br/>
+                                            Pierwszą warstwą innowacji jest ogólnokrajowy, wieloźródłowy model danych. W jednym spójnym modelu TRIP łączy co najmniej 12 &ndash;15 klas źródeł (zagregowane dane lokalizacyjne z sieci GSM, dane OTA i PMS, rejestry publiczne i dane GUS, dane JST, dane transportowe &ndash;kolej, transport regionalny, lotniczy, wybrane dane drogowe &ndash;dane pogodowe i sezonowe, wskaźniki makroekonomiczne, dane transakcyjne, sygnały z wyszukiwarek i mediów społecznościowych, a docelowo również wybrane dane z systemów IoT i lokalnych pomiarów ruchu). Badania nad wykorzystaniem danych GSM i innych źródeł masowych w turystyce &ndash;opisane m.in. w OECD Tourism Papers &bdquo;Using Alternative Data Sources and Tools to Measure and Monitor Tourism &rdquo;(2025) oraz w raporcie UNWTO/ADB &bdquo;Big Data for Better Tourism Policy, Management and Sustainable Recovery from COVID-19 &rdquo;(2021) &ndash;pokazują, że każde z tych źródeł pojedynczo wnosi istotną, ale częściową informację; dopiero ich łączenie umożliwia pełniejszy opis zachowań podróżnych i lepsze modele predykcyjne. ￼ W TRIP dane te są odwzorowane na wspólnej siatce przestrzenno-czasowej (min. poziom gminy z możliwością zagęszczenia do kilku km &sup2;dla obszarów o wysokim natężeniu ruchu; rozdzielczość czasowa &ndash;od godzinnej dla strumieni do dobowej/tygodniowej dla danych agregowanych), co umożliwia szczegółowe analizy zarówno na poziomie kraju, jak i poszczególnych destynacji.<br/>
+                                            <br/>
+                                            Drugi wymiar innowacji stanowią zaawansowane modele prognoz i scenariuszy TRIP FORECAST. W literaturze i praktyce &ndash;m.in. w materiałach Mastercard &bdquo;Tourism Insights &ndash;Big Data for Tourism Intelligence &rdquo;(ok. 2020) oraz w raportach UNWTO/ADB (2021) i OECD/ITF dotyczących modelowania popytu podróżnego (2021) &ndash;opisuje się przewagę metod uczenia maszynowego nad prostymi modelami trendu i sezonowości, ale najczęściej dotyczą one pojedynczych danych (np. transakcyjnych) i poziomu makro. ￼ TRIP przewiduje rozwój modeli hybrydowych dla szeregów czasowych z wykorzystaniem danych wieloźródłowych, które będą prognozować natężenie ruchu z horyzontem krótkoterminowym (np. 7 &ndash;14 dni) oraz sezonowym (np. kwartał, sezon wysoki) na poziomie gmin/powiatów oraz destynacji. Dodatkowo system pozwoli generować symulacje scenariuszy &bdquo;co-jeśli &rdquo;&ndash;np. wpływ nowego połączenia kolejowego, zmiany skali kampanii promocyjnej lub terminu dużego wydarzenia na spodziewany ruch i wskaźniki jakości pobytu. Na podstawie wyników pilotaży oraz odwołań do badań nad integracją wielu źródeł danych przewiduje się, że zastosowanie wieloźródłowych modeli w TRIP pozwoli zmniejszyć błąd prognoz (MAPE) o ok. 10 &ndash;20 p.p. względem modeli opartych na pojedynczym typie danych (np. samym GSM lub tylko danych noclegowych), co zostanie zweryfikowane w ramach zadań B+R.<br/>
+                                            <br/>
+                                            Kolejnym elementem odróżniającym TRIP od istniejących rozwiązań jest TRIP INDEX &ndash;system standaryzowanych wskaźników i indeksów na poziomie krajowym. OECD w &bdquo;Tourism Trends and Policies 2024 &rdquo;oraz wcześniejszych edycjach (2018, 2020) wskazuje, że brak ujednoliconych wskaźników utrudnia porównywanie regionów oraz projektowanie polityk opartych na dowodach. ￼ TRIP wprowadza zdefiniowane i spójnie liczone wskaźniki, m.in. natężenia ruchu (z podziałem na segmenty), sezonowości, długości pobytu, indeksu &bdquo;jakości pobytu &rdquo;(łączącego natężenie, opinie, przeciążenie i inne czynniki), a także wskaźników przeciążenia destynacji. Wszystkie wskaźniki będą liczone według jednej metodologii dla kraju, 16 województw, wszystkich powiatów, gmin oraz wybranych destynacji, co tworzy wspólny język danych dla MSiT, JST, organizacji branżowych i naukowców.<br/>
+                                            <br/>
+                                            Z punktu widzenia dostępności i praktycznego wykorzystania danych szczególnie istotny jest TRIP ASYSTENT &ndash;konwersacyjny asystent danych. Raporty OECD (&bdquo;Tourism Trends and Policies 2024 &rdquo;) oraz analizy European Travel Commission i jej partnerów badawczych (m.in. Data Appeal, Mabrian &ndash;porozumienie z ETC z 2025 r.) podkreślają, że jednym z głównych wyzwań dla administracji i NTO jest brak wystarczających kompetencji analitycznych oraz &bdquo;data literacy &rdquo;w zespołach, mimo rosnącej podaży danych. ￼ TRIP ASYSTENT rozwiązuje ten problem, umożliwiając formułowanie zapytań w języku naturalnym (np. &bdquo;Jak zmienił się ruch w moim powiecie po kampanii X?&rdquo;) oraz otrzymywanie odpowiedzi i rekomendacji opartych na danych TRIP APP, TRIP FORECAST i TRIP INDEX. Kluczową innowacją jest tutaj fakt, że model LLM wykorzystywany przez TRIP ASYSTENT będzie uruchamiany lokalnie, w infrastrukturze spełniającej wymagania ISO/IEC 27001 i ISO/IEC 42001, bez wysyłania treści zapytań i danych źródłowych do zewnętrznych usług. Dzięki temu możliwe jest połączenie wygody obsługi znanej z nowoczesnych asystentów AI z pełną kontrolą nad bezpieczeństwem i lokalizacją danych.<br/>
+                                            <br/>
+                                            Przekłada się to na szereg rozwiązań: szyfrowanie danych w spoczynku i tranzycie, segmentację sieci i środowisk (prod/test/dev), ścisły model uprawnień, wymóg anonimizacji/pseudonimizacji wszędzie tam, gdzie przetwarzane są dane osobowe, a także rozszerzone logowanie i audyt wykorzystania danych oraz decyzji modeli AI. W kontekście danych tak wrażliwych, jak zagregowane dane lokalizacyjne, dane transakcyjne czy dane z systemów rezerwacji, taki poziom bezpieczeństwa i zgodności nie jest &bdquo;dodatkiem &rdquo;, lecz warunkiem koniecznym, aby w ogóle móc je pozyskać od operatorów i partnerów. Case studies wykorzystania danych GSM w statystyce turystycznej &ndash;m.in. w inicjatywach Eurostatu oraz krajowych studiach OECD (Turcja, Włochy, Arabia Saudyjska, 2024 &ndash;2025) &ndash;podkreślają, że wyzwania prawne i organizacyjne często okazują się większą barierą niż bariery techniczne. ￼ TRIP adresuje te wyzwania w sposób systemowy, łącząc architekturę techniczną z formalnym systemem zarządzania bezpieczeństwem i AI.<br/>
+                                            <br/>
+                                            Dodatkową, rzadko spotykaną cechą jest wbudowany mechanizm optymalizacji kosztów pozyskiwania danych. W literaturze wskazuje się, że koszty długofalowego zakupu danych komercyjnych (GSM, płatności, OTA) mogą stanowić istotną barierę skalowania takich systemów. ￼ W TRIP przewidziano etapowe treningi modeli, a następnie analizy czułości, które pozwolą zidentyfikować, które źródła są kluczowe dla jakości prognoz i wskaźników, a które mogą być próbkowane rzadziej lub o mniejszej rozdzielczości. Celem jest ograniczenie wolumenu najdroższych danych o 30 &ndash;50%, przy dopuszczalnym, monitorowanym wzroście błędu prognoz (np. o 5 &ndash;10 p.p.), co czyni całe przedsięwzięcie bardziej zrównoważonym ekonomicznie w długim horyzoncie, bez utraty kluczowej wartości poznawczej.<br/>
+                                            <br/>
+                                            Na tle istniejących systemów statystycznych oraz komercyjnych platform destination intelligence rezultat projektu w postaci systemu TRIP stanowi innowację produktową i procesową co najmniej w skali międzynarodowej. W odróżnieniu od rozwiązań dostępnych na rynku, TRIP łączy w jednym systemie: ogólnokrajowy, wieloźródłowy model danych, zaawansowane prognozy i scenariusze w wysokiej rozdzielczości, standaryzowany system wskaźników, konwersacyjny interfejs oparty na lokalnym LLM, otwarte API dla dalszych usług oraz formalnie zdefiniowany system bezpieczeństwa i governance AI zgodny z najnowszymi standardami ISO i regulacjami UE. W efekcie rezultat projektu nie tylko uzupełnia lukę w krajowym systemie informacji turystycznej, ale również może stać się wzorcowym rozwiązaniem dla innych państw UE, które &ndash;jak wskazują raporty OECD (2024 &ndash;2025) i analizy G7/WEF (Travel &amp;Tourism Development Index 2021) &ndash;stoją przed podobnym wyzwaniem integracji big data, AI i polityki turystycznej w spójną, bezpieczną architekturę. <br/>
+                                            <br/>
+                                            <br/>W załączniku przedstawiono szczegółowo rozpisane moduły proponowanego systemu przez wnioskodawcę. 
+                                        </div>
+                                    </div>
+                                    <div class="multiuploader " data-limit="0" data-usuwanie="0">
+                                        <div class="" id="dropzone_upload-69938a54ec8fa">
+                                            Załącznik w formacie pdf (jeśli dotyczy)<br>
+                                            <ul id="upload-69938a54ec8fa-files" class="multiuploader-files dd-list"></ul>
+                                        </div>
+                                    </div>
+                                    <div class="form-title">Nowe cechy i funkcjonalności rezultatów projektu
+            </div>
+                                    <div class="form-group" id="nowosc_en_e">
+                                        <div class="row">
+                                            <div class="col-md-4">
+                                                <label for="cecha">Cecha/funkcjonalność rezultatu projektu</label>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <label for="korzysc">Korzyść/przewaga </label>
+                                            </div>
+                                            <div class="col-md-3">
+                                                <label for="parametry">Parametry techniczne</label>
+                                            </div>
+                                        </div>
+                                        <div id="nowe_pl">
+                                            <div class="row" id="nowa_289147">
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="cecha_e">
+                                                        <div class="well well-sm well-wn">Cecha 1. Zintegrowana aplikacja statystyczno-analityczna dla turystyki &ndash;TRIP APP
+
+TRIP APP to centralna aplikacja systemu TRIP. Stanowi wspólną warstwę operacyjną i obejmuje:
+(1) Moduł danych i integracji &ndash;import, czyszczenie i ujednolicanie danych (GSM, rezerwacje/PMS, rejestry publiczne, transport, pogoda, finanse, social/search),
+(2) Moduł analityczno-raportowy &ndash;panele, raporty i eksporty,
+(3) Moduł prognoz i scenariuszy (TRIP FORECAST) &ndash;prognozy i analizy,
+(4) Moduł mapowy (TRIP MAP) &ndash;krajowa mapa ciepła ruchu i indeks jakości pobytu,
+(5) Moduł konwersacyjny (TRIP ASYSTENT) &ndash;dostęp do danych w języku naturalnym,
+(6) Moduł API (TRIP API) &ndash;standaryzowany dostęp do danych i prognoz,
+(7) Moduł wskaźników i indeksów (TRIP INDEX) &ndash;jednolite definicje i wyliczanie wskaźników,
+(8) Moduł alertów i ryzyka (TRIP ALERTS) &ndash;wykrywanie przeciążeń i rekomendacje działań.</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="korzysc_e">
+                                                        <div class="well well-sm well-wn">Korzyści:
+&bull;TRIP APP daje jedno &bdquo;źródło prawdy &rdquo;dla MSiT i JST &ndash;wszystkie kluczowe dane (GSM, rezerwacje, transport, pogoda, finanse, social/search) są dostępne w jednym narzędziu, z jednolitymi wskaźnikami.
+&bull;Umożliwia pełny ogląd sytuacji &ndash;w jednym miejscu są dane historyczne, prognozy (TRIP FORECAST), mapa ciepła (TRIP MAP), asystent konwersacyjny (TRIP ASYSTENT) oraz dostęp przez TRIP API. To przyspiesza analizę, skraca procesy decyzyjne i ogranicza ryzyko błędnych wniosków.
+&bull;TRIP APP pozwala JST i branży realnie korzystać z danych, bez konieczności budowania własnych, drogich hurtowni i zespołów analitycznych &ndash;nawet mniejsze gminy mogą pracować na tym samym standardzie co administracja centralna.
+
+Przewagi w odniesieniu do konkurencji:
+&bull;TRIP APP integruje wiele modułów na jednym silniku danych (mapa, prognozy, chat, API, alerty, wskaźniki), podczas gdy konkurencyjne rozwiązania zwykle dostarczają pojedynczy produkt (np. tylko mapę, tylko analitykę kartową).
+&bull;System jest zaprojektowany pod polski układ terytorialny i potrzeby JST/MŚP &ndash;obsługuje poziomy kraj/województwo/powiat/gmina/destynacja, a nie tylko dużych DMO czy metropolie.
+&bull;TRIP APP działa jako państwowa platforma, w której dane i metodologia pozostają pod kontrolą sektora publicznego, co ogranicza vendor lock-in i pozwala budować trwały ekosystem usług wokół TRIP API.
+
+Działania, dzięki którym osiągnięta zostanie wskazana cecha:
+&bull;Zaprojektowanie i wdrożenie architektury TRIP APP z wydzielonymi modułami: danych, analitycznym, mapowym, prognoz, asystenta, API, wskaźników i alertów.
+&bull;Zawarcie umów z dostawcami danych oraz implementacja procesów ETL/ELT i konektorów zasilających wspólny model danych TRIP.
+</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-3">
+                                                    <div class="form-group" id="parametry_e">
+                                                        <div class="well well-sm well-wn">Specyfikacja techniczna proponowanego rozwiązania:	
+(1) Liczba modułów funkcjonalnych TRIP APP: min. 8 (warstwa danych i integracji, moduł analityczno-raportowy, TRIP FORECAST, TRIP MAP, TRIP ASYSTENT, TRIP API, TRIP INDEX, TRIP ALERTS).
+
+(2) Źródła danych: min. 8 &ndash;10 klas (GSM, rezerwacje/PMS, rejestry publiczne, transport, pogoda, makroekonomia, płatności kartowe, social/search + ewentualne źródła specjalne), wpięte w jeden model danych.
+
+(3) Zakres terytorialny analiz: poziom kraju, 
+&bull;16 województw, wszystkie powiaty i gminy oraz zdefiniowane destynacje turystyczne; 
+&bull;docelowe pokrycie &ge;90% powierzchni kraju i &ge;95% kluczowych obszarów turystycznych.
+
+(4) Rozdzielczość czasowa: 
+&bull;dane strumieniowe aktualizowane co 1 godzinę, 
+&bull;dane agregowane co 1 dobę; raporty i wskaźniki dostępne w TRIP APP w trybie zbliżonym do rzeczywistego.
+
+(5) Skalowalność użytkowników: 
+&bull;docelowo kilka tysięcy kont instytucjonalnych (MSiT, JST, organizacje branżowe, partnerzy), z możliwością obsługi &ge;100 tys. użytkowników końcowych w kanałach mapowych/mobilnych.
+
+(6) Dostępność systemu: projektowane SLA dla warstwy aplikacyjnej na poziomie &ge;99,5% rocznie, z mechanizmami wysokiej dostępności i backupu.
+</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row" id="nowa_289149">
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="cecha_e">
+                                                        <div class="well well-sm well-wn">Cecha 2. Krajowa mapa ciepła ruchu i jakości pobytu &ndash;TRIP MAP
+
+TRIP MAP to moduł wizualizacyjny TRIP APP, prezentujący dane o ruchu turystycznym oraz jakości pobytu w formie interaktywnej mapy kraju. Łączy bieżące dane, historię i prognozy TRIP FORECAST, pokazując natężenie ruchu, strukturę pobytów i indeks jakości pobytu na poziomie kraju, województw, powiatów, gmin i wybranych destynacji. Użytkownik może w jednym miejscu zobaczyć, gdzie jest tłok, gdzie jest potencjał, a gdzie zbliża się przeciążenie infrastruktury. TRIP MAP stanowi główne &bdquo;okno na świat &rdquo;danych TRIP APP dla decydentów, JST, branży oraz &ndash;w uproszczonej formie &ndash;dla turystów.
+</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="korzysc_e">
+                                                        <div class="well well-sm well-wn">Korzyści:
+&bull;Umożliwia intuicyjny, przestrzenny ogląd sytuacji &ndash;MSiT, JST i branża widzą na mapie, gdzie rośnie ruch, gdzie spada, a gdzie zbliża się przeciążenie, bez konieczności analizy złożonych tabel.
+&bull;Wspiera decyzje operacyjne i strategiczne: pozwala szybciej identyfikować obszary wymagające wzmocnienia transportu, służb, infrastruktury lub promocji, a także miejsca, które warto odciążyć poprzez działania komunikacyjne.
+&bull;Dla mieszkańców i turystów (w wersji publicznej) stanowi narzędzie do planowania podróży &ndash;pomaga unikać najbardziej zatłoczonych lokalizacji i odkrywać alternatywne miejsca o wyższej jakości pobytu.
+
+Przewagi w odniesieniu do konkurencji:
+&bull;Łączy w jednym narzędziu ruch, jakość pobytu i prognozy &ndash;większość obecnych rozwiązań mapowych pokazuje jedynie historię lub pojedynczy wskaźnik (np. obłożenie noclegów).
+&bull;Jest bezpośrednio zasilana wieloźródłową bazą TRIP APP, co daje pełniejszy i bardziej wiarygodny obraz niż systemy oparte na jednym typie danych (np. tylko dane kartowe czy tylko najem krótkoterminowy).
+&bull;Została zaprojektowana pod polski podział terytorialny (województwo/powiat/gmina/destynacja) i praktyczne potrzeby JST, a nie jedynie duże miasta czy krajowe DMO.
+
+Działania, dzięki którym osiągnięta zostanie wskazana cecha:
+&bull;Opracowanie indeksu jakości pobytu (łączącego m.in. natężenie ruchu, pojemność infrastruktury, oceny, długość pobytów, sygnały o skargach) oraz logiki mapy ciepła.
+&bull;Implementacja warstwy mapowej w TRIP APP (web i aplikacja mobilna) oraz integracja z modułami danych i prognoz (TRIP FORECAST).
+</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-3">
+                                                    <div class="form-group" id="parametry_e">
+                                                        <div class="well well-sm well-wn">Specyfikacja techniczna proponowanego rozwiązania:
+(1)  Zakres terytorialny: 
+&bull;wizualizacja na poziomie kraju, 16 województw, wszystkich powiatów i gmin oraz wybranych destynacji; 
+&bull;docelowe pokrycie &ge;90% powierzchni kraju i &ge;95% głównych obszarów turystycznych.
+
+(2) Rozdzielczość przestrzenna: co najmniej poziom gminy, możliwość zagęszczenia do siatki kilku km &sup2;w obszarach o wysokim natężeniu ruchu (aglomeracje, pas nadmorski, główne kurorty).
+
+(3) Rozdzielczość czasowa: 
+&bull;dane strumieniowe (GSM, wybrane dane transportowe) &ndash;aktualizacja co 1 godzinę,
+&bull;dane agregowane (rezerwacje, płatności, część wskaźników publicznych) &ndash;aktualizacja co 1 dobę; mapa zawsze prezentuje stan &bdquo;z dnia &rdquo;z uwzględnieniem prognoz.
+
+(4) Indeks jakości pobytu: wartość w skali 0 &ndash;100, złożona z min. 6 &ndash;10 składowych (np. relacja turystów do pojemności infrastruktury, długość pobytu, oceny online, sezonowość, sygnały obciążenia). Indeks liczony min. raz w tygodniu dla wszystkich obszarów turystycznych.
+
+(5) Skalowalność i dostęp: TRIP MAP dostępna przez interfejs web TRIP APP, w aplikacji mobilnej oraz przez TRIP API (dane przestrzenne); projektowane SLA warstwy prezentacji &ge;99,5% rocznie.
+
+(6) Wpływ na jakość decyzji: dzięki połączeniu danych przestrzennych, indeksów i prognoz zakłada się istotne skrócenie czasu identyfikacji obszarów problemowych (z tygodni do godzin) oraz poprawę trafności decyzji inwestycyjnych i operacyjnych, co będzie weryfikowane w trakcie pilotaży i analiz porównawczych.
+</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row" id="nowa_289151">
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="cecha_e">
+                                                        <div class="well well-sm well-wn">Cecha 3. Moduł prognoz i symulacji &bdquo;co-jeśli &rdquo;&ndash;TRIP FORECAST
+
+TRIP FORECAST to moduł TRIP APP odpowiedzialny za prognozowanie natężenia ruchu turystycznego oraz analizy symulacyjne - scenariuszowe &bdquo;co-jeśli &rdquo;. Wykorzystuje modele AI/ML uczone na wieloźródłowych danych z TRIP APP (GSM, rezerwacje, transport, pogoda, finanse itp.). Umożliwia nie tylko prognozy na 7/14/30 dni i sezon, ale także symulacje skutków działań: kampanii promocyjnych, nowych połączeń transportowych, zmiany terminu wydarzeń czy wprowadzenia nowych produktów turystycznych. Wyniki są prezentowane w TRIP APP, TRIP MAP, TRIP ASYSTENT oraz udostępniane przez TRIP API, stając się kluczowym narzędziem planowania polityki turystycznej.
+</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="korzysc_e">
+                                                        <div class="well well-sm well-wn">Korzyści:
+&bull;Umożliwia planowanie z wyprzedzeniem &ndash;MSiT i JST mogą przygotowywać się na szczyty i spadki ruchu, optymalizując działania (transport, służby, infrastruktura, kampanie).
+&bull;Pozwala testować decyzje przed wydaniem środków &ndash;np. sprawdzić, jak zmieni się ruch przy zwiększeniu budżetu kampanii, uruchomieniu połączenia kolejowego czy przesunięciu dużego wydarzenia o tydzień.
+&bull;Wspiera branżę w planowaniu zasobów (personel, zaopatrzenie, ceny), ograniczając ryzyko przeinwestowania lub niewystarczającego przygotowania do sezonu.
+
+Przewagi w odniesieniu do konkurencji:
+&bull;TRIP FORECAST działa na pełnym, wieloźródłowym silniku TRIP APP (GSM, noclegi, transport, finanse, pogoda), a nie tylko na jednym typie danych, co pozwala budować dokładniejsze i bardziej stabilne prognozy.
+&bull;W odróżnieniu od wielu komercyjnych narzędzi koncentrujących się na prognozie obłożenia noclegów, TRIP FORECAST jest zaprojektowany pod politykę publiczną &ndash;obsługuje poziomy województwo/powiat/gmina/destynacja i scenariusze &bdquo;co-jeśli &rdquo;istotne dla administracji.
+&bull;Ścisła integracja z TRIP MAP i TRIP ASYSTENT pozwala korzystać z zaawansowanych modeli nawet użytkownikom bez kompetencji analitycznych (prognozy i scenariusze są &bdquo;opakowane &rdquo;w mapę i interfejs konwersacyjny).
+
+Działania, dzięki którym osiągnięta zostanie wskazana cecha:
+&bull;Opracowanie i zaimplementowanie zestawu modeli prognozujących (krótkoterminowych i sezonowych) na danych z TRIP APP.
+&bull;Zaprojektowanie modułu scenariuszy &bdquo;co-jeśli &rdquo;(kampanie, transport, wydarzenia, oferta, ceny) oraz interfejsów użytkownika w TRIP APP i TRIP MAP.
+&bull;Przeprowadzenie pilotaży w wybranych regionach, kalibracja modeli i scenariuszy, a następnie wdrożenie ogólnokrajowe.
+</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-3">
+                                                    <div class="form-group" id="parametry_e">
+                                                        <div class="well well-sm well-wn">Specyfikacja techniczna proponowanego rozwiązania:
+(1) Horyzont i rozdzielczość prognoz:
+&bull;horyzont: min. 7, 14, 30 dni, z możliwością wydłużenia do prognoz sezonowych (3 &ndash;6 miesięcy),
+&bull;rozdzielczość czasowa: prognozy dzienne, z agregacją tygodniową/miesięczną na potrzeby raportów strategicznych.
+
+(2) Granulacja przestrzenna:
+&bull;poziom kraju, 16 województw, wszystkie powiaty i gminy oraz zdefiniowane destynacje turystyczne,
+&bull;docelowo &ge;90% powierzchni kraju i &ge;95% kluczowych obszarów turystycznych objętych prognozami.
+
+(3) Zakres danych wejściowych (feature set):
+&bull;min. 8 &ndash;10 klas danych z TRIP APP: GSM, rezerwacje/PMS, dane kartowe, transport (kolej, drogi, komunikacja zbiorowa), pogoda i sezonowość, dane makroekonomiczne (kursy walut, ceny paliw), rejestry publiczne i dane o ofercie, aktywność w social/search,
+&bull;liczba cech wejściowych w modelach: docelowo 50 &ndash;150, w tym cechy przestrzenne, czasowe, pogodowe, ekonomiczne i związane z wydarzeniami.
+
+(4) Modele i techniki uczenia:
+&bull;wykorzystanie kombinacji modeli: gradient boosting, modele sekwencyjne (np. warianty RNN/TCN) oraz modele hierarchiczne (kraj &rarr;region &rarr;powiat &rarr;gmina),
+&bull;stosowanie ensemblingu i kalibracji niepewności (przedziały ufności prognozy dla administracji),
+&bull;automatyczny dobór hiperparametrów (np. grid/bayes search) oraz walidacja krzyżowa w podziale czasowym.
+
+(5) Jakość i walidacja prognoz:
+&bull;cel: redukcja błędu MAPE o ok. 20 &ndash;30% względem modeli bazowych opartych na jednym źródle (np. tylko dane noclegowe albo tylko GSM),
+&bull;osobne metryki jakości dla poziomu kraj/województwo/powiat/gmina,
+&bull;ciągła walidacja out-of-sample oraz dashboard jakości prognoz w TRIP APP.
+
+(6) Aktualizacja i utrzymanie modeli:
+&bull;retraining cykliczny (np. co miesiąc/kwartał) z uwzględnieniem nowych danych,
+&bull;mechanizm &bdquo;drift detection &rdquo;&ndash;wykrywanie zmian w zachowaniach turystów i automatyczne oznaczanie modeli do ponownego uczenia,
+&bull;wersjonowanie modeli i możliwość porównywania ich jakości w czasie.
+
+(7) Parametry wydajnościowe:
+&bull;czas obliczenia pełnego zestawu prognoz dziennych dla wszystkich poziomów administracyjnych &ndash;max. 5 minut przy wykorzystaniu infrastruktury chmurowej,
+&bull;czas policzenia pojedynczego scenariusza &bdquo;co-jeśli &rdquo;dla danego regionu i okresu &ndash;max 30 sekund, co pozwala na interaktywną pracę użytkownika,
+
+(8) Integracja z pozostałymi modułami TRIP:
+&bull;pełne sprzężenie z modułem danych TRIP APP (ciągły dostęp do zasilanych strumieni),
+&bull;udostępnianie prognoz i scenariuszy jako osobnych warstw w TRIP MAP (widok &bdquo;przyszłość &rdquo;),
+&bull;możliwość wywoływania scenariuszy przez TRIP ASYSTENT (pytania w stylu &bdquo;co jeśli &hellip;&rdquo;) oraz ekspozycja wyników przez TRIP API do zewnętrznych systemów (np. regionalne portale, systemy BI).</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row" id="nowa_289153">
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="cecha_e">
+                                                        <div class="well well-sm well-wn">Cecha 4. Konwersacyjny asystent danych i podróży &ndash;TRIP ASYSTENT
+
+TRIP ASYSTENT to moduł TRIP APP umożliwiający dostęp do danych, analiz i prognoz w języku naturalnym. Użytkownik (MSiT, JST, organizacja branżowa, a w uproszczonej formie także turysta) może zadawać pytania typu: &bdquo;jak zmienił się ruch w mojej gminie w ostatnim miesiącu?&rdquo;, &bdquo;kiedy spodziewamy się największego obciążenia w długi weekend?&rdquo;czy &bdquo;które miejsca będą dziś najmniej zatłoczone?&rdquo;. TRIP ASYSTENT, korzystając z TRIP APP, TRIP FORECAST, TRIP MAP i TRIP API, tłumaczy takie pytania na zapytania do systemu, a następnie zwraca odpowiedzi w postaci liczb, opisów oraz &ndash;w razie potrzeby &ndash;wykresów i map. Dzięki temu nawet użytkownicy bez kompetencji analitycznych mogą efektywnie korzystać z zaawansowanego systemu danych turystycznych.
+</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="korzysc_e">
+                                                        <div class="well well-sm well-wn">Korzyści:
+&bull;Obniżenie bariery wejścia &ndash;z potencjału TRIP mogą korzystać także małe gminy i instytucje bez własnych analityków czy działów IT; wystarczy sformułować pytanie w naturalny sposób.
+&bull;Przyspieszenie pracy decydentów &ndash;zamiast ręcznie konfigurować raporty, użytkownik otrzymuje odpowiedź &bdquo;na żądanie &rdquo;, co skraca czas pozyskania informacji z poziomu dni/godzin do minut/sekund.
+&bull;Ułatwienie współpracy między administracją a branżą &ndash;TRIP ASYSTENT może wspierać przygotowywanie prezentacji, raportów, analiz porównawczych, odpowiadając na pytania w czasie rzeczywistym w trakcie spotkań i konsultacji.
+&bull;W wersji uproszczonej asystent może pełnić rolę &bdquo;inteligentnego doradcy podróży &rdquo;, wspierając turystów w wyborze mniej zatłoczonych miejsc i lepszym rozłożeniu ruchu.
+
+Przewagi w odniesieniu do konkurencji:
+&bull;Większość istniejących rozwiązań destination intelligence zakłada pracę analityka na panelach i tabelach; konwersacyjny interfejs nad państwowym data hubem turystyki jest rozwiązaniem innowacyjnym i rzadko spotykanym.
+&bull;TRIP ASYSTENT działa na pełnym silniku danych TRIP (TRIP APP, TRIP FORECAST, TRIP MAP, TRIP API), a nie na wąskim wycinku (np. tylko dane z jednej aplikacji czy tylko noclegi), co zapewnia szerszy kontekst odpowiedzi i lepszą jakość rekomendacji.
+
+Działania, dzięki którym osiągnięta zostanie wskazana cecha (TRIP ASYSTENT):
+&bull;Zaprojektowanie architektury TRIP ASYSTENT opartej na lokalnie zainstalowanym modelu LLM (on-premise / chmura rządowa) oraz warstwie orkiestracji zapytań do TRIP API (APP/FORECAST/MAP).
+&bull;Wybór, wdrożenie i dostosowanie modelu językowego do języka polskiego i domeny turystyki (fine-tuning lub instruct-tuning na zanonimizowanych danych referencyjnych i przykładach pytań JST/MSiT).
+&bull;Opracowanie zestawu scenariuszy i szablonów zapytań dla kluczowych grup użytkowników oraz integracja z TRIP APP jako dedykowany panel &bdquo;asystent &rdquo;.</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-3">
+                                                    <div class="form-group" id="parametry_e">
+                                                        <div class="well well-sm well-wn">Specyfikacja techniczna proponowanego rozwiązania:
+(1) Architektura funkcjonalna:
+&bull;warstwa LLM zainstalowana lokalnie w infrastrukturze zamawiającego (środowisko on-premise lub dedykowana chmura rządowa), bez wysyłania zapytań ani danych do zewnętrznych usług komercyjnych,
+&bull;moduł orkiestracji zapytań tłumaczący pytania użytkownika na wywołania TRIP API (APP/FORECAST/MAP) oraz scalający wyniki w jedną odpowiedź,
+&bull;warstwa prezentacji w interfejsie web TRIP APP oraz &ndash;docelowo &ndash;w aplikacji mobilnej.
+
+(2) Typy obsługiwanych zapytań:
+&bull;opisowe (&bdquo;opisz ruch w powiecie X w ostatnich 30 dniach &rdquo;),
+&bull;porównawcze (&bdquo;jak mój region wypada na tle województwa/kraju?&rdquo;),
+&bull;prognozujące (&bdquo;jakiego ruchu spodziewamy się w długi weekend?&rdquo;),
+&bull;scenariuszowe (&bdquo;co jeśli zwiększymy kampanię na rynku Y o 20%?&rdquo;&ndash;wywołanie TRIP FORECAST),
+&bull;turystyczne w wersji uproszczonej (&bdquo;gdzie dziś będzie najmniejszy tłok nad morzem?&rdquo;).
+
+(3) Parametry wydajnościowe:
+&bull;średni czas odpowiedzi zapytań prostych &lt;5 s,
+&bull;zapytania scenariuszowe &bdquo;co-jeśli &rdquo;&ndash;rząd kilkunastu sekund (z wykorzystaniem cache dla najczęstszych scenariuszy),
+&bull;możliwość jednoczesnej obsługi co najmniej kilkuset aktywnych użytkowników instytucjonalnych.
+	
+(4) Bezpieczeństwo i zgodność:
+&bull;LLM i warstwa logiki uruchamiane wyłącznie w środowisku kontrolowanym przez zamawiającego (DC z odpowiednimi certyfikatami bezpieczeństwa, np. ISO 27001),
+&bull;brak przesyłania treści zapytań ani danych źródłowych do zewnętrznych dostawców LLM; wszystkie operacje przetwarzania odbywają się w zaufanej infrastrukturze,
+&bull;praca na danych zagregowanych udostępnianych przez TRIP APP/TRIP API, bez przetwarzania danych osobowych turystów,
+&bull;pełna zgodność z RODO i wewnętrzną polityką bezpieczeństwa danych publicznych (logowanie zapytań, role i uprawnienia, audyt dostępu),
+&bull;możliwość stosowania odseparowanych środowisk dla różnych klas użytkowników (np. administracja centralna vs JST).
+
+(5) Jakość odpowiedzi i utrzymanie:
+&bull;zestaw testów regresyjnych (referencyjne pytania/odpowiedzi) uruchamianych przy każdej aktualizacji modeli,
+&bull;mechanizmy feedbacku użytkowników (oznaczanie odpowiedzi, zgłoszenia błędów) i okresowe dostrajanie lokalnie zainstalowanego LLM na zanonimizowanych danych,
+&bull;wersjonowanie konfiguracji modeli i możliwość przywrócenia poprzednich wersji w razie regresji jakości.
+</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row" id="nowa_289155">
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="cecha_e">
+                                                        <div class="well well-sm well-wn">Cecha 5. Otwarte, standaryzowane API dla ekosystemu turystyki &ndash;TRIP API
+
+TRIP API to moduł TRIP APP zapewniający standaryzowany, bezpieczny dostęp do zagregowanych danych, wskaźników, indeksów oraz prognoz generowanych w systemie TRIP (TRIP APP, TRIP MAP, TRIP FORECAST, TRIP ASYSTENT). Umożliwia integrację z systemami MSiT, JST, organizacji branżowych oraz podmiotów komercyjnych (portale turystyczne, systemy BI, aplikacje mobilne, rozwiązania dla hoteli i atrakcji). Dzięki TRIP API państwowy system TRIP staje się &bdquo;data hubem &rdquo;dla całego ekosystemu turystyki, a nie tylko zamkniętą aplikacją, co znacząco zwiększa jego wpływ rynkowy i potencjał komercjalizacji rezultatów projektu.
+</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="korzysc_e">
+                                                        <div class="well well-sm well-wn">Korzyści:
+&bull;Umożliwia ponowne wykorzystanie danych TRIP w wielu kanałach &ndash;dane, wskaźniki i prognozy mogą zasilać portale informacyjne, systemy zarządzania ruchem, aplikacje miejskie, systemy BI JST i narzędzia branżowe bez konieczności duplikowania infrastruktury.
+&bull;Zwiększa efektywność wydatków publicznych &ndash;dane pozyskane raz na poziomie krajowym mogą być wykorzystywane wielokrotnie przez różne instytucje i firmy, co ogranicza potrzebę zakupu wielu odrębnych produktów analitycznych.
+&bull;Ułatwia rozwój innowacyjnych usług prywatnych &ndash;lokalne firmy IT, startupy i duzi operatorzy mogą budować własne rozwiązania (np. narzędzia dla hoteli, organizatorów atrakcji, systemy dynamicznego zarządzania ceną) w oparciu o wiarygodne, państwowe dane.
+
+Przewagi w odniesieniu do konkurencji:
+&bull;W odróżnieniu od wielu komercyjnych platform, w których API jest dodatkiem dostępnym tylko w drogich planach enterprise, TRIP API jest od początku projektowane jako kluczowy sposób udostępniania danych &ndash;z jasnymi standardami i polityką dostępu.
+&bull;Dane i metodologia pozostają własnością sektora publicznego; to państwo decyduje o warunkach licencjonowania, modelu otwartości i priorytetach rozwoju, ograniczając vendor lock-in.
+&bull;TRIP API udostępnia nie tylko &bdquo;surowe wskaźniki &rdquo;, ale także indeksy jakości pobytu, prognozy TRIP FORECAST i wyniki scenariuszy, co znacząco wykracza poza typowe komercyjne feedy (np. same dane kartowe czy same noclegi).
+
+Działania, dzięki którym osiągnięta zostanie wskazana cecha:
+&bull;Zaprojektowanie TRIP API w podejściu API-first: zdefiniowanie zasobów (endpoints), formatów odpowiedzi, modeli autoryzacji oraz limitów wykorzystania.
+&bull;Implementacja TRIP API w warstwie TRIP APP wraz z portalem dla deweloperów (dokumentacja, przykłady użycia, klucze API).
+</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-3">
+                                                    <div class="form-group" id="parametry_e">
+                                                        <div class="well well-sm well-wn">Specyfikacja techniczna proponowanego rozwiązania:	
+(1) Standardy i technologia:
+&bull;TRIP API oparte na protokole REST/JSON, z możliwością rozszerzenia o GraphQL dla bardziej złożonych zapytań,
+&bull;wersjonowanie API (np. v1, v2) umożliwiające wprowadzanie zmian bez zrywania kompatybilności z istniejącymi integracjami.
+
+(2) Zakres udostępnianych zasobów:
+&bull;wskaźniki ruchu (np. liczba przyjazdów/odjazdów, natężenie ruchu w czasie, sezonowość),
+&bull;indeksy (np. indeks jakości pobytu, wskaźniki przeciążenia infrastruktury),
+&bull;dane wykorzystywane w TRIP MAP (mapy ciepła, warstwy przestrzenne w ujęciu czasowym),
+&bull;prognozy TRIP FORECAST (7/14/30 dni + scenariusze) wraz z informacją o jakości prognozy,
+&bull;metadane (definicje wskaźników, opis metodologii, jednostki terytorialne).
+
+(3) Bezpieczeństwo i autoryzacja:
+&bull;autoryzacja oparta na OAuth2/OIDC, z różnymi rolami i poziomami dostępu (MSiT, JST, nauka, komercja),
+&bull;szyfrowanie ruchu (TLS), logowanie wywołań API, monitoring nadużyć i mechanizmy rate limiting,
+&bull;możliwość wydzielania odrębnych &bdquo;tenantów &rdquo;lub przestrzeni dla dużych partnerów (np. ministerstwa, duże JST).
+
+(4) Dostępność i wydajność:
+&bull;projektowane SLA dostępności TRIP API na poziomie &ge;99,5% rocznie,
+&bull;czas odpowiedzi dla typowego zapytania (np. pobranie danych wskaźnikowych dla regionu) &lt;1 s przy wykorzystaniu cache,
+&bull;czas odpowiedzi dla zapytań cięższych (np. duże zakresy czasowe / wiele regionów) &ndash;rząd kilku sekund,
+&bull;skalowalność pozioma &ndash;możliwość obsługi tysięcy zapytań na minutę przy wzroście liczby integracji.
+
+(5) Limity i monitoring:
+&bull;konfigurowalne limity zapytań per klucz API / per organizacja (np. JST vs podmiot komercyjny),
+&bull;dashboard monitorujący wykorzystanie API (liczba wywołań, błędy, czas odpowiedzi) dostępny w TRIP APP,
+&bull;logowanie i archiwizacja danych o użyciu API jako podstawa do rozliczeń, planowania pojemności i raportowania efektów projektu.
+
+(6) Integracja z TRIP APP i innymi modułami:
+&bull;TRIP API jest nadrzędną warstwą integracyjną &ndash;wszystkie moduły (TRIP MAP, TRIP FORECAST, TRIP ASYSTENT) mogą być tak projektowane, aby z niego korzystać (dogfood), co upraszcza utrzymanie i zapewnia spójność,
+&bull;spójne identyfikatory jednostek terytorialnych, wskaźników i indeksów z modułem wskaźników TRIP APP,
+&bull;możliwość udostępniania części zasobów w reżimie otwartych danych (open data), a części w modelu licencyjnym &ndash;bez konieczności zmian architektury.
+</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row" id="nowa_289157">
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="cecha_e">
+                                                        <div class="well well-sm well-wn">Cecha 6. Standaryzowany system wskaźników i indeksów turystycznych &ndash;moduł wskaźników TRIP INDEX
+
+TRIP INDEX to moduł TRIP APP odpowiedzialny za definiowanie, liczenie i utrzymanie jednolitych wskaźników oraz indeksów turystycznych wykorzystywanych we wszystkich modułach systemu (TRIP APP, TRIP MAP, TRIP FORECAST, TRIP ASYSTENT, TRIP API). Obejmuje m.in. wskaźniki natężenia ruchu, obłożenia, sezonowości, długości pobytu, udziału turystów krajowych i zagranicznych oraz indeksy syntetyczne, takie jak indeks jakości pobytu czy wskaźniki przeciążenia infrastruktury. Wszystkie wartości oparte są na wieloźródłowej bazie TRIP APP i liczone według jednej, oficjalnej metodologii, co pozwala porównywać wyniki między województwami, powiatami, gminami i destynacjami.
+</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="korzysc_e">
+                                                        <div class="well well-sm well-wn">Korzyści:
+&bull;TRIP INDEX zapewnia porównywalność danych w skali całego kraju &ndash;każdy poziom administracyjny pracuje na tych samych definicjach wskaźników i indeksów.
+&bull;Umożliwia monitorowanie efektów polityk publicznych i projektów (w tym INFOSTRATEG VIII) na wspólnym zestawie mierników, co ułatwia ewaluację i raportowanie.
+&bull;Upraszcza komunikację między MSiT, JST i branżą &ndash;wszyscy używają tego samego &bdquo;języka liczb &rdquo;, co zmniejsza ryzyko nieporozumień i przyspiesza decyzje.
+
+Przewagi w odniesieniu do konkurencji:
+&bull;TRIP INDEX pełni rolę państwowego standardu wskaźników turystyki z jawną, udokumentowaną metodologią &ndash;w odróżnieniu od wielu narzędzi komercyjnych, gdzie definicje są nieprzejrzyste lub różne dla każdego klienta.
+&bull;Wskaźniki i indeksy bazują na wieloźródłowych danych TRIP APP (GSM, rezerwacje, transport, finanse, pogoda, social/search), dzięki czemu lepiej opisują rzeczywistość niż metryki oparte na jednym typie danych.
+&bull;Ogólnokrajowa standaryzacja umożliwia tworzenie rankingów, benchmarków i raportów porównawczych, których nie da się wiarygodnie zbudować na rozproszonych, lokalnych systemach.
+
+Działania, dzięki którym osiągnięta zostanie wskazana cecha:
+&bull;Opracowanie katalogu wskaźników i indeksów TRIP INDEX we współpracy z ekspertami (turystyka, statystyka, ekonomia, administracja) oraz jego formalne przyjęcie przez MSiT.
+&bull;Implementacja logiki liczenia wskaźników i indeksów w TRIP APP (warstwa danych + warstwa obliczeniowa) oraz ich ekspozycja w TRIP MAP, TRIP FORECAST (jako zmienne/cele) i TRIP API.
+&bull;Przygotowanie dokumentacji metodologicznej i materiałów szkoleniowych dla JST i partnerów, pilotaż w wybranych regionach, kalibracja i następnie wdrożenie ogólnokrajowe.
+</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-3">
+                                                    <div class="form-group" id="parametry_e">
+                                                        <div class="well well-sm well-wn">Specyfikacja techniczna proponowanego rozwiązania:		
+(1) Zakres TRIP INDEX:
+&bull;min. 20 &ndash;30 wskaźników bazowych (np. liczba przyjazdów/wyjazdów, natężenie ruchu w czasie, obłożenie infrastruktury, długość pobytu, udział turystów krajowych/zagranicznych, sezonowość, udział ruchu jednodniowego),
+&bull;min. 2 &ndash;3 indeksy syntetyczne, w tym indeks jakości pobytu oraz wskaźniki przeciążenia infrastruktury turystycznej.
+
+(2) Poziomy agregacji:
+&bull;kraj, 16 województw, wszystkie powiaty i gminy oraz zdefiniowane destynacje,
+&bull;możliwość liczenia wskaźników także dla obszarów funkcjonalnych (np. obszary metropolitalne, pas nadmorski).
+
+(3) Częstotliwość aktualizacji:
+&bull;wskaźniki oparte na danych strumieniowych &ndash;aktualizacja co 1 godzinę,
+&bull;pozostałe wskaźniki &ndash;aktualizacja dzienna lub tygodniowa (zależnie od źródeł),
+&bull;indeksy syntetyczne (np. indeks jakości pobytu) &ndash;aktualizacja min. raz w tygodniu.
+
+(4) Spójność metodologiczna:
+&bull;wszystkie wskaźniki i indeksy liczone na wspólnej siatce przestrzenno-czasowej TRIP APP (gmina / siatka km &sup2;, dzień/tydzień/miesiąc),
+&bull;pełna dokumentacja formuł, źródeł i założeń dostępna w TRIP APP oraz przez TRIP API (endpoint z metadanymi TRIP INDEX),
+&bull;wersjonowanie metodologii TRIP INDEX &ndash;możliwość śledzenia zmian definicji w czasie (np. INDEX v1, v2) bez utraty możliwości porównań.
+
+(5) Eksport i integracja:
+&bull;wskaźniki i indeksy TRIP INDEX dostępne w panelach TRIP APP, warstwach TRIP MAP, jako zmienne w TRIP FORECAST oraz przez TRIP API,
+&bull;eksport do CSV/XLSX/JSON, gotowy do wpięcia w systemy BI JST i innych instytucji,
+&bull;spójne identyfikatory wskaźników i jednostek terytorialnych pomiędzy TRIP INDEX, TRIP API i pozostałymi modułami.
+
+(6) Wpływ na jakość analiz:
+&bull;zastąpienie rozproszonych, lokalnych metod liczenia jednolitym standardem TRIP INDEX powinno istotnie ograniczyć rozbieżności interpretacyjne i błędy porównań; efekt będzie mierzony w pilotażach poprzez porównanie wyników analiz &bdquo;przed i po &rdquo;wdrożeniu TRIP INDEX oraz ocenę satysfakcji JST i MSiT z jakości danych.
+</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row" id="nowa_289159">
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="cecha_e">
+                                                        <div class="well well-sm well-wn">Cecha 7. System alertów i zarządzania ryzykiem ruchu turystycznego - TRIP ALERTS
+
+TRIP ALERTS to moduł TRIP APP odpowiedzialny za automatyczne wykrywanie, klasyfikowanie i prezentowanie alertów związanych z ruchem turystycznym oraz jakością pobytu. Wykorzystuje dane bieżące i prognozy TRIP FORECAST oraz wskaźniki i indeksy TRIP INDEX, aby wskazać obszary i okresy podwyższonego ryzyka (np. przeciążenie ruchem, spadek jakości pobytu, &bdquo;korki turystyczne &rdquo;, niedoszacowanie infrastruktury). Alerty są prezentowane w TRIP APP i TRIP MAP (np. podświetlenie obszarów ryzyka) oraz dostępne przez TRIP API i TRIP ASYSTENT (powiadomienia w języku naturalnym). Dzięki temu JST, służby i MSiT mogą reagować wyprzedzająco, a nie dopiero po wystąpieniu problemów.
+</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="korzysc_e">
+                                                        <div class="well well-sm well-wn">Korzyści:
+&bull;Zapewnia wczesne ostrzeganie o zbliżających się przeciążeniach ruchu turystycznego (np. długi weekend w popularnym kurorcie).
+&bull;Umożliwia działania wyprzedzające &ndash;wzmocnienie transportu, służb, informacji dla turystów, przekierowanie ruchu do alternatywnych lokalizacji, co poprawia bezpieczeństwo i komfort.
+&bull;Ułatwia zarządzanie &bdquo;trudnymi okresami &rdquo;(szczyt sezonu, duże wydarzenia, nagłe skoki ruchu wywołane np. promocjami lub sytuacją geopolityczną), ograniczając liczbę sytuacji kryzysowych.
+
+Przewagi w odniesieniu do konkurencji:
+&bull;TRIP ALERTS opiera się na pełnym silniku TRIP (wieloźródłowe dane, prognozy, indeksy), a nie na prostych progach jednego wskaźnika (np. same noclegi czy tylko dane kartowe) &ndash;daje to lepszy obraz rzeczywistego obciążenia i ryzyka.
+&bull;Jest projektowany pod potrzeby administracji publicznej i służb, a nie tylko komercyjnego revenue managementu &ndash;uwzględnia perspektywę komfortu mieszkańców, bezpieczeństwa i ładu przestrzennego.
+&bull;Ścisła integracja z TRIP MAP (wizualizacja alertów), TRIP ASYSTENT (powiadomienia i wyjaśnienia w języku naturalnym) oraz TRIP API (udostępnianie alertów zewnętrznym systemom) pozwala szybko wdrażać alerty w codziennej pracy JST i instytucji.
+
+Działania, dzięki którym osiągnięta zostanie wskazana cecha:
+&bull;Zdefiniowanie katalogu typów alertów (np. &bdquo;wysokie obciążenie ruchem &rdquo;, &bdquo;krytyczne przeciążenie &rdquo;, &bdquo;spadek jakości pobytu poniżej progu &rdquo;, &bdquo;nagły skok ruchu &rdquo;, &bdquo;ryzyko niedoszacowania infrastruktury &rdquo;) oraz progów dla różnych typów obszarów (kurort, miasto, obszar wiejski).
+&bull;Implementacja modułu TRIP ALERTS w TRIP APP, który cyklicznie analizuje dane bieżące i prognozowane z TRIP FORECAST oraz wskaźniki TRIP INDEX i generuje alerty wraz z priorytetem i rekomendowanymi działaniami.
+&bull;Integracja alertów z TRIP MAP (warstwy ryzyka), TRIP ASYSTENT) oraz TRIP API.</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-3">
+                                                    <div class="form-group" id="parametry_e">
+                                                        <div class="well well-sm well-wn">Specyfikacja techniczna proponowanego rozwiązania:
+(1) Częstotliwość generowania alertów:
+&bull;analiza danych i prognoz min. raz na godzinę dla obszarów krytycznych (główne destynacje),
+&bull;dla pozostałych obszarów &ndash;co 1 &ndash;3 godziny, z możliwością konfiguracji przez MSiT/JST.
+
+(2) Zakres przestrzenny:
+&bull;alerty generowane dla poziomu gmina + wybrane destynacje i kafle o podwyższonej rozdzielczości (siatka kilku km &sup2;) w obszarach intensywnego ruchu,
+&bull;docelowo &ge;95% kluczowych obszarów turystycznych objętych monitoringiem alertów.
+
+(3) Typy i progi alertów (przykładowo):
+&bull;alert &bdquo;wysokie obciążenie ruchem &rdquo;&ndash;natężenie ruchu + prognoza &gt;70% szacowanej pojemności infrastruktury,
+&bull;alert &bdquo;krytyczne przeciążenie &rdquo;&ndash;obciążenie &gt;90% + indeks jakości pobytu TRIP INDEX poniżej zadanego progu (np. 40/100),
+&bull;alert &bdquo;nagły skok ruchu &rdquo;&ndash;wzrost natężenia o &gt;X% w ciągu Y godzin vs trend,
+&bull;alert &bdquo;spadek jakości pobytu &rdquo;&ndash;pogorszenie indeksu jakości o &gt;Z punktów w zadanym okresie, z identyfikacją potencjalnych przyczyn (np. korelacja z transportem, pogodą).
+
+(4) Format i dystrybucja alertów:
+&bull;prezentacja wizualna w TRIP MAP (kolorystyka, ikony, warstwy tematyczne),
+&bull;lista alertów w TRIP APP z filtrowaniem (obszar, typ, poziom ryzyka, czas),
+&bull;dostęp do alertów przez TRIP API (np. endpoint /alerts z filtrami),
+&bull;możliwość integracji alertów z zewnętrznymi systemami notyfikacji (e-mail, SMS, systemy wewnętrzne JST) &ndash;poprzez TRIP API lub dodatkowe konektory.
+&bull;Parametry wydajnościowe i jakościowe:
+&bull;czas przetworzenia cyklu analizy danych i generacji alertów &ndash;rząd kilku minut dla całego kraju przy standardowej infrastrukturze,
+&bull;możliwość utrzymywania historii alertów (min. 2 &ndash;3 lata) dla potrzeb ewaluacji polityk i raportowania,
+&bull;odsetek &bdquo;fałszywych alarmów &rdquo;i &bdquo;przeoczonych zdarzeń &rdquo;monitorowany w pilotażach; docelowo dążenie do ograniczenia fałszywych alertów poniżej ustalonego progu (np. &lt;15 &ndash;20%) poprzez iteracyjne dostrajanie progów i algorytmów.
+
+(5) Bezpieczeństwo i konfiguracja:
+&bull;możliwość definiowania różnych zestawów progów i typów alertów dla różnych klas użytkowników (np. bardziej szczegółowe alerty dla służb, bardziej ogólne dla szczebla krajowego),
+&bull;zarządzanie konfiguracją alertów z poziomu TRIP APP (MSiT jako administrator główny, wybrane uprawnienia delegowane do JST),
+&bull;logowanie wszystkich zmian konfiguracji alertów oraz wszystkich wygenerowanych alertów (kto, kiedy, gdzie, co zrobił) z myślą o audycie i ewaluacji.
+</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row" id="nowa_289161">
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="cecha_e">
+                                                        <div class="well well-sm well-wn">Cecha 8. Mechanizm optymalizacji kosztów pozyskiwania i przetwarzania danych
+
+Mechanizm optymalizacji kosztów danych w TRIP (w ramach TRIP APP i TRIP FORECAST) odpowiada za inteligentne zarządzanie zakresem i częstotliwością pozyskiwanych danych od dostawców zewnętrznych (GSM, rezerwacje/PMS, dane kartowe itp.). W fazie uczenia i kalibracji modele TRIP FORECAST korzystają z pełnych, bogatych strumieni danych, a następnie &ndash;po zbadaniu czułości modeli &ndash;system pozwala przejść na tańsze warianty próbkowania (mniejsza liczba punktów pomiarowych, niższa częstotliwość, ograniczony zakres geograficzny), przy zachowaniu akceptowalnej jakości prognoz i analiz. Dzięki temu TRIP jest projektowany jako rozwiązanie nie tylko zaawansowane analitycznie, ale też ekonomicznie zrównoważone w długim okresie.</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="korzysc_e">
+                                                        <div class="well well-sm well-wn">Korzyści:
+&bull;Umożliwia istotną redukcję kosztów zakupu danych od dostawców komercyjnych przy zachowaniu wysokiej jakości prognoz i wskaźników.
+&bull;Zapewnia stabilność finansową utrzymania systemu TRIP &ndash;państwo nie musi na stałe kupować maksymalnych pakietów danych, jeśli modele pokazują, że wystarczy odpowiednio dobrana próbka.
+
+Przewagi w odniesieniu do konkurencji:
+&bull;W większości rozwiązań destination intelligence koszty danych są przyjmowane &bdquo;z góry &rdquo;; tutaj optymalizacja kosztów jest częścią metodyki B+R i architektury systemu.
+&bull;Redukcja wolumenu danych odbywa się na podstawie empirycznej analizy czułości modeli TRIP FORECAST, a nie przez przypadkowe cięcia &ndash;zachowujemy kontrolę nad wpływem na jakość prognoz.
+&bull;Zamawiający zyskuje mocniejszą pozycję negocjacyjną wobec dostawców danych &ndash;wiadomo, które warianty (pełne vs próbkowane) są &bdquo;wystarczające &rdquo;z punktu widzenia jakości modeli i polityki publicznej.
+
+Działania, dzięki którym osiągnięta zostanie wskazana cecha:
+&bull;Zbudowanie modeli TRIP FORECAST na pełnych zestawach danych z TRIP APP i przeprowadzenie analiz czułości (jak zmienia się błąd prognozy przy ograniczaniu konkretnych źródeł, częstotliwości i zasięgu).
+&bull;Zaprojektowanie i przetestowanie wariantów próbkowania (np. rzadsze odświeżanie części wskaźników, mniejsza gęstość punktów GSM, pełne dane tylko dla kluczowych regionów) z pomiarem wpływu na jakość prognoz.
+&bull;Opracowanie rekomendowanych &bdquo;profilów danych &rdquo;dla faz: (1) uczenia/rozruchu, (2) stabilnej eksploatacji, (3) sytuacji szczególnych (np. duże imprezy, sezon wysoki).
+&bull;Wbudowanie logiki optymalizacji w harmonogramy pobierania danych i umowy z dostawcami (różne pakiety, SLA, scenariusze skalowania).
+</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-3">
+                                                    <div class="form-group" id="parametry_e">
+                                                        <div class="well well-sm well-wn">Specyfikacja techniczna proponowanego rozwiązania:
+(1) Zakres optymalizacji:
+&bull;źródła objęte optymalizacją: dane GSM, dane kartowe, wybrane dane rezerwacyjne/PMS oraz część danych transportowych,
+
+(2) poziomy optymalizacji:
+&bull;gęstość przestrzenna (mniej punktów pomiarowych tam, gdzie nie wpływa to istotnie na model),
+&bull;częstotliwość czasowa (rzadsze odświeżanie wybranych źródeł),
+&bull;zakres geograficzny (pełne dane dla kluczowych regionów, próbkowanie dla mniej istotnych).
+
+(3) Cele ilościowe (założenia do weryfikacji w B+R):
+&bull;redukcja wolumenu płatnych danych wejściowych o ok. 30 &ndash;50% po fazie uczenia,
+&bull;dopuszczalny wzrost błędu prognozy (MAPE) w wariancie zoptymalizowanym: maks. 5 &ndash;10 p.p. względem wariantu &bdquo;pełne dane &rdquo;,
+&bull;szacowana redukcja kosztów zakupu danych: 20 &ndash;40% rocznie względem scenariusza bez optymalizacji.
+
+(4) Metodyka badania czułości:
+&bull;eksperymenty porównawcze: trenowanie i testowanie modeli TRIP FORECAST dla różnych wariantów próbkowania (np. 100% vs 70% vs 50% vs 30% danych) oraz różnych kombinacji źródeł,
+&bull;analiza ważności źródeł w różnych typach regionów (kurorty nadmorskie, miasta, obszary wiejskie) &ndash;identyfikacja danych krytycznych vs &bdquo;miłego dodatku &rdquo;,
+&bull;budowa &bdquo;mapy ważności &rdquo;źródeł i parametrów próbkowania jako podstawy do projektowania profili pozyskiwania danych.
+
+(5) Implementacja w systemie:
+&bull;harmonogramy ETL/ELT w TRIP APP dostosowane do różnych profili danych (rozruch/stabilny/okres szczególny),
+&bull;możliwość przełączania profilu z poziomu administracji centralnej (np. &bdquo;tryb sezon wysoki &rdquo;, &bdquo;tryb oszczędnościowy &rdquo;),
+&bull;panel w TRIP APP pokazujący wpływ aktualnego profilu danych na jakość prognoz (porównanie MAPE i innych metryk z wariantem referencyjnym).
+
+(6) Bezpieczeństwo i odporność:
+&bull;w razie utraty części danych (awaria, zmiana umowy) system automatycznie przechodzi w profil &bdquo;degraded mode &rdquo;&ndash;wykorzystuje dostępne źródła i komunikuje spodziewane pogorszenie jakości,
+&bull;wszystkie eksperymenty i zmiany profilu są logowane, co umożliwia późniejszą analizę i audyt decyzji dotyczących zakresu danych oraz ich wpływu na wyniki polityk publicznych.
+</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row" id="nowa_289163">
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="cecha_e">
+                                                        <div class="well well-sm well-wn">Cecha 9. Ogólnopolska aplikacja mobilna TRIP Mobile jako centrum e-usługi + wielopoziomowy dostęp web (TRIP APP &ndash;mobile-first + web)
+
+System TRIP to zintegrowana platforma analityczna dla turystyki, oferująca samoobsługowy dostęp do danych, analiz i rekomendacji w dwóch kanałach: mobilnym i webowym. Aplikacja TRIP Mobile stanowi centrum e-usługi dla obywateli i branży, łącząc mapę ciepła ruchu i jakości pobytu (TRIP MAP), asystenta konwersacyjnego (TRIP ASYSTENT) oraz katalog obiektów turystycznych z opiniami i rankingami. Równolegle interfejs TRIP APP umożliwia instytucjom (MSiT, JST) zaawansowane analizy, prognozy i scenariusze &bdquo;co-jeśli &rdquo;. Oba kanały korzystają ze wspólnego TRIP API i rdzenia danych (MAP, FORECAST, ASYSTENT, INDEX, ALERTS), zapewniając jednolite i spójne źródło wiedzy dla administracji, branży i użytkowników indywidualnych.</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="korzysc_e">
+                                                        <div class="well well-sm well-wn">Korzyści:
+&bull;Powszechna adopcja i realna użyteczność: TRIP Mobile jako jeden, ogólnopolski kanał e-usługi dla obywateli i branży (mapa tłoku, prognozy, rekomendacje, obiekty, rankingi) zwiększa zasięg i mierzalny wpływ TRIP.
+&bull;Lepsza jakość danych i aktualność: zagregowane sygnały z TRIP Mobile (bez identyfikacji osób) uzupełniają GSM/transport/OTA, poprawiają TRIP MAP i TRIP INDEX oraz zwiększają dokładność TRIP FORECAST.
+&bull;Decyzje &bdquo;blisko terenu &rdquo;: JST i branża dostają szybki podgląd ruchu, jakości pobytu, alertów i rankingów w swoim obszarze bez budowania własnej infrastruktury analitycznej.
+&bull;Wspólny język dla kraju: spójne wskaźniki i widoki w web i mobile ograniczają rozbieżności interpretacyjne oraz ułatwiają komunikację (MSiT &harr;JST &harr;branża &harr;obywatele).
+
+Przewaga / dlaczego rozwiązanie jest lepsze od istniejących:
+&bull;Typowe platformy destination intelligence są &bdquo;panelowe &rdquo;i enterprise/B2G; TRIP od początku łączy e-usługę (TRIP Mobile) z analityką, spinając mapę ruchu, prognozy, rekomendacje i ocenę obiektów przez użytkowników.
+&bull;Jeden ekosystem (TRIP Mobile + web TRIP APP) obejmuje MAP/FORECAST/ASYSTENT/INDEX/ALERTS, zamiast wielu rozproszonych narzędzi i lokalnych aplikacji.
+
+Działania, dzięki którym osiągnięta zostanie wskazana cecha:
+&bull;Zaprojektowanie architektury ról/uprawnień i widoków dla MSiT, administracji regionalnej, JST/DMO, branży i obywateli (TRIP Mobile) z rozdzieleniem danych publicznych i instytucjonalnych.
+&bull;Wdrożenie TRIP Mobile (Android/iOS) jako centrum e-usługi: TRIP MAP + TRIP ASYSTENT + &bdquo;Obiekty &rdquo;(katalog, oceny, rankingi) + powiadomienia/alerty.
+&bull;Implementacja web TRIP APP (panele, prognozy, scenariusze, eksporty) oraz integracja obu kanałów z TRIP API i wspólnym modelem danych.
+&bull;Uruchomienie pozyskiwania/przetwarzania zagregowanych sygnałów z TRIP Mobile</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-3">
+                                                    <div class="form-group" id="parametry_e">
+                                                        <div class="well well-sm well-wn">Specyfikacja techniczna proponowanego rozwiązania:
+(1) Role i uprawnienia:
+&bull;min. 4 klasy ról: MSiT, administracja regionalna, JST lokalne/DMO, branża i obywatele (TRIP Mobile),
+&bull;możliwość uszczegółowienia (analityk/decydent/odczyt) oraz konfiguracja zakresu danych (pełne/ograniczone/publiczne).
+
+(2) Kanały dostępu:
+&bull;web TRIP APP &ndash;pełna funkcjonalność instytucjonalna (raporty, prognozy, scenariusze, indeksy, alerty, eksporty),
+&bull;aplikacja mobilna TRIP Mobile (Android/iOS) &ndash;centrum e-usługi: mapa ruchu i jakości (dziś/historia/prognoza), uproszczony TRIP ASYSTENT (zakres publiczny), obiekty + oceny/rankingi + alerty dla użytkownika,
+&bull;oba kanały działają na wspólnej warstwie TRIP API i modelu danych.
+
+(3) Wydajność i skalowalność:
+&bull;konta instytucjonalne: min. kilka tysięcy (MSiT, województwa, powiaty, gminy, DMO, wybrane instytucje branżowe),
+&bull;użytkownicy końcowi: &ge;100 tys. (TRIP Mobile/TRIP MAP),
+&bull;SLA dla web i API &ge;99,5% rocznie, skalowanie horyzontalne.
+
+(4) Zakres funkcjonalny:
+&bull;administracja: pełne panele, prognozy i scenariusze &bdquo;co-jeśli &rdquo;, alerty, konfiguracja i eksport,
+&bull;JST/DMO: widoki dla własnego obszaru + porównania, rekomendacje, alerty i wnioski jakościowe z ocen,
+&bull;obywatele/branża: mapy ruchu i jakości, podstawowe prognozy, rekomendacje TRIP ASYSTENT oraz katalog obiektów z ocenami i rankingami.
+
+(5) Bezpieczeństwo:
+&bull;logowanie i autoryzacja (np. OIDC), audyt działań użytkowników instytucjonalnych,
+&bull;możliwość SSO dla administracji publicznej,
+&bull;rozdzielenie danych publicznych i instytucjonalnych oraz przetwarzanie sygnałów z TRIP Mobile w formie zagregowanej/zanonimizowanej.</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row" id="nowa_289165">
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="cecha_e">
+                                                        <div class="well well-sm well-wn">Cecha 10. Wieloźródłowe łączenie danych o ruchu turystycznym w jednym ogólnokrajowym modelu (rdzeń danych TRIP)
+
+System TRIP zapewnia funkcjonalność łączenia wielu, różnorodnych źródeł danych o ruchu turystycznym w jednym, ogólnokrajowym modelu danych. Wspólna warstwa danych obejmuje m.in. dane lokalizacyjne GSM, dane rezerwacyjne (OTA, PMS, systemy branżowe), rejestry publiczne i statystyki (GUS, ewidencje JST), dane transportowe (kolej, komunikacja zbiorowa, ruch drogowy, lotniska), dane pogodowe i sezonowe, dane makroekonomiczne (kursy walut, ceny paliw), zagregowane dane transakcyjne (karty/płatności elektroniczne), wskaźniki z wyszukiwarek, social mediów i platform opinii, a także dane lokalne (liczniki ruchu, badania ankietowe JST). Wszystkie te strumienie są ujednolicane i mapowane do jednej siatki przestrzenno-czasowej, która zasila moduły TRIP APP, TRIP MAP, TRIP FORECAST, TRIP ASYSTENT, TRIP INDEX i TRIP API.
+</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="korzysc_e">
+                                                        <div class="well well-sm well-wn">Korzyści:
+ &bull;Zapewnia jedno, spójne &bdquo;źródło prawdy &rdquo;dla całego systemu TRIP &ndash;wszystkie moduły (TRIP APP, TRIP MAP, TRIP FORECAST, TRIP ASYSTENT, TRIP INDEX, TRIP API) korzystają z tej samej, ujednoliconej warstwy danych, co eliminuje rozbieżności między raportami i analizami.
+&bull;Umożliwia prowadzenie analiz przekrojowych, których dziś praktycznie nie da się wykonać &ndash;np. powiązanie danych GSM, rezerwacji noclegów, ruchu kolejowego, pogody, cen paliw i aktywności w wyszukiwarkach dla konkretnej gminy i okresu.
+&bull;Pozwala lepiej wykorzystać istniejące zasoby danych publicznych i lokalnych (GUS, rejestry JST, liczniki ruchu, dane z projektów pilotażowych), integrując je z danymi komercyjnymi w jednym modelu.
+&bull;Wspiera bardziej precyzyjne planowanie polityki turystycznej &ndash;dzięki pełniejszemu obrazowi popytu, podaży, warunków zewnętrznych i zachowań turystów.
+
+Przewagi w odniesieniu do konkurencji:
+&bull;Większość istniejących rozwiązań rynkowych bazuje na jednym dominującym źródle (np. tylko dane kartowe, tylko OTA, tylko dane z własnej aplikacji), co ogranicza możliwość pełnego zrozumienia ruchu. W TRIP od początku projektowana jest integracja &ge;12 &ndash;15 klas źródeł, w tym danych publicznych i danych zamawiającego.
+&bull;Baza jest dostosowana do polskiego podziału administracyjnego (województwo/powiat/gmina/destynacja) i potrzeb JST, zamiast skupiać się wyłącznie na poziomie kraj/duże miasto, jak wiele globalnych platform.
+
+Działania, dzięki którym osiągnięta zostanie wskazana cecha:
+&bull;Opracowanie i wdrożenie wspólnego modelu danych oraz architektury &bdquo;data lake + warstwa semantyczna &rdquo;dla wszystkich źródeł.
+&bull;Zawarcie umów z dostawcami danych (komercyjnymi i publicznymi) z określonym zakresem ponownego wykorzystania w TRIP i przez TRIP API.
+&bull;Implementacja procesów ETL/ELT, mechanizmów agregacji, anonimizacji i walidacji jakości danych.
+</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-3">
+                                                    <div class="form-group" id="parametry_e">
+                                                        <div class="well well-sm well-wn">Specyfikacja techniczna proponowanego rozwiązania:		
+(1) Liczba klas źródeł danych:
+&bull;docelowo co najmniej 12 &ndash;15 klas źródeł, w tym:
+- dane GSM,
+- dane z aplikacji mobilnej TRIP (zagregowane sygnały aktywności/przepływów oraz moduł ocen obiektów &ndash;w reżimie prywatności),
+- dane OTA (portale rezerwacyjne) + dane o najmach krótkoterminowych,
+- dane PMS / channel managerów,
+- dane booking engine &rsquo;ów i systemów branżowych,
+- rejestry publiczne i dane GUS,
+- dane JST (rejestry lokalne, opłaty, pomiary ruchu),
+- dane transportowe (kolej, komunikacja zbiorowa, ruch drogowy, lotniska) + API popytu (loty/hotele),
+- dane pogodowe,
+- dane makroekonomiczne (kursy, ceny paliw, wskaźniki gospodarcze),
+- dane transakcyjne (karty/płatności elektroniczne) &ndash;w agregatach,
+- sygnały popytu i zainteresowania online: Google Trends + dane wyszukiwań,
+- dane marketingowe/komunikacyjne: Google Ads (planer/insighty popytu), Meta Ads Library (sygnały kampanii i kreacji) oraz inne źródła reklamowe w zakresie dopuszczalnym,
+- dane z platform opinii oraz agregatorów opinii lokalnych (np. Google Places API/oceny i atrybuty miejsc),
+- social listening / wzmianki i sentyment,
+- dane IoT/liczniki ruchu w atrakcjach,
+- dane z badań ankietowych i projektów pilotażowych (oraz inne źródła dopuszczalne prawem, np. dane fiskalne wyłącznie jeśli możliwe i legalne).
+
+
+(2) Zakres przestrzenny i czasowy:
+&bull;pełne pokrycie kraju na poziomie województw, powiatów i gmin,
+&bull;docelowe pokrycie &ge;90% powierzchni kraju i &ge;95% kluczowych obszarów turystycznych dla głównych wskaźników,
+&bull;rozdzielczość co najmniej na poziomie gminy, z możliwością zagęszczenia (siatka kilku km &sup2;) w obszarach o wysokim ruchu,
+&bull;dane strumieniowe (np. GSM, część transportu) aktualizowane co 1 godzinę, dane agregowane (rezerwacje, płatności, część danych publicznych) &ndash;co 1 dobę lub tydzień.
+
+(3) Wolumen i architektura:
+&bull;wolumen rzędu setek milionów rekordów miesięcznie,
+&bull;architektura typu data lake + warstwa semantyczna, skalowalna horyzontalnie (storage + obliczenia),
+&bull;pełne logowanie przepływu danych (data lineage), procesy walidacji, czyszczenia i imputacji braków (np. zastępowanie braków z jednego źródła danymi z innego).
+
+(4) Wpływ na analitykę i modele:
+&bull;możliwość budowy modeli TRIP FORECAST uwzględniających zarówno czynniki popytowe (zainteresowanie, wyszukiwania), jak i podażowe (dostępność noclegów, pojemność transportu) oraz warunki zewnętrzne (pogoda, makro),
+&bull;w oparciu o stan wiedzy zakłada się, że łączenie wielu klas danych (w tym danych pogodowych, transportowych, makro i social/search) powinno pozwolić zmniejszyć błąd prognozy natężenia ruchu o ok. 10 &ndash;20 p.p. (MAPE) względem modeli opartych tylko na jednym źródle (np. GSM lub same noclegi); założenie to będzie weryfikowane eksperymentalnie w trakcie prac B+R.
+</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row" id="nowa_289167">
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="cecha_e">
+                                                        <div class="well well-sm well-wn">Cecha 11: Wysokopoziomowe bezpieczeństwo danych i ochrona przed wyciekiem w systemie TRIP APP (ISO/IEC 27001, ISO/IEC 42001, AI Act)
+
+System TRIP APP zostanie zaprojektowany jako krajowa platforma przetwarzająca dane wrażliwe i strategiczne (m.in. dane od operatorów GSM, dane transakcyjne, dane rezerwacyjne, dane z systemów publicznych), z priorytetem na bezpieczeństwo danych. Kluczowe elementy cechy:
+&bull;lokalne uruchomienie modeli AI/LLM wykorzystywanych przez TRIP ASYSTENT &ndash;zapytania i dane źródłowe nie są wysyłane do zewnętrznych usług chmurowych,
+&bull;przetwarzanie na danych osobowych, gdzie to konieczne, odbywa się wyłącznie w strefach o podwyższonym poziomie ochrony, z obowiązkową anonimizacją/pseudonimizacją przed włączeniem danych do centralnej warstwy analitycznej,
+&bull;całość pracy systemu jest objęta formalnym SZBI (ISO 27001) i systemem zarządzania AI (ISO 42001), obejmującymi procesy rozwoju, testowania i utrzymania.</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <div class="form-group" id="korzysc_e">
+                                                        <div class="well well-sm well-wn">Korzyści:
+&bull;Minimalizacja ryzyka wycieku danych &ndash;dane od operatorów, dostawców płatności, portali rezerwacyjnych i administracji są przetwarzane w architekturze zero-trust z pełnym szyfrowaniem, kontrolą dostępu i audytem działań.
+&bull;Możliwość bezpiecznego włączenia do systemu bardzo wrażliwych strumieni danych, które bez takiego poziomu zabezpieczeń nie byłyby w ogóle dostępne (lub dostępne tylko w formie mocno ograniczonej).
+&bull;Ograniczenie ryzyka prawnego i finansowego po stronie MSiT i partnerów &ndash;zgodność z ISO, RODO i AI Act jest wbudowana w architekturę i procesy, a nie dokładana &bdquo;na końcu &rdquo;.
+&bull;Zwiększenie zaufania kluczowych interesariuszy (MSiT, JST, operatorzy GSM, instytucje finansowe, podmioty prywatne) do TRIP jako bezpiecznej, państwowej platformy danych, co ułatwi długoterminową współpracę i rozbudowę systemu.
+
+Przewagi w odniesieniu do konkurencji:
+&bull;Komercyjne platformy destination intelligence często działają jako zewnętrzne SaaS-y, w infrastrukturze i jurysdykcji dostawcy. W TRIP dane są przetwarzane w kontrolowanej przez sektor publiczny infrastrukturze, z formalnie wdrożonym ISO 27001 i ISO 42001.
+&bull;Modele AI/LLM (TRIP ASYSTENT, elementy TRIP FORECAST) działają lokalnie, bez wysyłania danych do zewnętrznych API &ndash;to krytyczna różnica wobec rozwiązań opartych wyłącznie na komercyjnych usługach AI.
+
+Jak cecha zostanie osiągnięta &ndash;główne działania:
+- zaprojektowanie i wdrożenie SZBI (ISO 27001) oraz systemu zarządzania AI (ISO 42001) dla całego cyklu życia TRIP,
+&bull;zaprojektowanie architektury sieciowej i aplikacyjnej z silną segmentacją, zasadą najmniejszych uprawnień (least privilege), silnym uwierzytelnianiem i audytem,
+&bull;wdrożenie procesów anonimizacji/pseudonimizacji danych osobowych przed ich wejściem do warstwy analitycznej,</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-3">
+                                                    <div class="form-group" id="parametry_e">
+                                                        <div class="well well-sm well-wn">Specyfikacja techniczna proponowanego rozwiązania:		
+(1) Standardy i zgodność:
+&bull;system zarządzania bezpieczeństwem informacji zgodny z ISO/IEC 27001,
+&bull;system zarządzania AI zgodny z ISO/IEC 42001:2023,
+&bull;architektura i procesy spełniające wymogi AI Act oraz RODO (w tym DPIA dla krytycznych elementów).
+
+(2) Ochrona danych i architektura bezpieczeństwa:
+&bull;szyfrowanie danych w spoczynku (szyfrowane wolumeny/bazy) i w tranzycie (TLS 1.2+ dla wszystkich kanałów),
+&bull;logiczne i sieciowe rozdzielenie środowisk (prod/test/dev) oraz segmentacja warstw: dane &ndash;aplikacja &ndash;API &ndash;LLM,
+&bull;brak bezpośredniego dostępu z Internetu do warstwy danych; dostęp wyłącznie przez warstwy pośrednie z silną autoryzacją,
+&bull;kontrola dostępu oparta o role (RBAC), z uwierzytelnianiem wieloskładnikowym (MFA) dla użytkowników administracyjnych.
+
+(3) Dane osobowe i wrażliwe:
+&bull;domyślne przetwarzanie na danych zagregowanych i zanonimizowanych,
+&bull;dane osobowe (tam, gdzie są niezbędne) przetwarzane tylko w wydzielonej strefie z obowiązkową anonimizacją/pseudonimizacją przed włączeniem do hurtowni/analityki,
+&bull;ścisłe ograniczenie dostępu do surowych danych od operatorów GSM, dostawców płatności i OTA do wąskiej grupy ról technicznych, z pełnym logowaniem.
+
+(4) AI i LLM:
+&bull;lokalne uruchomienie modeli LLM w infrastrukturze objętej SZBI (brak przesyłania treści zapytań i danych do zewnętrznych dostawców AI),
+&bull;logowanie zapytań i odpowiedzi modeli (w formie zgodnej z RODO), możliwość weryfikacji i korekty przez człowieka (human-in-the-loop) w krytycznych zastosowaniach,
+&bull;monitorowanie zachowania modeli (drift, anomalie) w ramach systemu zarządzania AI (ISO 42001).
+
+(5) Monitoring, audyt, ciągłość działania:
+&bull;centralne logowanie zdarzeń bezpieczeństwa (SIEM/log management), z definicją progów i alertów,
+&bull;audyt działań użytkowników i administracji (kto, kiedy, do jakich danych miał dostęp),
+&bull;zdefiniowane RPO/RTO dla krytycznych komponentów (np. RPO &le;1 godzina, RTO &le;kilka godzin dla warstwy analitycznej),
+&bull;regularne testy odtworzeniowe backupów oraz scenariusze DR/BCP dla incydentów bezpieczeństwa.</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="multiuploader " data-limit="0" data-usuwanie="0">
+                                        <div class="" id="dropzone_upload-69938a54ecaa8">
+                                            Załącznik w formacie pdf (jeśli dotyczy)<br>
+                                            <ul id="upload-69938a54ecaa8-files" class="multiuploader-files dd-list"></ul>
+                                        </div>
+                                    </div>
+                                    <div class="form-title">Opis stanu wiedzy w zakresie dziedziny, której dotyczy projekt
+            </div>
+                                    <div class="form-group">
+                                        <label>Opis stanu wiedzy</label>
+                                        <div class="well well-sm well-wn ">
+                                            Projekt TRIP jest spójny z najnowszym kierunkiem naukowym: multimodalne prognozowanie (internet big data + czynniki egzogeniczne) oraz przejście na modele attention z interpretowalnością, ale idzie dalej w stronę &ldquo;private high-resolution signals &rdquo;i uogólnienia między destynacjami. Prace Li i in. dokumentują wartość multisource internet data, lecz na danych publicznych; TRIP rozszerza ten paradygmat o sygnały ograniczonego dostępu (GSM/płatnicze) w ramach jednej architektury predykcyjnej i produktowej, co odpowiada kierunkowi wskazanemu dla danych transakcyjnych (wysoka rozdzielczość, segmentacja), przy jednoczesnym adresowaniu ograniczeń dostępu i biasów przez jawne procesy QA i walidację. (Li et al., 2020; Grau-Escolano et al., 2025). Nowość TRIP polega na połączeniu trzech warstw, które w literaturze często występują rozdzielnie: (i) wysokorozdzielcze dane prywatne jako proxy popytu, (ii) interpretowalne modele transformerowe zdolne reagować na szoki i wykazywać wpływ zmiennych, (iii) rygorystyczna inżynieria jakości danych i MLOps ograniczająca drift oraz dług techniczny w systemie produkcyjnym. (Wu et al., 2022; Tu et al., 2023; Sculley et al., 2015). Współczesna literatura przedmiotu wskazuje na dynamiczną ewolucję metod prognozowania popytu turystycznego, przechodzącą od tradycyjnych modeli ekonometrycznych i szeregów czasowych w kierunku zaawansowanych technik sztucznej inteligencji (AI) oraz wykorzystania wieloźródłowych danych typu Big Data.<br/>
+                                            <br/>
+                                            Kluczowe wątki stanu wiedzy (publikacje naukowe) oraz powiązanie z trendami:<br/>
+                                            (1) Ewolucja źródeł danych od statystyk tradycyjnych do Big Data<br/>
+                                            Tradycyjne prognozowanie opierało się na ustrukturyzowanych danych statystycznych, które często obarczone są opóźnieniami w publikacji (Li i in., 2020). Obecnie badacze coraz częściej sięgają po internetowe zbiory danych (Internet Big Data), które pozwalają na monitorowanie zachowań turystów w czasie rzeczywistym.<br/>
+                                            &bull;Dane z wyszukiwarek internetowych: Indeksy wyszukiwania (np. Google Trends, Baidu Index) są powszechnie uznawane za skuteczny wskaźnik intencji podróżnych. Badania wskazują, że włączenie danych z zapytań internetowych do modeli prognostycznych znacząco poprawia ich dokładność, szczególnie w odniesieniu do turystyki krajowej i międzynarodowej (Li i in., 2020; Wu i in., 2023). Wybór odpowiednich słów kluczowych jest krytycznym etapem, który można usprawnić, stosując np. modelowanie tematyczne (LDA) na treściach z forów podróżniczych (Wu i in., 2023).<br/>
+                                            &bull;Media społecznościowe i recenzje online: Treści generowane przez użytkowników (UGC), takie jak recenzje z platform turystycznych (np. TripAdvisor, Ctrip, Qunar), dostarczają informacji nie tylko o wolumenie zainteresowania, ale także o sentymencie i preferencjach turystów. Integracja danych wolumenowych z danymi opartymi na sentymencie pozwala na lepsze uchwycenie dynamiki popytu (Li i in., 2020; Wu i in., 2023).<br/>
+                                            &bull;Dane z telefonii komórkowej: Dane o logowaniu kart SIM do stacji bazowych (roaming) są wykorzystywane do szacowania liczby przyjazdów i noclegów turystów zagranicznych. Metoda ta oferuje wysoką rozdzielczość czasową i geograficzną, pozwalając na monitorowanie trendów krótkoterminowych, choć wiąże się z wyzwaniami dotyczącymi kalibracji i eliminacji szumów (np. połączenia sporadyczne, pracownicy transgraniczni) (Cousin i Hillaireau, 2018). Agregowane dane mobilne są również skuteczne w prognozowaniu zagęszczenia tłumu w obszarach miejskich (Cecaj i in., 2020).<br/>
+                                            &bull;Dane transakcyjne: Nowym podejściem jest wykorzystanie danych z terminali płatniczych (POS). Transakcje kartowe stanowią wiarygodny wskaźnik rzeczywistych wydatków i zachowań turystów, umożliwiając tworzenie precyzyjnych, dziennych prognoz na poziomie lokalnym, z uwzględnieniem segmentacji według narodowości turystów (Grau-Escolano i in., 2026).<br/>
+                                            <br/>
+                                            (2) Rozwój metodologiczny w kierunku Głębokiego Uczenia (Deep Learning)<br/>
+                                            W literaturze obserwuje się odchodzenie od klasycznych modeli (np. ARIMA, ETS) na rzecz modeli uczenia maszynowego (ML) i głębokiego uczenia (DL), które lepiej radzą sobie z nieliniowością danych turystycznych.<br/>
+                                            &bull;Modele transformatorowe (Transformers): Współczesne badania podkreślają przewagę architektur typu Transformer nad tradycyjnymi sieciami rekurencyjnymi (RNN) czy LSTM. Modele takie jak Temporal Fusion Transformer (TFT) czy iTransformer pozwalają na uchwycenie długoterminowych zależności oraz interakcji między wieloma zmiennymi (np. pogodą, świętami, danymi z wyszukiwarek) (Huang i Zhang, 2024; Wu i in., 2023). TFT wyróżnia się wbudowaną interpretowalnością, co pozwala decydentom zrozumieć wpływ poszczególnych zmiennych na prognozę (Grau-Escolano i in., 2026).<br/>
+                                            &bull;Podejścia hybrydowe i wieloźródłowe: Łączenie danych z różnych źródeł (np. wyszukiwarki + recenzje online) w jednym modelu prognostycznym przynosi lepsze rezultaty niż poleganie na pojedynczym źródle. Wykazano, że modele wykorzystujące wieloźródłowe Big Data przewyższają modele bazujące wyłącznie na danych z wyszukiwarek (Li i in., 2020).<br/>
+                                            &bull;Prognozowanie przedziałowe: W obliczu dużej niepewności (np. pandemie), prognozowanie punktowe staje się niewystarczające. Proponuje się systemy hybrydowe (np. łączące optymalizację wielokryterialną z sieciami Echo State Networks), które generują prognozy przedziałowe, dostarczając decydentom informacji o zakresie potencjalnych wyników (Wang i in., 2023).<br/>
+                                            <br/>
+                                            (3) Wyzwania w warunkach niepewności (COVID-19)<br/>
+                                            Pandemia COVID-19 wprowadziła strukturalne załamania w szeregach czasowych, co wymusiło adaptację metod prognostycznych.<br/>
+                                            &bull;Zmienne wyjaśniające: Włączenie danych o liczbie nowych przypadków zachorowań oraz ograniczeniach w podróżowaniu okazało się kluczowe dla poprawy trafności prognoz w okresie pandemii (Wu i in., 2023).<br/>
+                                            &bull;Odporność modeli: Badania wskazują, że modele oparte na wielu zmiennych (kowariantach) oraz architekturach transformatorowych (TFT) utrzymują wysoką dokładność nawet w okresach dużej niepewności, w przeciwieństwie do modeli jednowymiarowych (Grau-Escolano i in., 2026).<br/>
+                                            &bull;Selekcja cech: W warunkach pandemii istotne stało się automatyczne wybieranie kluczowych zmiennych z danych wyszukiwarek, aby odzwierciedlić nagłe zmiany w preferencjach turystów (Wang i in., 2023).<br/>
+                                            <br/>
+                                            (4) Interpretowalność i użyteczność<br/>
+                                            Istotnym trendem w najnowszych badaniach jest dążenie do &quot;interpretowalnego prognozowania &quot;(interpretable forecasting). Modele &quot;czarnej skrzynki &quot;(black-box), mimo wysokiej precyzji, są często odrzucane przez praktyków z powodu braku transparentności. Zastosowanie modeli takich jak TFT pozwala na identyfikację wagi poszczególnych czynników wpływających na popyt (np. sezonowość, trendy wyszukiwania), co buduje zaufanie interesariuszy do wyników prognoz (Wu i in., 2023; Grau-Escolano i in., 2026).<br/>
+                                            <br/>
+                                            Dodatkowo TRIP uderza w lukę generalizacji i ekonomii uczenia: literatura wskazuje potrzebę porównywania modeli per-seria z modelami uogólnionymi i potencjał dzielenia wzorców czasowych między destynacjami; TRIP planuje realizację tego trendu w skali systemowej (jednolita architektura Forecast + App + API) oraz z warstwą retrieval opartą o skalowalne ANN/HNSW jako elementem systemu wspomagania analitycznego. (Grau-Escolano et al., 2025; Malkov &amp;Yashunin, 2018).<br/>
+                                            <br/>
+                                            <br/>W załączniku przedstawiono bibliografie. 
+                                        </div>
+                                    </div>
+                                    <div class="multiuploader " data-limit="0" data-usuwanie="0">
+                                        <div class="" id="dropzone_upload-69938a54ecbb5">
+                                            Załącznik w formacie pdf (jeśli dotyczy)<br>
+                                            <ul id="upload-69938a54ecbb5-files" class="multiuploader-files dd-list"></ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- footer --->
+            </div>
+            <!-- /kontener treci -->
+            <!-- glowny kontner -->
+        </div>
+        <script src="../assets/js/jquery-3.6.0.min.js?1770999189"></script>
+        <script src="../assets/js/jquery-migrate-3.3.2.min.js?1770999189"></script>
+        <script src="../assets/js/bootstrap.min.js?1770999189"></script>
+        <script src="../assets/js/slimscroll/jquery.slimscroll.min.js?1770999189"></script>
+        <script src="../assets/js/szafirsdk-module.js?1770999189"></script>
+        <script src="../assets/js/beyond.js?1770999189"></script>
+        <script src="../assets/js/logoutonclose.js?1770999189"></script>
+        <script src="../assets/js/sessionUpdater.js?1770999189"></script>
+        <script src="../assets/js/jquery.cookie.js?1770999189"></script>
+        <script type="text/javascript" src="../assets/js/wcag.js?1770999189"></script>
+        <script src="assets/js/ncbr.js"></script>
+        <script>
+
+            $(document).ready(function() {
+
+                $("#odswiezAlokacje").click(function() {
+                    $.getJSON('wniosek_ajax.php?a=get_uzyta_alokacja&id=1099', function(data) {
+                        if (data.alokacja.length) {
+                            $('#uzytaAlokacja').html(data.alokacja);
+                            $('#limitAlokacji').html(data.procent_limitu);
+                            $('#czasNaZlozenie').html(data.czas_do_konca);
+                        }
+                    });
+                });
+            });
+        </script>
+</div></div>
+<div class="modal fade bs-example-modal-sm" tabindex="-1" role="dialog" aria-labelledby="mySmallModalLabel" aria-hidden="true" id="session-destroyed-modal">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+            <div class="modal-header bordered-blue">
+                <h4 class="modal-title" id="mySmallModalLabel">Sesja</h4>
+            </div>
+            <div class="modal-body">
+                <p>Twoja sesja wygasła.
+</br>Zaloguj się ponownie.                </p></div>
+<div class="modal-footer">
+    <a href="/login.php" class="btn btn-success">Ok</a>
+</div>
+</div>
+<!-- /.modal-content -->
+</div>
+<!-- /.modal-dialog -->
+</div>
+<div class="modal fade bs-example-modal-sm" tabindex="-1" role="dialog" aria-labelledby="mySmallModalLabel" aria-hidden="true" id="session-timeout-modal">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+            <div class="modal-header bordered-blue">
+                <h4 class="modal-title" id="mySmallModalLabel">Sesja</h4>
+            </div>
+            <div class="modal-body">
+                <p>
+                    Twoja sesja wygaśnie.<br>Niezapisane dane zostaną utracone.                
+                </p>
+            </div>
+            <div class="modal-footer">
+                <a href="/logout.php" class="btn btn-success">Wyloguj</a>
+                <button type="button" class="btn btn-info" data-dismiss="modal">OK</button>
+            </div>
+        </div>
+        <!-- /.modal-content -->
+    </div>
+    <!-- /.modal-dialog -->
+</div>
+<script type="text/javascript">
+    $('#session-counter').hide();
+    let documentTitle = document.title;
+    var sessionUpdater = new sessionUpdater('applicant');
+    sessionUpdater.onInit(function() {
+        $('#session-counter').css('display', 'inline-block');
+        console.log('init called');
+    }).onSessionDestroy(function() {
+        $('#session-timeout-modal').modal('hide');
+        $('#session-destroyed-modal').modal({
+            keyboard: false,
+            backdrop: 'static'
+        });
+    }).onCountDown(function(updater) {
+        let counter = $('#session-counter-time');
+        let min = Math.floor(parseInt(updater.sessionLifeTime) / 60);
+        let sec = parseInt(updater.sessionLifeTime) % 60;
+        let text = min + ':' + (sec < 10 ? '0' : '') + sec;
+        counter.text(text);
+        if (min >= 1) {
+            counter.css('color', 'white');
+            document.title = documentTitle;
+        } else {
+            counter.css('color', 'red');
+            counter.css('font-size', '17px');
+            document.title = text;
+            $('#session-timeout-modal').modal({
+                keyboard: false,
+                backdrop: 'static'
+            });
+        }
+
+    }).listen();
+</script>
+<footer class="footer bg-white padding-10" style="position: relative; bottom: 0; width: 100%">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5>
+                    <b>Przydatne linki</b>
+                </h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <a href="dokumenty/Instrukcja_uzytkownika_systemuLSI_2025.pdf" target="_blank">Instrukcja użytkownika
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Regulamin_Uzytkownika_Systemu_LSI_w_NCBR.pdf?20250124" target="_blank">Regulamin użytkownika
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Deklaracja_dostepnosci_serwisu_LSI1.pdf" target="_blank">Deklaracja dostępności
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Polityka_cookies_LSI1_2025.pdf" target="_blank">Polityka cookies
+                        </a>
+                    </li>
+                </ul>
+                <div class="row social-icons text-center">
+                    <div class="col-xs-2">
+                        <a href="https://x.com/NCBR_pl" target="_blank" aria-label="Platforma X" title="Platforma X">
+                            <img src="img/social-media/twitter-24x24.svg" alt="Platforma X">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://www.linkedin.com/company/ncbr" target="_blank" aria-label="LinkedIn" title="LinkedIn">
+                            <img src="img/social-media/linkedin-24x24.svg" alt="LinkedIn">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://facebook.com/NCBiR" target="_blank" aria-label="Facebook" title="Facebook">
+                            <img src="img/social-media/facebook-24x24.svg" alt="Facebook">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://www.youtube.com/channel/UCSwYM51VWLABKpUooM-enMg" target="_blank" aria-label="Youtube" title="Youtube">
+                            <img src="img/social-media/youtube-24x24.svg" alt="Youtube">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5>
+                    <b>Punkt Kontaktowy</b>
+                </h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <i class="fa fa-envelope-o"></i>
+                        <a href="mailto:info@ncbr.gov.pl">info@ncbr.gov.pl</a>
+                    </li>
+                    <li>
+                        <i class="fa fa-phone"></i>
+                        <a href="tel:+48 22 39 07 170">+48 22 39 07 170
+                        </a>
+                    </li>
+                    <li>
+                        <i class="fa fa-phone"></i>
+                        <a href="tel:+48 22 39 07 191">+48 22 39 07 191
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5>
+                    <b>Obsługa generatora</b>
+                </h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <i class="fa fa-envelope-o"></i>
+                        <a href="mailto:generator@ncbr.gov.pl">generator@ncbr.gov.pl</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <img src="img/ncbr_logo_nowe.png" alt="NCBR" class="img-responsive margin-top-10">
+            </div>
+        </div>
+    </div>
+</footer>
+<script>
+    const sideMenu = document.querySelector('.page-sidebar');
+    if (sideMenu) {
+        const footerRow = document.querySelector('footer');
+
+        function updateFooterWidth() {
+            const menuW = sideMenu.offsetWidth;
+            if (menuW > 0) {
+                footerRow.style.marginLeft = menuW + 'px';
+                footerRow.style.width = `calc(100% - ${menuW}px)`;
+            } else {
+                footerRow.style.marginLeft = '0';
+                footerRow.style.width = '100%';
+            }
+        }
+
+        const ro = new ResizeObserver(updateFooterWidth);
+        ro.observe(sideMenu);
+
+        updateFooterWidth();
+    }
+</script>
+<div id="cookie-banner" style="z-index: 2000; width: 100vw; min-height: 10vh; position: fixed; bottom: 0; background: white;">
+    <div class="container padding-5">
+        <div class="row">
+            <div class="col-lg-2"></div>
+            <div class="col-lg-8 text-left">
+                <h4>
+                    <p>
+                        W celu świadczenia usług na najwyższym poziomie stosujemy pliki cookies. Korzystanie z naszej witryny oznacza,
+                        że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki.
+                        <a href="dokumenty/Polityka_cookies_LSI1_2025.pdf" target="_blank">Zobacz politykę cookies.</a>
+                    </p>
+                </h4>
+            </div>
+            <div class="col-lg-2 text-left">
+                <div id="cookie-banner-close">
+                    <h5>
+                        <i class="fa fa-times" style="cursor: pointer;"></i>
+                    </h5>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+    document.getElementById('cookie-banner-close').addEventListener('click', () => {
+        const nextYear = new Date();
+        nextYear.setUTCFullYear(nextYear.getUTCFullYear() + 1);
+
+        document.cookie = `cookies_info=displayed; path=/; expires=${nextYear.toUTCString()};`;
+        document.getElementById('cookie-banner').remove();
+    }
+    );
+</script>
+<a href="/botdeception.html" style='display:none'>login</a>
+</body></html>

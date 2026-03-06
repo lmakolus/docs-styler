@@ -1,0 +1,2008 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Generator Wniosków o Dofinansowanie NCBR</title>
+    <base href="https://lsi.ncbr.gov.pl/">
+    <!--[if lte IE 9]>
+    <script type="text/javascript">
+        window.location = "ie.html";
+    </script>
+    <![endif]-->
+    <meta name="description" content="Generator Wniosków o Dofinansowanie NCBR" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="author" content="Lamers.pl Maciej Strzałkowski " />
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+
+    <!--Style-->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="assets/css/font-awesome.min.css" rel="stylesheet" />
+
+    <!--design style-->
+    <link id="beyond-link" href="assets/css/beyond.min.css" rel="stylesheet" />
+    <link href="assets/css/typicons.min.css" rel="stylesheet" />
+    <link href="assets/css/animate.min.css" rel="stylesheet" />
+    <link id="skin-link" href="assets/css/skins/green.css" rel="stylesheet" type="text/css" />
+
+
+    <script src="assets/js/skins.min.js"></script>
+    <link href="assets/css/normal.css?1770999189" rel="stylesheet" />
+    <link href="assets/css/normal_font.css?1770999189" class="fonts_style" rel="stylesheet" />
+    <link href="assets/css/ncbr.css?1770999189" rel="stylesheet" />
+    <link href="assets/css/szafirsdk-styles.css?1770999189" rel="stylesheet" />
+    <link href="assets/js/toastr/toastr.min.css" rel="stylesheet" />
+
+    <noscript><meta http-equiv="refresh" content="0; url=nojs.html"></noscript>
+    <noscript> <style type="text/css"> .navbar { display:none; } .main-container  { display:none; } </style> <div class="noscriptmsg">Aby korzystać z serwisu musisz mieć włączoną w przeglądarce obsługę skryptów javascript.</div> </noscript>
+
+</head>
+
+<body data-szafirsdk-ready="yes">
+<!-- ładowanie -->
+<div class="loading-container">
+    <div class="loader"></div>
+</div>
+<!--  /ładowanie -->
+
+<div id="informacje-kotwica_gora_strony"></div>
+<div id="uwagi-kotwica_gora_strony"></div>
+<div id="zalaczniki-kotwica_gora_strony"></div>
+<div id="umowa-kotwica_gora_strony"></div>
+<div id="korespondencja-kotwica_gora_strony"></div>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="navbar-inner">
+        <div class="navbar-container">
+            <!-- logo -->
+            <div class="navbar-header pull-left">
+                <a href="/" class="navbar-brand">
+                    <small>
+                        <img src="img/logo.png?1" alt="" />
+                    </small>
+                </a>
+            </div>
+            <!-- /logo -->
+            <!-- Sidebar Collapse -->
+            <div class="sidebar-collapse" id="sidebar-collapse">
+                <i class="collapse-icon fa fa-bars"></i>
+            </div>
+            <div class="header-flex">
+                <!-- /Sidebar Collapse -->
+                <!-- konto --->
+                <div class="navbar-header pull-right">
+                    <div class="navbar-account">
+                        <ul class="account-area">
+                            <li>
+                                <a class="login-area dropdown-toggle" data-toggle="dropdown">
+                                    <div class="avatar" title="">
+                                    </div>
+                                    <section>
+                                        <h2><span class="profile"><span>JETLABS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ</span></span></h2>
+                                    </section>
+                                </a>
+                                <!--konto Dropdown-->
+                                <ul class="pull-right dropdown-menu dropdown-arrow dropdown-login-area">
+                                    <li class="username"><a>Instytucja</a></li>
+                                    <li class="email"><a>p.pijanowski@mysite.ai</a></li>
+
+                                    <li class="edit">
+                                        <a href="profil.php" class="pull-right">Ustawienia</a>
+                                    </li>
+
+                                    <li class="dropdown-footer">
+                                        <a href="logout.php">
+                                            Wyloguj                                        </a>
+                                    </li>
+                                </ul>
+                                <!--/konto  Dropdown-->
+                            </li>
+                            <!-- / -->
+
+                        </ul>
+                    </div>
+                </div>
+                <!-- /konto -->
+            </div>
+            <div class="navbar-header-text ">
+                <span>Generator Wniosków o Dofinansowanie</span>
+                <p id="session-counter">Do końca sesji: <span id="session-counter-time">15 min</span> </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- /Navbar -->
+<!-- głowny kontener -->
+<div class="main-container container-fluid">
+    <!-- kontener tresci -->
+    <div class="page-container page-container-min-height">
+<!-- Sidebar -->
+<div class="page-sidebar page-sidebar-wide" id="sidebar">
+    <!-- naglowek menu-->
+    <div class="sidebar-header-wrapper page-sidebar-wide">
+        <div id="header_wcag">
+    <button class="btn btn-xs btn-orange"  id='contrast' onclick="setContrast('on')">wersja kontrastowa</button>
+    <button class="btn btn-xs btn-default" id="contrast_off" onclick="setContrast('off')">wersja standardowa</button>
+    <a class="btn btn-xs btn-default font_change normal_font" href="javascript:void(0);"  onclick="setFont('normal')"  title="zmniejsz rozmiar czcionki">A</a>
+    <a class="btn btn-xs btn-default font_change bigger_font" href="javascript:void(0);" onclick="setFont('bigger')" title="powiększ rozmiar czcionki">A+</a>
+    <a class="btn btn-xs btn-default font_change the_bigest_font" href="javascript:void(0);" onclick="setFont('biggest')" title="powiększ rozmiar czcionki">A++</a>
+</div>    </div>
+    <!-- /naglowek menu -->
+
+    <!-- Sidebar Menu -->
+     <ul class="nav sidebar-menu sidebar-wide">
+                 <!--panel-->
+                    <li style="margin-top: 13px;">
+                <a href="index.php">
+                    <i class="menu-icon glyphicon glyphicon-home"></i>
+                    <span class="menu-text"> Panel</span>
+                </a>
+            </li>
+                                  <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">I. PROJEKT </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=1&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">1. Podstawowe informacje o projekcie </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=2&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">2. Klasyfikacja projektu</span>
+                </a>
+            </li>
+
+            <li >
+                <a href="wniosek.php?a=v&s=1&d=3&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">3. Okres realizacji projektu</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">II. Wnioskodawca </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+                            <li >
+                    <a href="wniosek.php?a=v&s=2&d=1&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=4QzELaNossbAAMh8DBGQozpJoN7ilDInjYvKaO9Qm2A">
+                        <span class="menu-text">Informacje o Wnioskodawcy 1</span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=2&d=1&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=UO8oUEjPiqFYY3gXthppuO_yZyfqNe6cOhu_OIHOWiU">
+                        <span class="menu-text">Informacje o Wnioskodawcy 2</span>
+                    </a>
+                </li>
+            
+
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">III. CEL i UZASADNIENIE</span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=1&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">1. Cele i założenia projektu  </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=2&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">2. Innowacyjność rezultatów projektu</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=3&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">3. Korzyści z zastosowania wyników projektu w praktyce (wdrożenie wyników projektu)</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=4&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">4. Prawa własności intelektualnej </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=3&d=5&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">5. Efekt dyfuzji (jeśli dotyczy)</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">IV. OPIS PRAC BAD.-ROZW.</span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=1&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">1. Metodologia realizacji projektu</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=2&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">2. Opis prac badawczo-rozwojowych</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=3&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">3. Ryzyka w projekcie</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=4&d=4&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">4. Harmonogram realizacji projektu (wykres Gantta)</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li class="active open">
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">V. ZDOLNOŚĆ WNIOSKO. </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">1. Doświadczenie Wnioskodawcy/Lidera konsorcjum/Konsorcjanta</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=1&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=4QzELaNossbAAMh8DBGQozpJoN7ilDInjYvKaO9Qm2A">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=1&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=UO8oUEjPiqFYY3gXthppuO_yZyfqNe6cOhu_OIHOWiU">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=2&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">2. Kadra naukowo-badawcza zaangażowana w projekt</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=3&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">3. Kadra zarządzająca projektem</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=4&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">4. Opis sposobu zarządzania projektem</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=5&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">5. Zasoby techniczne, WNiP</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">6. Podwykonawcy (jeśli dotyczy)</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=6&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=4QzELaNossbAAMh8DBGQozpJoN7ilDInjYvKaO9Qm2A">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=6&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=UO8oUEjPiqFYY3gXthppuO_yZyfqNe6cOhu_OIHOWiU">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li class="active">
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">7. Analiza zdolności do finansowej realizacji projektu</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=7&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=4QzELaNossbAAMh8DBGQozpJoN7ilDInjYvKaO9Qm2A">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=7&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=UO8oUEjPiqFYY3gXthppuO_yZyfqNe6cOhu_OIHOWiU">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                    
+                </ul>
+            </li>
+
+            <li >
+                <a href="wniosek.php" class="menu-dropdown">
+                    <span class="menu-text">8. Etyka w zakresie sztucznej inteligencji</span>
+                    <i class="menu-expand"></i>
+                </a>
+                <ul class="submenu">
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=8&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=4QzELaNossbAAMh8DBGQozpJoN7ilDInjYvKaO9Qm2A">
+                                <span class="menu-text"> Wnioskodawca 1 </span>
+                            </a>
+                        </li>
+                                            <li >
+                            <a href="wniosek.php?a=v&s=5&d=8&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=UO8oUEjPiqFYY3gXthppuO_yZyfqNe6cOhu_OIHOWiU">
+                                <span class="menu-text"> Wnioskodawca 2 </span>
+                            </a>
+                        </li>
+                                    </ul>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=9&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">9. Wpływ projektu na realizację zasady równości szans</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=5&d=10&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">10. Wpływ projektu na realizację zasady zrównoważonego rozwoju</span>
+                </a>
+            </li>
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php?a=v&s=6&d=1&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VI. CZĘŚĆ FINANSOWA </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+                            <li >
+                    <a href="wniosek.php" class="menu-dropdown">
+                        <span class="menu-text">Wnioskodawca 1 </span>
+                        <i class="menu-expand"></i>
+                    </a>
+
+
+                    <ul class="submenu">
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=1&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=4QzELaNossbAAMh8DBGQozpJoN7ilDInjYvKaO9Qm2A">
+                                <span class="menu-text">1. WYNAGRODZENIA (W)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=2&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=4QzELaNossbAAMh8DBGQozpJoN7ilDInjYvKaO9Qm2A">
+                                <span class="menu-text">2. PODWYKONAWSTWO (E)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=3&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=4QzELaNossbAAMh8DBGQozpJoN7ilDInjYvKaO9Qm2A">
+                                <span class="menu-text">3. POZOSTAŁE KOSZTY BEZPOŚREDNIE (Op)</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                            <li >
+                    <a href="wniosek.php" class="menu-dropdown">
+                        <span class="menu-text">Wnioskodawca 2 </span>
+                        <i class="menu-expand"></i>
+                    </a>
+
+
+                    <ul class="submenu">
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=1&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=UO8oUEjPiqFYY3gXthppuO_yZyfqNe6cOhu_OIHOWiU">
+                                <span class="menu-text">1. WYNAGRODZENIA (W)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=2&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=UO8oUEjPiqFYY3gXthppuO_yZyfqNe6cOhu_OIHOWiU">
+                                <span class="menu-text">2. PODWYKONAWSTWO (E)</span>
+                            </a>
+                        </li>
+                        <li >
+                            <a href="wniosek.php?a=v&s=6&d=3&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=UO8oUEjPiqFYY3gXthppuO_yZyfqNe6cOhu_OIHOWiU">
+                                <span class="menu-text">3. POZOSTAŁE KOSZTY BEZPOŚREDNIE (Op)</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                        <li >
+                <a href="wniosek.php?a=v&s=6&d=6&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">Budżet projektu podsumowanie</span>
+                </a>
+            </li>
+        </ul>
+    </li>
+    <li >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VII. WSKAŹNIKI </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=1&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">1. WSKAŹNIKI PRODUKTU </span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=2&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">2. WSKAŹNIKI REZULTATU</span>
+                </a>
+            </li>
+            <li >
+                <a href="wniosek.php?a=v&s=7&d=3&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">
+                    <span class="menu-text">3. WSKAŹNIKI WPŁYWU</span>
+                </a>
+            </li>
+
+        </ul>
+    </li>
+    <li  >
+        <a href="wniosek.php" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">VIII. OŚWIADCZENIA </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+
+                            <li >
+                    <a href="wniosek.php?a=v&s=8&d=1&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=4QzELaNossbAAMh8DBGQozpJoN7ilDInjYvKaO9Qm2A">
+                        <span class="menu-text"> Wnioskodawca 1 </span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=8&d=1&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=UO8oUEjPiqFYY3gXthppuO_yZyfqNe6cOhu_OIHOWiU">
+                        <span class="menu-text"> Wnioskodawca 2 </span>
+                    </a>
+                </li>
+            
+
+
+        </ul>
+    </li>
+    <li  >
+        <a href="wniosek.php?a=v&s=9&d=1&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y" class="menu-dropdown">
+            <i class="menu-icon glyphicon glyphicon-list"></i>
+            <span class="menu-text">IX. ZAŁĄCZNIKI </span>
+            <i class="menu-expand"></i>
+        </a>
+        <ul class="submenu">
+
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=1&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=4QzELaNossbAAMh8DBGQozpJoN7ilDInjYvKaO9Qm2A">
+                        <span class="menu-text"> Wnioskodawca 1 </span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=1&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=UO8oUEjPiqFYY3gXthppuO_yZyfqNe6cOhu_OIHOWiU">
+                        <span class="menu-text"> Wnioskodawca 2 </span>
+                    </a>
+                </li>
+            
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=3&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=4QzELaNossbAAMh8DBGQozpJoN7ilDInjYvKaO9Qm2A">
+                        <span class="menu-text"> Ewaluacja - Wnioskodawca 1</span>
+                    </a>
+                </li>
+                            <li >
+                    <a href="wniosek.php?a=v&s=9&d=3&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y&w=UO8oUEjPiqFYY3gXthppuO_yZyfqNe6cOhu_OIHOWiU">
+                        <span class="menu-text"> Ewaluacja - Wnioskodawca 2</span>
+                    </a>
+                </li>
+                    </ul>
+    </li>
+             </ul>
+    <!-- /Sidebar Menu -->
+</div>
+<!-- /Sidebar --><div class="page-content">
+    <!-- sciezka -->
+    <div class="page-breadcrumbs">
+        <ul class="breadcrumb">
+            <li>
+                <i class="fa fa-home"></i>
+                <a href="index.php">Główna</a>
+            </li>
+            <li class="active">INFOSTRATEG VIII</li>
+                            <li class="active"> <a href="wniosek.php?a=v&s=1&d=1&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y">Wniosek</a></li>
+                    </ul>
+    </div>
+    <!-- /sciezka -->
+    <!-- Page Head-->
+    <div class="page-header position-relative">
+        <div class="header-title">
+            <h1>
+                Wniosek o dofinansowanie
+            </h1>
+
+        </div>
+        <span style="padding-left: 20px">
+            <a href="pdf-ajax.php?e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y"  class="btn btn-default btn-xs" target="_blank" ><i class="fa fa-save"></i> generuj pdf</a>
+
+            <a href="wniosek_wydruk.php?a=w&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> wydruk</a>
+            <a href="ewaluacja_wydruk.php?a=w&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> wydruk ankiety ewaluacyjnej</a>                            <a href="wniosek.php?a=analiza_finansowa&e=fKm-ezGDzNd_NLEloUWmxBRHluvqAyJuFZ1dy2RZm3Y" class="btn btn-default btn-xs" target="_blank"><i class="fa fa-print"></i> sytuacja finansowa</a>
+                                                
+
+        </span>
+        <!--Head Button-->
+        <div class="header-buttons">
+
+            <a class="sidebar-toggler" href="#">
+                <i class="fa fa-arrows-h"></i>
+            </a>
+
+            <a class="fullscreen" id="fullscreen-toggler" href="#">
+                <i class="glyphicon glyphicon-fullscreen"></i>
+            </a>
+        </div>
+        <!--/Head Button-->
+    </div>
+    <!-- /Page Head -->
+
+    <div class="page-body">
+        <div id="pdf_loading" style="display: none;" class="alert alert-info">
+        </div>
+        
+                
+                                        
+                                                        
+                                                
+                                        
+                                                         <div class="form-title">
+    Wnioskodawca 1
+</div>
+<div class="widget">
+    <div class="widget-header bordered-bottom bordered-palegreen bg-purple">
+        <span class="widget-caption">7.	Analiza zdolności do finansowej realizacji projektu (jeśli dotyczy)</span>
+
+                                
+    </div>
+    <div class="widget-body">
+        <div>
+                            
+<table class="table">
+    <tr>
+        <td colspan="8"><b>Nazwa Wnioskodawcy: JETLABS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ</b></td>
+    </tr>
+    <tr>
+        <td rowspan="3" class="text-center" style="width: 50%; vertical-align: middle">
+            <b>Zamknięty rok / <br>
+                Zamknięty kwartał (w przypadku danych śródrocznych)</b>
+        </td>
+        <td colspan="7" class="active text-center">
+            <span class="text-danger">
+                Dane finansowe należy wprowadzić dla trzech poprzednich lat obrachunkowych (n-3, n-2 i n-1), okresu bieżącego (n = ostatni zamknięty rok obrachunkowy lub numer ostatniego zamkniętego kwartału w przypadku danych śródrocznych) i kolejne lata realizacji projektu (n+1, n+2, n+3)
+            </span>
+        </td>
+    </tr>
+    <tr>
+        <td class="text-center"><b>(n-3)</b></td>
+        <td class="text-center"><b>(n-2)</b></td>
+        <td class="text-center"><b>(n-1)</b></td>
+        <td class="text-center"><b>(n)</b></td>
+        <td class="text-center"><b>(n+1)</b></td>
+        <td class="text-center"><b>(n+2)</b></td>
+        <td class="text-center"><b>(n+3)</b></td>
+    </tr>
+    <tr>
+        <td class="text-center">
+                            2022
+                    </td>
+        <td class="text-center">
+                            2023
+                    </td>
+        <td class="text-center">
+                            2024
+                    </td>
+        <td class="text-center">
+                            III.2025
+                    </td>
+        <td class="text-center">
+                            2026
+                    </td>
+        <td class="text-center">
+                            2027
+                    </td>
+        <td class="text-center">
+                            2028
+                    </td>
+    </tr>
+
+    
+        
+        
+        
+        
+        
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Aktywa trwałe (AT)</td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            545
+                                    </td>
+                <td class="text-center">
+                                            5220
+                                    </td>
+                <td class="text-center">
+                                            4176
+                                    </td>
+                <td class="text-center">
+                                            3132
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Aktywa obrotowe (AO)</td>
+                <td class="text-center">
+                                            1163
+                                    </td>
+                <td class="text-center">
+                                            3174
+                                    </td>
+                <td class="text-center">
+                                            5970
+                                    </td>
+                <td class="text-center">
+                                            7775
+                                    </td>
+                <td class="text-center">
+                                            3065
+                                    </td>
+                <td class="text-center">
+                                            6314
+                                    </td>
+                <td class="text-center">
+                                            11808
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">AKTYWA RAZEM (Suma aktywów)</td>
+                <td class="text-center">
+                                            1163
+                                    </td>
+                <td class="text-center">
+                                            3174
+                                    </td>
+                <td class="text-center">
+                                            5970
+                                    </td>
+                <td class="text-center">
+                                            8320
+                                    </td>
+                <td class="text-center">
+                                            8285
+                                    </td>
+                <td class="text-center">
+                                            10490
+                                    </td>
+                <td class="text-center">
+                                            14940
+                                    </td>
+            </tr>
+            
+        
+        
+        
+        
+                    <tr class="active">
+                <td colspan="11"></td>
+            </tr>
+        
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Kapitał własny (KW)</td>
+                <td class="text-center">
+                                            226
+                                    </td>
+                <td class="text-center">
+                                            2190
+                                    </td>
+                <td class="text-center">
+                                            4668
+                                    </td>
+                <td class="text-center">
+                                            4755
+                                    </td>
+                <td class="text-center">
+                                            4590
+                                    </td>
+                <td class="text-center">
+                                            5153
+                                    </td>
+                <td class="text-center">
+                                            7072
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Zobowiązania i rezerwy na zobowiązania (Z i R)</td>
+                <td class="text-center">
+                                            937
+                                    </td>
+                <td class="text-center">
+                                            984
+                                    </td>
+                <td class="text-center">
+                                            1302
+                                    </td>
+                <td class="text-center">
+                                            3565
+                                    </td>
+                <td class="text-center">
+                                            3695
+                                    </td>
+                <td class="text-center">
+                                            5337
+                                    </td>
+                <td class="text-center">
+                                            7868
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">PASYWA RAZEM (Suma pasywów)</td>
+                <td class="text-center">
+                                            1163
+                                    </td>
+                <td class="text-center">
+                                            3174
+                                    </td>
+                <td class="text-center">
+                                            5970
+                                    </td>
+                <td class="text-center">
+                                            8320
+                                    </td>
+                <td class="text-center">
+                                            8285
+                                    </td>
+                <td class="text-center">
+                                            10490
+                                    </td>
+                <td class="text-center">
+                                            14940
+                                    </td>
+            </tr>
+            
+                    <tr class="active">
+                <td colspan="8"></td>
+            </tr>
+            <tr>
+                <td class="text-center">Wybrane pozycje z AKTYWÓW bilansu:</td>
+                <td class="active" colspan="7"></td>
+            </tr>
+        
+        
+        
+        
+        
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Wartości niematerialne i prawne (AT)</td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            545
+                                    </td>
+                <td class="text-center">
+                                            5220
+                                    </td>
+                <td class="text-center">
+                                            4176
+                                    </td>
+                <td class="text-center">
+                                            3132
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Rzeczowe aktywa trwałe (AT)</td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Należności długoterminowe (AT)</td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Inwestycje długoterminowe (AT)</td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Długoterminowe rozliczenia międzyokresowe (AT)</td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="">w tym aktywa z tytułu podatków odroczonych</td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Zapasy (AO)</td>
+                <td class="text-center">
+                                            1
+                                    </td>
+                <td class="text-center">
+                                            1
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Należności krótkoterminowe (AO)</td>
+                <td class="text-center">
+                                            19
+                                    </td>
+                <td class="text-center">
+                                            156
+                                    </td>
+                <td class="text-center">
+                                            706
+                                    </td>
+                <td class="text-center">
+                                            916
+                                    </td>
+                <td class="text-center">
+                                            365
+                                    </td>
+                <td class="text-center">
+                                            693
+                                    </td>
+                <td class="text-center">
+                                            1204
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="">w tym z tytułu dostaw i usług (podmioty powiązane i pozostałe)</td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            91
+                                    </td>
+                <td class="text-center">
+                                            446
+                                    </td>
+                <td class="text-center">
+                                            626
+                                    </td>
+                <td class="text-center">
+                                            313
+                                    </td>
+                <td class="text-center">
+                                            594
+                                    </td>
+                <td class="text-center">
+                                            1032
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Inwestycje krótkoterminowe (AO)</td>
+                <td class="text-center">
+                                            970
+                                    </td>
+                <td class="text-center">
+                                            1698
+                                    </td>
+                <td class="text-center">
+                                            2655
+                                    </td>
+                <td class="text-center">
+                                            2057
+                                    </td>
+                <td class="text-center">
+                                            2085
+                                    </td>
+                <td class="text-center">
+                                            1284
+                                    </td>
+                <td class="text-center">
+                                            1278
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="">w tym środki pieniężne i inne aktywa (AO)</td>
+                <td class="text-center">
+                                            970
+                                    </td>
+                <td class="text-center">
+                                            1698
+                                    </td>
+                <td class="text-center">
+                                            2655
+                                    </td>
+                <td class="text-center">
+                                            2057
+                                    </td>
+                <td class="text-center">
+                                            2085
+                                    </td>
+                <td class="text-center">
+                                            1284
+                                    </td>
+                <td class="text-center">
+                                            1278
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="">w tym środki pieniężne w kasie i na rachunkach (AO)</td>
+                <td class="text-center">
+                                            220
+                                    </td>
+                <td class="text-center">
+                                            1698
+                                    </td>
+                <td class="text-center">
+                                            673
+                                    </td>
+                <td class="text-center">
+                                            1207
+                                    </td>
+                <td class="text-center">
+                                            2085
+                                    </td>
+                <td class="text-center">
+                                            1284
+                                    </td>
+                <td class="text-center">
+                                            1278
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Krótkoterminowe rozliczenia międzyokresowe (AO)</td>
+                <td class="text-center">
+                                            173
+                                    </td>
+                <td class="text-center">
+                                            1319
+                                    </td>
+                <td class="text-center">
+                                            2609
+                                    </td>
+                <td class="text-center">
+                                            4802
+                                    </td>
+                <td class="text-center">
+                                            615
+                                    </td>
+                <td class="text-center">
+                                            4336
+                                    </td>
+                <td class="text-center">
+                                            9326
+                                    </td>
+            </tr>
+            
+                    <tr class="active">
+                <td colspan="8"></td>
+            </tr>
+            <tr>
+                <td class="text-center">Wybrane pozycje z PASYWÓW bilansu:</td>
+                <td class="active" colspan="7"></td>
+            </tr>
+        
+        
+        
+        
+        
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Kapitał podstawowy (pozycja I) (KW)</td>
+                <td class="text-center">
+                                            6
+                                    </td>
+                <td class="text-center">
+                                            20
+                                    </td>
+                <td class="text-center">
+                                            31
+                                    </td>
+                <td class="text-center">
+                                            34
+                                    </td>
+                <td class="text-center">
+                                            34
+                                    </td>
+                <td class="text-center">
+                                            34
+                                    </td>
+                <td class="text-center">
+                                            34
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Pozostałe kapitały (pozycja II - IX) (KW)</td>
+                <td class="text-center">
+                                            220
+                                    </td>
+                <td class="text-center">
+                                            2170
+                                    </td>
+                <td class="text-center">
+                                            4638
+                                    </td>
+                <td class="text-center">
+                                            4721
+                                    </td>
+                <td class="text-center">
+                                            4556
+                                    </td>
+                <td class="text-center">
+                                            5119
+                                    </td>
+                <td class="text-center">
+                                            7038
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Rezerwy na zobowiązania (Z i R)</td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="">w tym rezerwy z tytułu podatków odroczonych</td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Zobowiązania długoterminowe (Z i R)</td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="">w tym kredyty, pożyczki oraz inne zobowiązania finansowe - długoterminowe</td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Zobowiązania krótkoterminowe (Z i R)</td>
+                <td class="text-center">
+                                            57
+                                    </td>
+                <td class="text-center">
+                                            111
+                                    </td>
+                <td class="text-center">
+                                            58
+                                    </td>
+                <td class="text-center">
+                                            466
+                                    </td>
+                <td class="text-center">
+                                            227
+                                    </td>
+                <td class="text-center">
+                                            256
+                                    </td>
+                <td class="text-center">
+                                            413
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="">w tym kredyty, pożyczki oraz inne zobowiązania finansowe - krótkoterminowe</td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="">w tym z tytułu dostaw i usług (podmioty powiązane i pozostałe)</td>
+                <td class="text-center">
+                                            13
+                                    </td>
+                <td class="text-center">
+                                            3
+                                    </td>
+                <td class="text-center">
+                                            20
+                                    </td>
+                <td class="text-center">
+                                            192
+                                    </td>
+                <td class="text-center">
+                                            149
+                                    </td>
+                <td class="text-center">
+                                            107
+                                    </td>
+                <td class="text-center">
+                                            155
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Rozliczenia międzyokresowe  (Z i R)</td>
+                <td class="text-center">
+                                            880
+                                    </td>
+                <td class="text-center">
+                                            873
+                                    </td>
+                <td class="text-center">
+                                            1244
+                                    </td>
+                <td class="text-center">
+                                            3099
+                                    </td>
+                <td class="text-center">
+                                            3468
+                                    </td>
+                <td class="text-center">
+                                            5081
+                                    </td>
+                <td class="text-center">
+                                            7455
+                                    </td>
+            </tr>
+            
+                    <tr class="active">
+                <td colspan="8"></td>
+            </tr>
+            <tr>
+                <td class="text-center">Wybrane pozycje z RZS:</td>
+                <td class="active" colspan="7"></td>
+            </tr>
+        
+        
+        
+        
+        
+                                <tr>
+                <td class="text-right" style="font-weight: bold">PRZYCHODY ZE SPRZEDAŻY (pozycja A. wariant porównawczy / kalkulacyjny)</td>
+                <td class="text-center">
+                                            44
+                                    </td>
+                <td class="text-center">
+                                            1
+                                    </td>
+                <td class="text-center">
+                                            702
+                                    </td>
+                <td class="text-center">
+                                            685
+                                    </td>
+                <td class="text-center">
+                                            1903
+                                    </td>
+                <td class="text-center">
+                                            3615
+                                    </td>
+                <td class="text-center">
+                                            6276
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Przychody ze sprzedaży produktów</td>
+                <td class="text-center">
+                                            44
+                                    </td>
+                <td class="text-center">
+                                            1
+                                    </td>
+                <td class="text-center">
+                                            702
+                                    </td>
+                <td class="text-center">
+                                            685
+                                    </td>
+                <td class="text-center">
+                                            1903
+                                    </td>
+                <td class="text-center">
+                                            3615
+                                    </td>
+                <td class="text-center">
+                                            6276
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Przychody ze sprzedaż towarów i materiałów</td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Koszty działalności operacyjnej</td>
+                <td class="text-center">
+                                            55
+                                    </td>
+                <td class="text-center">
+                                            15
+                                    </td>
+                <td class="text-center">
+                                            537
+                                    </td>
+                <td class="text-center">
+                                            633
+                                    </td>
+                <td class="text-center">
+                                            3720
+                                    </td>
+                <td class="text-center">
+                                            3659
+                                    </td>
+                <td class="text-center">
+                                            4812
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="">w tym amortyzacja</td>
+                <td class="text-center">
+                                            11
+                                    </td>
+                <td class="text-center">
+                                            9
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            66
+                                    </td>
+                <td class="text-center">
+                                            104
+                                    </td>
+                <td class="text-center">
+                                            1044
+                                    </td>
+                <td class="text-center">
+                                            1044
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">WYNIK ZE SPRZEDAŻY</td>
+                <td class="text-center">
+                                            -11
+                                    </td>
+                <td class="text-center">
+                                            -14
+                                    </td>
+                <td class="text-center">
+                                            165
+                                    </td>
+                <td class="text-center">
+                                            52
+                                    </td>
+                <td class="text-center">
+                                            -1817
+                                    </td>
+                <td class="text-center">
+                                            -43
+                                    </td>
+                <td class="text-center">
+                                            1464
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="">Pozostałe przychody operacyjne</td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            7
+                                    </td>
+                <td class="text-center">
+                                            30
+                                    </td>
+                <td class="text-center">
+                                            48
+                                    </td>
+                <td class="text-center">
+                                            1545
+                                    </td>
+                <td class="text-center">
+                                            620
+                                    </td>
+                <td class="text-center">
+                                            620
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="">Pozostałe koszty operacyjne</td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">ZYSK (STRATA) Z DZIAŁALNOŚCI OPERACYJNEJ</td>
+                <td class="text-center">
+                                            -11
+                                    </td>
+                <td class="text-center">
+                                            -7
+                                    </td>
+                <td class="text-center">
+                                            195
+                                    </td>
+                <td class="text-center">
+                                            100
+                                    </td>
+                <td class="text-center">
+                                            -272
+                                    </td>
+                <td class="text-center">
+                                            576
+                                    </td>
+                <td class="text-center">
+                                            2083
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="">Przychody finansowe</td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            21
+                                    </td>
+                <td class="text-center">
+                                            45
+                                    </td>
+                <td class="text-center">
+                                            12
+                                    </td>
+                <td class="text-center">
+                                            49
+                                    </td>
+                <td class="text-center">
+                                            42
+                                    </td>
+                <td class="text-center">
+                                            26
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Koszty finansowe</td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            7
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            29
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">ZYSK (STRATA) BRUTTO</td>
+                <td class="text-center">
+                                            -11
+                                    </td>
+                <td class="text-center">
+                                            7
+                                    </td>
+                <td class="text-center">
+                                            240
+                                    </td>
+                <td class="text-center">
+                                            83
+                                    </td>
+                <td class="text-center">
+                                            -223
+                                    </td>
+                <td class="text-center">
+                                            618
+                                    </td>
+                <td class="text-center">
+                                            2109
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">Podatek dochodowy od osób prawnych lub fizycznych</td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            0
+                                    </td>
+                <td class="text-center">
+                                            -20
+                                    </td>
+                <td class="text-center">
+                                            56
+                                    </td>
+                <td class="text-center">
+                                            190
+                                    </td>
+            </tr>
+                                <tr>
+                <td class="text-right" style="font-weight: bold">ZYSK (STRATA) NETTO</td>
+                <td class="text-center">
+                                            -11
+                                    </td>
+                <td class="text-center">
+                                            7
+                                    </td>
+                <td class="text-center">
+                                            240
+                                    </td>
+                <td class="text-center">
+                                            83
+                                    </td>
+                <td class="text-center">
+                                            -203
+                                    </td>
+                <td class="text-center">
+                                            562
+                                    </td>
+                <td class="text-center">
+                                            1919
+                                    </td>
+            </tr>
+            
+        
+        
+                    <tr>
+                <td colspan="8">Uwagi:<br />
+1. Wszystkie kwoty proszę wpisywać w zaokrągleniu do pełnych złotych.<br />
+2. Wszystkie informacje podane w oświadczeniu powinny znajdować potwierdzenie w księgach rachunkowych lub w książce przychodów i rozchodów (w przypadku podmiotów, które nie mają obowiązku prowadzenia ksiąg rachunkowych).</td>
+            </tr>
+        
+        
+        
+            </table>
+                    </div>
+
+                    <div class="form-title">
+                Założenia
+            </div>
+            <div class="form-group">
+                <label for="tytul_pl"></label>
+                <div class="well well-sm well-wn "> (1) Dane finansowe zaprezentowano w kwotach netto w tys. zł.<br />
+<br />
+(2) Do roku 2028 na podstawie prognozowanych przychodów założono stawkę podatku CIT dla małych podatników w wysokości 9%. Od roku 2029 założono standardową stawkę CIT 19%.<br />
+<br />
+(3) Cykle rotacji kapitału obrotowego założono na rynkowych poziomach wynoszących 60 dni dla należności handlowych (założono, że duzi klienci mogą negocjować terminy płatności powyżej standardowych 30 dni) 0 dla zapasów (brak zapasów ze względu na model biznesowy spółki software SaaS) oraz 14 dni dla zobowiązań handlowych. <br />
+<br />
+(4) Oprocentowanie środków pieniężnych przyjęto na poziomach szacunkowych oferowanych przez banki na lokatach overnight tj. 2%.<br />
+<br />
+(5) W ramach obecnej działalności spółka posiada opracowany produkt mysite.ai, którego komercjalizacja rozpoczęła się od 2024 r. Jest to platforma nocode oferowana w ramach miesięcznej subskrypcji (model SaaS), służąca do automatyzacji procesów biznesowych w sektorze MŚP. W ramach opłaty klient otrzymuje również wsparcie we wdrożeniu oraz wsparcie bieżące w całym okresie użytkowania. Rynek docelowy narzędzia stanowią przede wszystkim: 1) podmioty z sektora HoReCa (restauracje, bary, kawiarnie, małe sieci), a także 2) inne małe i średnie przedsiębiorstwa, które chcą szybko digitalizować i automatyzować powtarzalne procesy bez angażowania zespołów programistycznych. Mysite.ai umożliwia tworzenie aplikacji i automatyzacji, zarządzanie bazami danych, obsługę promocji i ofert, automatyzację działań marketingowych (np. planowanie i dystrybucję kampanii) oraz wdrażanie agentowych automatyzacji AI wspierających codzienną operacyjną pracę firmy. Cena subskrypcji została zróżnicowana na 3 warianty w zależności od zakresu funkcjonalnego i skali wykorzystania platformy &ndash; 1) Essential &ndash; 199 zł netto/mies., 2) Pro &ndash; 399 zł netto/mies., 3) Agency &ndash; 1499 zł netto/mies. W zależności od wybranego rozwiązania koszt licencji w skali roku wynosi od 2 388 zł do 17 988 zł netto. Założono, że stopniowo zwiększając penetrację rynku w ostatnim roku prognozy tj. w roku 2035 spółka osiągnie 4000 licencji Essential, 1500 licencji Pro oraz 500 licencji Agency zwiększając ich liczbę z ok. 200 wszystkich licencji w roku 2025.  <br />
+<br />
+(6) Powstały w ramach projektu system TRIP będzie komercjalizowany w 2 formułach: <br />
+&bull;  Źródło przychodów 1 - Produkty analityczne i raporty TRIP Local &ndash; średnia cena jednostkowa 8 tys. zł netto, liczba sprzedanych raportów rośnie z 60 w pierwszym roku po wdrożeniu (2029) do 1080 w 7 roku (2035).<br />
+&bull;  Źródło przychodów 2 - Licencje SaaS i SLA dla narzędzi TRIP Local / paneli branżowych &ndash; średnia cena licencji 25 tys. zł netto, liczba aktywnych licencji rośnie z 20 w pierwszym roku po wdrożeniu (2029) do 300 w 7 roku (2035).<br />
+<br />
+(7) W ramach kosztów operacyjnych założono koszty:<br />
+(7a)	Zużycie materiałów i energii &ndash; założono średnie koszty zużycia materiałów biurowych i mediów w kwocie po 0,25 tys. zł miesięcznie per etat.<br />
+(7b)	Usług obcych - w ramach usług obcych założono koszty marketingu - koszty pozyskania klienta stanowią istotną część kosztów w biznesach typu SaaS. Koszty marketingowe związane z płatnymi reklamami założono na poziomie 10% przychodów. Koszty prawne - założono koszty obsługi prawnej w wysokości 1% przychodów w skali roku. Najem biura i pozostałe koszty administracyjne - założono koszt w wysokości 1 tys. zł miesięcznie per etat. Koszty utrzymania infrastruktury IT (chmura) założono na poziomie proporcjonalnym do wzrostu skali biznesu i sprzedanych licencji na poziomie 5% przychodów.<br />
+(7c)	Wynagrodzeń i narzutów - w miarę wzrostu skali spółki założono wzrost liczby etatów przede wszystkim w zakresie pracowników obsługi klienta. Wraz ze wzrostem liczby aktywnych licencji potrzebna będzie większa liczba pracowników obsługi klienta (customer success), którzy czuwają nad wdrożeniem produktu u klienta i jak najlepszym późniejszym jego wykorzystaniem (bieżące wsparcie). Składki ZUS po stronie pracodawcy założone na poziomie 20,5% wynagrodzeń brutto.<br />
+(7d)	Pozostałe koszty rodzajowe - w ramach pozostałych kosztów rodzajowych założono koszty reprezentacji i podróży służbowych (na poziomie równym 3% kosztów przychodów).<br />
+(7e) Od roku 2029 po zakończeniu Projekty założono również koszty utrzymaniowe w wysokości opisanej szczegółowo we wniosku.<br />
+<br />
+(8) Po roku 2025 spółka osiąga rentowność zysku ze sprzedaży na poziomie ok 50%. Model biznesowy spółki cechuje się istotnymi korzyściami skali - poza kosztami marketingu i utrzymania infrastruktury IT (chmura, serwery) pozostałe koszty rosną wolniej niż przychody, co szybko pozwoli zwiększyć marżę zysku na sprzedaży do długoterminowego celu na poziomie powyżej 50%. Wysoka rentowność wynika z innowacyjności opracowywanych produktów oraz bardzo dużego potencjału rynku. Są to wartości osiągalne dla firm oferujących oprogramowanie w modelu subskrypcji (tzw. SaaS), gdyż regularne opłaty zapewniają przewidywalność i powtarzalność przychodów, a przy rosnącej skali działalności opłaty te mogą znacznie przewyższać koszty utrzymania i rozwoju produktu (koszty stałe) prowadząc do wysokiej rentowności biznesu.  <br />
+<br />
+(9) Odnośnie kosztów projektu założono, ze zadania nr 1 i 3 stanowiące badania przemysłowe będą wykazane na bieżąco w kosztach operacyjnych w kwocie 1931 tys. zł w 2026 roku, a dofinansowanie w kwocie 1545 tys. zł zostanie wykazane w pozostałych przychodach operacyjnych. Od zadania nr 5 następuje rozpoczęcie prac rozwojowych, tak więc założono że koszty projektu będą kapitalizowane na rozliczeniach międzyokresowych aktywów a dofinansowanie na rozliczeniach międzyokresowych pasywów. Następnie po zakończeniu prac rozwojowych i przedwdrożeniowych nastąpi przeniesienie skapitalizowanych kosztów do wartości niematerialnych i prawnych oraz ich amortyzacja stawką 14,3% od roku 2030 włącznie. Proporcjonalnie będzie następować rozliczenie dotacji ujętej w rozliczeniach międzyokresowych pasywów poprzez pozostałe przychody operacyjne.<br />
+<br />
+(10) W prognozie założono również rozliczenie projektów rozwojowych prowadzonych przez spółkę dotychczas poprzez przeniesienie ich do wartości niematerialnych i prawnych i amortyzację od roku 2027 (analogicznie ich finansowanie rozliczono przez pozostałe przychody operacyjne).&quot;															 </div>
+            </div>
+            </div>
+
+</div>                        
+                                                
+                        
+        
+                                
+                    
+    </div>
+
+</div>
+<!-- footer --->
+</div>
+<!-- /kontener treci -->
+<!-- glowny kontner -->
+</div>
+
+<script src="../assets/js/jquery-3.6.0.min.js?1770999189"></script>
+<script src="../assets/js/jquery-migrate-3.3.2.min.js?1770999189"></script>
+<script src="../assets/js/bootstrap.min.js?1770999189"></script>
+<script src="../assets/js/slimscroll/jquery.slimscroll.min.js?1770999189"></script>
+<script src="../assets/js/szafirsdk-module.js?1770999189"></script>
+
+<script src="../assets/js/beyond.js?1770999189"></script>
+<script src="../assets/js/logoutonclose.js?1770999189"></script>
+<script src="../assets/js/sessionUpdater.js?1770999189"></script>
+<script src="../assets/js/jquery.cookie.js?1770999189"></script>
+<script type="text/javascript" src="../assets/js/wcag.js?1770999189"></script>
+
+
+
+
+<script src="assets/js/ncbr.js"></script>
+<script>
+
+    $(document).ready(function () {
+
+        $("#odswiezAlokacje").click(function () {
+            $.getJSON('wniosek_ajax.php?a=get_uzyta_alokacja&id=1099', function (data) {
+                if(data.alokacja.length){
+                    $('#uzytaAlokacja').html(data.alokacja);
+                    $('#limitAlokacji').html(data.procent_limitu);
+                    $('#czasNaZlozenie').html(data.czas_do_konca);
+                }
+            });
+        });
+    });
+</script>
+</div>
+</div>
+ <div class="modal fade bs-example-modal-sm"
+     tabindex="-1"
+     role="dialog"
+     aria-labelledby="mySmallModalLabel"
+     aria-hidden="true"
+     id="session-destroyed-modal">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+
+            <div class="modal-header bordered-blue">
+                <h4 class="modal-title" id="mySmallModalLabel">Sesja</h4>
+            </div>
+            <div class="modal-body">
+                <p>
+                    Twoja sesja wygasła.</br>
+                    Zaloguj się ponownie.                </p>
+            </div>
+            <div class="modal-footer">
+                <a href="/login.php" class="btn btn-success">Ok</a>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div> <div class="modal fade bs-example-modal-sm"
+     tabindex="-1"
+     role="dialog"
+     aria-labelledby="mySmallModalLabel"
+     aria-hidden="true"
+     id="session-timeout-modal">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+
+            <div class="modal-header bordered-blue">
+                <h4 class="modal-title" id="mySmallModalLabel">Sesja</h4>
+            </div>
+            <div class="modal-body">
+                <p>
+                    Twoja sesja wygaśnie.<br>
+                    Niezapisane dane zostaną utracone.                </p>
+            </div>
+            <div class="modal-footer">
+                <a href="/logout.php" class="btn btn-success">Wyloguj</a>
+                <button type="button" class="btn btn-info" data-dismiss="modal">OK</button>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div>
+ <script type="text/javascript">
+  $('#session-counter').hide();
+  let documentTitle = document.title;
+    var sessionUpdater = new sessionUpdater('applicant');
+  sessionUpdater
+          .onInit(function() {
+           $('#session-counter').css('display', 'inline-block');
+           console.log('init called');
+          })
+          .onSessionDestroy(function() {
+           $('#session-timeout-modal').modal('hide');
+           $('#session-destroyed-modal').modal({
+            keyboard: false,
+            backdrop: 'static'
+           });
+          })
+          .onCountDown(function(updater) {
+           let counter = $('#session-counter-time');
+           let min = Math.floor(parseInt(updater.sessionLifeTime) / 60);
+           let sec = parseInt(updater.sessionLifeTime) % 60;
+           let text = min + ':' + (sec < 10 ? '0' : '') + sec;
+           counter.text(text);
+           if (min >= 1) {
+            counter.css('color', 'white');
+            document.title = documentTitle;
+           } else {
+            counter.css('color', 'red');
+            counter.css('font-size', '17px');
+            document.title = text;
+            $('#session-timeout-modal').modal({
+             keyboard: false,
+             backdrop: 'static'
+            });
+           }
+
+          })
+          .listen();
+   </script>
+<footer class="footer bg-white padding-10" style="position: relative; bottom: 0; width: 100%">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Przydatne linki</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <a href="dokumenty/Instrukcja_uzytkownika_systemuLSI_2025.pdf" target="_blank">
+                            Instrukcja użytkownika
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Regulamin_Uzytkownika_Systemu_LSI_w_NCBR.pdf?20250124" target="_blank">
+                            Regulamin użytkownika
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Deklaracja_dostepnosci_serwisu_LSI1.pdf" target="_blank">
+                            Deklaracja dostępności
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dokumenty/Polityka_cookies_LSI1_2025.pdf" target="_blank">
+                            Polityka cookies
+                        </a>
+                    </li>
+                </ul>
+                <div class="row social-icons text-center">
+                    <div class="col-xs-2">
+                        <a href="https://x.com/NCBR_pl" target="_blank" aria-label="Platforma X" title="Platforma X">
+                            <img src="img/social-media/twitter-24x24.svg" alt="Platforma X">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://www.linkedin.com/company/ncbr" target="_blank" aria-label="LinkedIn" title="LinkedIn">
+                            <img src="img/social-media/linkedin-24x24.svg" alt="LinkedIn">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://facebook.com/NCBiR" target="_blank" aria-label="Facebook" title="Facebook">
+                            <img src="img/social-media/facebook-24x24.svg" alt="Facebook">
+                        </a>
+                    </div>
+                    <div class="col-xs-2">
+                        <a href="https://www.youtube.com/channel/UCSwYM51VWLABKpUooM-enMg" target="_blank" aria-label="Youtube" title="Youtube">
+                            <img src="img/social-media/youtube-24x24.svg" alt="Youtube">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Punkt Kontaktowy</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <i class="fa fa-envelope-o"></i>
+                        <a href="mailto:info@ncbr.gov.pl">info@ncbr.gov.pl</a>
+                    </li>
+                    <li>
+                        <i class="fa fa-phone"></i>
+                        <a href="tel:+48 22 39 07 170">
+                            +48 22 39 07 170
+                        </a>
+                    </li>
+                    <li>
+                        <i class="fa fa-phone"></i>
+                        <a href="tel:+48 22 39 07 191">
+                            +48 22 39 07 191
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <h5><b>Obsługa generatora</b></h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <i class="fa fa-envelope-o"></i>
+                        <a href="mailto:generator@ncbr.gov.pl">generator@ncbr.gov.pl</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12">
+                <img src="img/ncbr_logo_nowe.png" alt="NCBR" class="img-responsive margin-top-10">
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const sideMenu = document.querySelector('.page-sidebar');
+    if (sideMenu) {
+        const footerRow = document.querySelector('footer');
+
+        function updateFooterWidth() {
+            const menuW = sideMenu.offsetWidth;
+            if (menuW > 0) {
+                footerRow.style.marginLeft = menuW + 'px';
+                footerRow.style.width = `calc(100% - ${ menuW }px)`;
+            } else {
+                footerRow.style.marginLeft = '0';
+                footerRow.style.width = '100%';
+            }
+        }
+
+        const ro = new ResizeObserver(updateFooterWidth);
+        ro.observe(sideMenu);
+
+        updateFooterWidth();
+    }
+</script>
+
+<a href="/botdeception.html" style='display:none'>login</a></body>
+</html>
