@@ -1,17 +1,8 @@
-import {
-  Card,
-  CardContent,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
-import { Separator } from "@/components/ui/separator";
+import Link from "next/link";
 
-function MysiteLogo({ size = "default" }: { size?: "default" | "small" }) {
-  const w = size === "small" ? 93 : 117;
-  const h = size === "small" ? 29 : 36;
+function MysiteLogo() {
   return (
-    <svg width={w} height={h} viewBox="0 0 117 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <svg width={117} height={36} viewBox="0 0 117 36" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M28.1247 4C28.7978 6.00815 30.3739 7.58426 32.382 8.2573C30.3739 8.93035 28.7978 10.5065 28.1247 12.5146C27.4517 10.5065 25.8756 8.93035 23.8674 8.2573C25.8756 7.58426 27.4517 6.00815 28.1247 4Z" fill="#171717"/>
       <path fillRule="evenodd" clipRule="evenodd" d="M21.0292 9.67641C24.1642 9.67641 26.7056 12.2178 26.7056 15.3528V21.0292C26.7056 24.1642 24.1642 26.7056 21.0292 26.7056H9.67641C6.54141 26.7056 4 24.1642 4 21.0292V9.67641H21.0292ZM16.7719 12.5146C15.9882 12.5146 15.3528 13.15 15.3528 13.9337V18.191C15.3528 18.9748 15.9882 19.6101 16.7719 19.6101C17.5557 19.6101 18.191 18.9748 18.191 18.191V13.9337C18.191 13.15 17.5557 12.5146 16.7719 12.5146ZM22.4483 12.5146C21.6646 12.5146 21.0292 13.15 21.0292 13.9337V18.191C21.0292 18.9748 21.6646 19.6101 22.4483 19.6101C23.2321 19.6101 23.8674 18.9748 23.8674 18.191V13.9337C23.8674 13.15 23.2321 12.5146 22.4483 12.5146Z" fill="#171717"/>
       <path d="M66.5145 24.0905C65.6802 24.0905 64.9429 23.9709 64.3027 23.7316C63.6624 23.4923 63.1353 23.1431 62.7214 22.6839C62.314 22.2247 62.0488 21.6686 61.926 21.0154L64.2833 20.5691C64.432 21.1059 64.6939 21.5069 65.069 21.772C65.4506 22.0307 65.9486 22.1601 66.563 22.1601C67.1838 22.1601 67.6753 22.0372 68.0375 21.7914C68.4061 21.5392 68.5905 21.2288 68.5905 20.8601C68.5905 20.5497 68.4708 20.2943 68.2315 20.0938C67.9922 19.8868 67.6236 19.7284 67.1256 19.6184L65.2728 19.2207C64.2509 19.0008 63.4878 18.6386 62.9833 18.1342C62.4789 17.6297 62.2267 16.9798 62.2267 16.1843C62.2267 15.5117 62.411 14.9297 62.7796 14.4382C63.1483 13.9466 63.6592 13.5651 64.3124 13.2935C64.972 13.0218 65.7352 12.886 66.6018 12.886C67.4231 12.886 68.1281 13.0024 68.7166 13.2352C69.3116 13.4681 69.7901 13.7947 70.1523 14.215C70.5209 14.6289 70.7764 15.1172 70.9187 15.6799L68.6681 16.1261C68.5452 15.7445 68.3221 15.4244 67.9987 15.1657C67.6753 14.9006 67.2194 14.768 66.6309 14.768C66.0941 14.768 65.6446 14.8876 65.2825 15.1269C64.9268 15.3597 64.7489 15.6605 64.7489 16.0291C64.7489 16.346 64.8686 16.6079 65.1078 16.8149C65.3471 17.0218 65.7416 17.1835 66.2914 17.2999L68.1345 17.688C69.1628 17.9078 69.9259 18.2603 70.4239 18.7454C70.9219 19.2304 71.1709 19.8545 71.1709 20.6176C71.1709 21.3032 70.9736 21.9078 70.5791 22.4317C70.1846 22.9491 69.6349 23.3565 68.93 23.654C68.2315 23.945 67.4264 24.0905 66.5145 24.0905Z" fill="#171717"/>
@@ -27,280 +18,77 @@ function MysiteLogo({ size = "default" }: { size?: "default" | "small" }) {
   );
 }
 
-function PageHeader({ pageNum, totalPages }: { pageNum: number; totalPages: number }) {
-  return (
-    <div className="flex items-center justify-between mb-4 flex-shrink-0">
-      <MysiteLogo size="small" />
-      <span className="text-xs text-muted-foreground font-medium">{pageNum} / {totalPages}</span>
-    </div>
-  );
-}
-
-function PageFooter() {
-  return (
-    <div className="mt-auto pt-3 flex items-center justify-between flex-shrink-0">
-      <span className="text-[10px] text-muted-foreground">Dokument poufny — przygotowany przez mysite.ai</span>
-      <span className="text-[10px] text-muted-foreground">mysite.ai &copy; 2025</span>
-    </div>
-  );
-}
-
-function SN({ n }: { n: string }) {
-  return (
-    <span className="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-[#0a0a0a] text-white text-xs font-bold mr-2.5 flex-shrink-0">{n}</span>
-  );
-}
+const documents = [
+  {
+    title: "White Bear Coffee",
+    desc: "Reklamy + QR kody, stories dla franczyzobiorców, dashboard centrali",
+    href: "/wbc-partnership",
+    pages: 4,
+    type: "Współpraca",
+  },
+  {
+    title: "Iwona Ulenberg",
+    desc: "Program partnerski — model prowizyjny, podział obowiązków",
+    href: "/iwona-partnership",
+    pages: 3,
+    type: "Partner",
+  },
+  {
+    title: "Sphinx / Aperitif",
+    desc: "Spersonalizowany marketing AI dla sieci lokali",
+    href: "/sphinx-partnership",
+    pages: 4,
+    type: "Współpraca",
+  },
+  {
+    title: "Wealthon",
+    desc: "Atrybucja od reklamy do paragonu, integracja z POS",
+    href: "/wealthon-partnership",
+    pages: 6,
+    type: "Partnerstwo",
+  },
+  {
+    title: "TRIP panel",
+    desc: "Prezentacja platformy analitycznej trip.info.pl",
+    href: "/trip-panel",
+    pages: 6,
+    type: "Prezentacja",
+  },
+];
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-zinc-100 py-10 flex flex-col items-center gap-10 font-sans print-wrapper">
-      {/* Print Button */}
-      <div className="no-print fixed top-6 right-6 z-50">
-        <button className="bg-[#0a0a0a] text-white px-6 py-2.5 rounded-full text-sm font-medium shadow-lg hover:bg-zinc-800 transition-colors cursor-pointer" id="printBtn">Drukuj / Zapisz PDF</button>
-        <script dangerouslySetInnerHTML={{ __html: `document.getElementById('printBtn').addEventListener('click', function() { window.print(); })` }} />
-      </div>
-
-      {/* ===== PAGE 1 — Cover ===== */}
-      <div className="a4-page">
-        <PageHeader pageNum={1} totalPages={5} />
-        <div className="flex-1 flex flex-col justify-center -mt-6">
-          <Badge variant="secondary" className="text-xs font-medium px-3 py-1 mb-5 bg-zinc-100 text-zinc-600 rounded-full w-fit">Strategia 3-miesięczna</Badge>
-          <h1 className="text-[40px] font-extrabold leading-[1.1] tracking-tight text-[#0a0a0a] mb-3">
-            Strategia działań<br/>dla <span className="gradient-text">Cumulus Hotel<br/>& Restaurant</span>
-          </h1>
-          <p className="text-lg text-zinc-500 max-w-[380px] leading-relaxed mt-1 mb-8">z wykorzystaniem platformy mysite.ai (Concierge)</p>
-          <Separator className="mb-8 max-w-[120px]" />
-          <div className="space-y-5">
-            <div>
-              <p className="text-xs text-zinc-400 uppercase tracking-widest font-semibold mb-1">Obiekt</p>
-              <p className="text-sm text-zinc-800 font-medium">Cumulus Hotel & Restaurant</p>
-              <p className="text-sm text-zinc-500">ul. Sportowa 3, Będzin</p>
-            </div>
-            <div className="flex gap-12">
-              <div>
-                <p className="text-xs text-zinc-400 uppercase tracking-widest font-semibold mb-1">Przygotowane przez</p>
-                <MysiteLogo size="small" />
-              </div>
-              <div>
-                <p className="text-xs text-zinc-400 uppercase tracking-widest font-semibold mb-1">Data</p>
-                <p className="text-sm text-zinc-800 font-medium">14.02.2026</p>
-              </div>
-            </div>
-          </div>
+    <div className="min-h-screen bg-zinc-100 flex items-center justify-center font-sans p-10">
+      <div className="w-full max-w-[700px]">
+        <div className="mb-10">
+          <MysiteLogo />
+          <h1 className="text-[28px] font-extrabold text-[#0a0a0a] mt-5 mb-2">Dokumenty</h1>
+          <p className="text-[14px] text-zinc-500">Propozycje współpracy, strategie i oferty partnerskie</p>
         </div>
-        <div className="flex gap-3 flex-wrap flex-shrink-0">
-          {["50 pokoi","Restauracja","7 sal konferencyjnych","Relax & Spa","Korty tenisowe"].map(i=>(
-            <Badge key={i} variant="outline" className="text-xs font-medium px-3 py-1.5 rounded-full border-zinc-200 text-zinc-500">{i}</Badge>
+
+        <div className="space-y-3">
+          {documents.map((doc) => (
+            <Link key={doc.href} href={doc.href} className="block">
+              <div className="rounded-2xl bg-white border border-zinc-200 p-5 hover:border-zinc-400 hover:shadow-md transition-all cursor-pointer group">
+                <div className="flex items-start justify-between gap-4">
+                  <div className="flex-1">
+                    <div className="flex items-center gap-2 mb-1">
+                      <h2 className="text-[16px] font-bold text-[#0a0a0a] group-hover:text-zinc-600 transition-colors">{doc.title}</h2>
+                      <span className="text-[10px] font-semibold uppercase tracking-wider bg-zinc-100 text-zinc-500 px-2 py-0.5 rounded-full">{doc.type}</span>
+                    </div>
+                    <p className="text-[13px] text-zinc-500">{doc.desc}</p>
+                  </div>
+                  <div className="text-right flex-shrink-0">
+                    <p className="text-[22px] font-black text-zinc-200">{doc.pages}</p>
+                    <p className="text-[10px] text-zinc-400">stron</p>
+                  </div>
+                </div>
+              </div>
+            </Link>
           ))}
         </div>
-        <PageFooter />
-      </div>
 
-      {/* ===== PAGE 2 — Kontekst + Cele ===== */}
-      <div className="a4-page">
-        <PageHeader pageNum={2} totalPages={5} />
-        <div className="flex-1 min-h-0">
-          <h2 className="text-xl font-extrabold text-[#0a0a0a] mb-4">O Państwa obiekcie i naszym narzędziu</h2>
-          <Card className="mb-4 border-zinc-100 shadow-none bg-zinc-50/50">
-            <CardHeader className="pb-1 pt-3 px-4"><CardTitle className="text-[13px] font-semibold text-zinc-800 flex items-center gap-2"><span className="w-2 h-2 rounded-full bg-[#0a0a0a] inline-block"/>Cumulus Hotel & Restaurant</CardTitle></CardHeader>
-            <CardContent className="px-4 pb-3">
-              <p className="text-[12px] leading-relaxed text-zinc-600">Trzygwiazdkowy obiekt w Będzinie przy ul. Sportowej 3 z 50 pokojami, nagrodzoną restauracją (najlepsza w powiecie), 7 salami konferencyjnymi (20–120 osób), strefą Relax & Spa i kortami tenisowymi. Hasło: <span className="font-semibold text-zinc-800">„Twój drugi dom, Twoje drugie biuro"</span>.</p>
-            </CardContent>
-          </Card>
-          <Card className="mb-4 border-zinc-100 shadow-none bg-zinc-50/50">
-            <CardHeader className="pb-1 pt-3 px-4"><CardTitle className="text-[13px] font-semibold text-zinc-800 flex items-center gap-2"><span className="w-2 h-2 rounded-full bg-[#a0c4ff] inline-block"/>Co robi mysite.ai?</CardTitle></CardHeader>
-            <CardContent className="px-4 pb-3">
-              <p className="text-[12px] leading-relaxed text-zinc-600">To Wasz nowy, wirtualny pracownik od marketingu. Samodzielnie przygotowuje posty na Facebooka i Instagrama, tworzy grafiki, prowadzi reklamy i pomaga zdobywać nowych klientów. Państwo tylko akceptują gotowe materiały — nie trzeba niczego pisać od zera.</p>
-            </CardContent>
-          </Card>
-          <h3 className="text-base font-bold text-[#0a0a0a] mb-3">Co chcemy osiągnąć w ciągu 3 miesięcy?</h3>
-          <div className="space-y-2">
-            {[
-              {icon:"01",title:"Więcej gości z okolicy w restauracji",desc:"Żeby mieszkańcy Będzina i okolic przychodzili regularnie — nie tylko na okazje, ale też na codzienne obiady."},
-              {icon:"02",title:"Wypełnione sale konferencyjne",desc:"Żeby firmy z regionu wiedziały o Państwa salach i rezerwowały je na szkolenia i spotkania."},
-              {icon:"03",title:"Lepsza relacja z gośćmi hotelu",desc:"Żeby goście hotelowi chętniej korzystali z restauracji, SPA i wracali ponownie."},
-              {icon:"04",title:"Wyniki, które widać w liczbach",desc:"Żeby po 3 miesiącach było jasne: ile osób zobaczyło reklamy, ile zadzwoniło, ile przyszło."},
-              {icon:"05",title:"Nowa strona = nowe otwarcie",desc:"Wykorzystanie zmiany strony internetowej i sesji zdjęciowej do wzmocnienia wizerunku."},
-            ].map(item=>(
-              <div key={item.icon} className="flex items-start gap-2.5 p-2 rounded-lg">
-                <span className="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-[#0a0a0a] text-white text-xs font-bold flex-shrink-0">{item.icon}</span>
-                <div><p className="text-[12px] font-semibold text-zinc-800">{item.title}</p><p className="text-[11px] text-zinc-500 leading-snug">{item.desc}</p></div>
-              </div>
-            ))}
-          </div>
-        </div>
-        <PageFooter />
-      </div>
-
-      {/* ===== PAGE 3 — Strategia 1-5 ===== */}
-      <div className="a4-page">
-        <PageHeader pageNum={3} totalPages={5} />
-        <div className="flex-1 min-h-0">
-          <h2 className="text-xl font-extrabold text-[#0a0a0a] mb-4">Co dokładnie zrobimy — krok po kroku</h2>
-
-          <div className="mb-4">
-            <div className="flex items-start mb-1.5"><SN n="1"/><h3 className="text-[13px] font-bold text-[#0a0a0a] pt-1">Uruchamiamy mysite.ai — Wasz nowy pracownik od marketingu</h3></div>
-            <p className="text-[12px] leading-relaxed text-zinc-600 ml-[38px]">Konfigurujemy system pod Państwa obiekt: restaurację, pokoje, sale, SPA. Od tego momentu posty, grafiki i reklamy powstają automatycznie.</p>
-            <div className="ml-[38px] mt-2 gradient-bg rounded-lg px-3 py-1.5"><p className="text-[11px] text-zinc-700 font-medium">Państwo tylko akceptują gotowe materiały — nie trzeba nic pisać samemu.</p></div>
-          </div>
-
-          <div className="mb-4">
-            <div className="flex items-start mb-1.5"><SN n="2"/><h3 className="text-[13px] font-bold text-[#0a0a0a] pt-1">Trzy osobne przekazy dla trzech grup klientów</h3></div>
-            <div className="ml-[38px] grid grid-cols-3 gap-2">
-              {[{l:"Restauracja",d:"Mieszkańcy okolicy — niedzielne obiady, lunche, kolacje tematyczne",c:"bg-purple-50 border-purple-100"},{l:"Hotel",d:"Podróżni — pokoje, SPA, atrakcje regionu, zamek",c:"bg-blue-50 border-blue-100"},{l:"Sale i szkolenia",d:"Firmy z regionu — szkolenia, spotkania, konferencje",c:"bg-green-50 border-green-100"}].map(s=>(
-                <div key={s.l} className={`rounded-xl p-2.5 border ${s.c}`}><p className="text-[11px] font-bold text-zinc-800 mb-0.5">{s.l}</p><p className="text-[10px] text-zinc-500 leading-relaxed">{s.d}</p></div>
-              ))}
-            </div>
-          </div>
-
-          <div className="mb-4">
-            <div className="flex items-start mb-1.5"><SN n="3"/><h3 className="text-[13px] font-bold text-[#0a0a0a] pt-1">Regularne posty na Facebooku i Instagramie</h3></div>
-            <div className="ml-[38px] grid grid-cols-4 gap-2">
-              {[{n:"3–4",l:"posty / tydzień"},{n:"2",l:"o restauracji"},{n:"1",l:"o hotelu"},{n:"1",l:"o salach"}].map(s=>(
-                <div key={s.l} className="text-center rounded-xl bg-zinc-50 p-2 border border-zinc-100"><p className="text-base font-extrabold text-[#0a0a0a]">{s.n}</p><p className="text-[10px] text-zinc-400 font-medium">{s.l}</p></div>
-              ))}
-            </div>
-            <p className="text-[11px] text-zinc-500 ml-[38px] mt-1.5">Posty planowane z wyprzedzeniem. Państwo dostają je do akceptacji — jedno kliknięcie i gotowe.</p>
-          </div>
-
-          <div className="mb-4">
-            <div className="flex items-start mb-1.5"><SN n="4"/><h3 className="text-[13px] font-bold text-[#0a0a0a] pt-1">Płatne reklamy na Facebooku dla mieszkańców okolicy</h3></div>
-            <p className="text-[11px] text-zinc-500 ml-[38px] mb-1.5">Reklamy wyświetlane osobom w promieniu 15–20 km: Będzin, Sosnowiec, Dąbrowa G., Katowice.</p>
-            <div className="ml-[38px] space-y-1">
-              {[{m:"Miesiąc 1",t:"Budujemy rozpoznawalność",d:"Ludzie dowiadują się o restauracji i nagrodzie za najlepszą kuchnię w regionie.",c:"border-l-purple-400"},{m:"Miesiąc 2",t:"Zapraszamy na obiady",d:"Konkretne zaproszenia: niedzielne obiady, menu dnia, promocja pierwszej wizyty.",c:"border-l-blue-400"},{m:"Miesiąc 3",t:"Docieramy do firm",d:"Reklamy do osób decyzyjnych w firmach — sale szkoleniowe, catering, pakiety.",c:"border-l-green-400"}].map(c=>(
-                <div key={c.m} className={`border-l-[3px] ${c.c} pl-3 py-1`}><p className="text-[11px] font-bold text-zinc-800">{c.m} <span className="font-normal text-zinc-400">— {c.t}</span></p><p className="text-[10px] text-zinc-500">{c.d}</p></div>
-              ))}
-            </div>
-          </div>
-
-          <div>
-            <div className="flex items-start mb-1.5"><SN n="5"/><h3 className="text-[13px] font-bold text-[#0a0a0a] pt-1">Nowa strona internetowa = nowe otwarcie</h3></div>
-            <p className="text-[11px] text-zinc-500 ml-[38px] mb-1.5">Zmiana strony to idealny moment, żeby pokazać się od najlepszej strony.</p>
-            <div className="ml-[38px] grid grid-cols-2 gap-2">
-              {["Profesjonalna sesja zdjęciowa — dania, pokoje, sale, SPA","Jednolity, atrakcyjny wygląd we wszystkich materiałach","Nowe zdjęcia zasilają posty i reklamy automatycznie","Strona i Facebook mówią jednym, spójnym głosem"].map((item,i)=>(
-                <div key={i} className="flex items-start gap-1.5 text-[11px] text-zinc-600"><span className="w-1.5 h-1.5 rounded-full bg-zinc-300 mt-1 flex-shrink-0"/>{item}</div>
-              ))}
-            </div>
-          </div>
-        </div>
-        <PageFooter />
-      </div>
-
-      {/* ===== PAGE 4 — Strategia 6-10 ===== */}
-      <div className="a4-page">
-        <PageHeader pageNum={4} totalPages={5} />
-        <div className="flex-1 min-h-0">
-          <p className="text-sm text-zinc-400 mb-4 italic">ciąg dalszy planu działań</p>
-
-          <div className="mb-4">
-            <div className="flex items-start mb-1.5"><SN n="6"/><h3 className="text-[13px] font-bold text-[#0a0a0a] pt-1">Restauracja otwarta dla wszystkich — nie tylko dla hotelowych gości</h3></div>
-            <p className="text-[11px] text-zinc-500 ml-[38px] mb-1.5">Wielu mieszkańców nie wie, że mogą przyjść na obiad bez nocowania. Zmieniamy to.</p>
-            <div className="ml-[38px] flex flex-wrap gap-2">
-              {["Niedzielne obiady rodzinne","Lunche w tygodniu","Wieczory tematyczne","Najlepsza restauracja w regionie"].map((it,idx)=>(
-                <Badge key={idx} variant="secondary" className="text-[10px] font-medium rounded-full px-2.5 py-0.5 bg-zinc-100 text-zinc-600">{it}</Badge>
-              ))}
-            </div>
-            <div className="ml-[38px] mt-1.5 gradient-bg rounded-lg px-3 py-1.5"><p className="text-[10.5px] text-zinc-700 font-medium">Cel: żeby ludzie przychodzili regularnie, nie tylko raz na rok.</p></div>
-          </div>
-
-          <div className="mb-4">
-            <div className="flex items-start mb-1.5"><SN n="7"/><h3 className="text-[13px] font-bold text-[#0a0a0a] pt-1">Sale konferencyjne — oferta skierowana do firm</h3></div>
-            <p className="text-[11px] text-zinc-500 ml-[38px] mb-1.5">7 sal o różnej wielkości to duży atut. Firmy muszą się o nich dowiedzieć.</p>
-            <div className="ml-[38px] grid grid-cols-2 gap-2">
-              {["Artykuły: dlaczego warto szkolić się w Cumulus","Gotowa oferta PDF do pobrania ze strony","Reklamy do właścicieli firm i kierowników","Pokazanie cateringu, sprzętu i elastyczności sal"].map((item,i)=>(
-                <div key={i} className="flex items-start gap-1.5 text-[11px] text-zinc-600 bg-zinc-50 rounded-lg p-1.5"><span className="text-zinc-400 mt-px">→</span>{item}</div>
-              ))}
-            </div>
-          </div>
-
-          <div className="mb-4">
-            <div className="flex items-start mb-1.5"><SN n="8"/><h3 className="text-[13px] font-bold text-[#0a0a0a] pt-1">Mierzenie wyników — wiedzą Państwo co działa</h3></div>
-            <p className="text-[11px] text-zinc-500 ml-[38px] mb-1.5">Co 2 tygodnie otrzymują Państwo prosty raport z odpowiedziami na pytania:</p>
-            <div className="ml-[38px] grid grid-cols-5 gap-2">
-              {[{l:"Ile osób",s:"zobaczyło posty"},{l:"Ile osób",s:"kliknęło reklamy"},{l:"Ile osób",s:"zapytało o rezerwację"},{l:"Ile osób",s:"odwiedziło stronę"},{l:"Ilu nowych",s:"obserwujących"}].map(k=>(
-                <div key={k.s} className="text-center rounded-xl border border-zinc-100 p-2"><p className="text-xs font-bold text-[#0a0a0a]">{k.l}</p><p className="text-[10px] text-zinc-400">{k.s}</p></div>
-              ))}
-            </div>
-            <p className="text-[11px] text-zinc-500 ml-[38px] mt-1.5">Po pierwszym miesiącu — wspólna rozmowa i dostosowanie działań do wyników.</p>
-          </div>
-
-          <div className="mb-4">
-            <div className="flex items-start mb-1.5"><SN n="9"/><h3 className="text-[13px] font-bold text-[#0a0a0a] pt-1">Profesjonalne zdjęcia — jedno do wielu zastosowań</h3></div>
-            <div className="ml-[38px] flex flex-wrap gap-2">
-              {["Restauracja i dania flagowe","Sale w różnych układach","Pokoje i apartamenty","Strefa SPA","Otoczenie obiektu"].map((it,idx)=>(
-                <div key={idx} className="text-[10px] text-zinc-600 bg-zinc-50 border border-zinc-100 rounded-full px-2.5 py-1 font-medium">{it}</div>
-              ))}
-            </div>
-            <p className="text-[11px] text-zinc-500 ml-[38px] mt-1.5">Jedna sesja zdjęciowa dostarcza materiały na miesiące postów i reklam.</p>
-          </div>
-
-          <div>
-            <div className="flex items-start mb-1.5"><SN n="10"/><h3 className="text-[13px] font-bold text-[#0a0a0a] pt-1">Harmonogram — co i kiedy się wydarzy</h3></div>
-            <div className="ml-[38px] space-y-0">
-              {[{t:"Tydzień 1–2",d:"Konfiguracja mysite.ai, pierwsze posty, start reklam dla mieszkańców."},{t:"Tydzień 3–4",d:"Sesja zdjęciowa, dopasowanie reklam na podstawie pierwszych wyników, pierwszy raport."},{t:"Miesiąc 2",d:"Pełna automatyzacja postów, reklamy skierowane do firm, stała komunikacja restauracji."},{t:"Miesiąc 3",d:"Ponowne dotarcie do zainteresowanych, podsumowanie wyników, propozycja dalszych działań."}].map((item,i)=>(
-                <div key={i} className="timeline-item">
-                  <div className="timeline-dot"/>
-                  <div className="pb-2"><p className="text-[11px] font-bold text-zinc-800">{item.t}</p><p className="text-[10px] text-zinc-500">{item.d}</p></div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-        <PageFooter />
-      </div>
-
-      {/* ===== PAGE 5 — Podsumowanie ===== */}
-      <div className="a4-page">
-        <PageHeader pageNum={5} totalPages={5} />
-        <div className="flex-1 min-h-0">
-          <h2 className="text-xl font-extrabold text-[#0a0a0a] mb-4">Państwa potrzeby — nasze rozwiązania</h2>
-          <div className="space-y-2">
-            {[
-              {cel:"Chcemy więcej gości z okolicy",rozw:"Regularne posty + reklamy na Facebooku dla mieszkańców w promieniu 20 km.",icon:"🎯"},
-              {cel:"Sale konferencyjne stoją puste",rozw:"Osobna komunikacja i reklamy skierowane do właścicieli firm i kierowników.",icon:"🏢"},
-              {cel:"Facebook nie przynosi efektów",rozw:"Stały harmonogram postów + wsparcie płatnymi reklamami z konkretnym celem.",icon:"📊"},
-              {cel:"Chcemy widzieć konkretne liczby",rozw:"Przejrzysty raport co 2 tygodnie — ile osób zobaczyło, kliknęło, zadzwoniło.",icon:"📈"},
-              {cel:"Zmieniamy stronę internetową",rozw:"Sesja zdjęciowa + nowe materiały, które zasilą stronę, Facebooka i reklamy.",icon:"🌐"},
-              {cel:"Potrzebujemy planu na 3 miesiące",rozw:"Jasny harmonogram z konkretnymi krokami i terminami.",icon:"📅"},
-            ].map((item,i)=>(
-              <Card key={i} className="border-zinc-100 shadow-none">
-                <CardContent className="p-2.5 flex items-start gap-2.5">
-                  <span className="text-base mt-0.5">{item.icon}</span>
-                  <div className="flex-1">
-                    <div className="flex items-start justify-between gap-3">
-                      <div><p className="text-[12px] font-semibold text-zinc-800">{item.cel}</p><p className="text-[11px] text-zinc-500 leading-snug">{item.rozw}</p></div>
-                      <Badge variant="secondary" className="text-[9px] font-medium bg-green-50 text-green-700 rounded-full flex-shrink-0 mt-0.5">Nasze rozwiązanie</Badge>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-        </div>
-
-        <Separator className="my-3 flex-shrink-0" />
-
-        <Card className="border-0 shadow-none bg-[#0a0a0a] text-white flex-shrink-0">
-          <CardContent className="p-4">
-            <p className="text-[13px] leading-relaxed font-medium">
-              Naszym celem jest przejście od przypadkowego wrzucania postów do{" "}
-              <span className="gradient-text font-bold">sprawdzonego systemu, który regularnie przyciąga klientów</span>{" "}
-              — a Państwo widzą to w liczbach.
-            </p>
-          </CardContent>
-        </Card>
-
-        <div className="mt-auto pt-3 flex items-end justify-between flex-shrink-0">
-          <div>
-            <MysiteLogo size="small" />
-            <p className="text-[10px] text-muted-foreground mt-1">Dokument poufny — przygotowany przez mysite.ai</p>
-          </div>
-          <div className="text-right">
-            <p className="text-xs text-zinc-400">Gotowi do wdrożenia?</p>
-            <p className="text-sm font-bold text-[#0a0a0a]">m.skoczek@mysite.ai</p>
-            <p className="text-[10px] text-muted-foreground mt-1">mysite.ai &copy; 2025</p>
-          </div>
-        </div>
+        <p className="text-[11px] text-zinc-400 mt-8 text-center">mysite.ai &copy; 2026 — dokumenty poufne</p>
       </div>
     </div>
   );
