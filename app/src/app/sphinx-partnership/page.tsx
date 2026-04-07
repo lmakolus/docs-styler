@@ -38,7 +38,7 @@ function PageHeader({ pageNum, totalPages }: { pageNum: number; totalPages: numb
 function PageFooter() {
   return (
     <div className="mt-auto pt-4 flex items-center justify-between flex-shrink-0">
-      <span className="text-[10px] text-zinc-400">Dokument poufny — mysite.ai</span>
+      <span className="text-[10px] text-zinc-400">Dokument poufny - mysite.ai</span>
       <span className="text-[10px] text-zinc-400">mysite.ai &copy; 2026</span>
     </div>
   );
@@ -52,7 +52,7 @@ export default function SphinxPartnershipPage() {
         <script dangerouslySetInnerHTML={{ __html: `document.getElementById('printBtn').addEventListener('click', function() { window.print(); })` }} />
       </div>
 
-      {/* ===== PAGE 1 — Problem + Rozwiązanie ===== */}
+      {/* ===== PAGE 1 - Problem + Rozwiązanie ===== */}
       <div className="a4-page">
         <PageHeader pageNum={1} totalPages={4} />
         <div className="flex-1 flex flex-col">
@@ -74,7 +74,7 @@ export default function SphinxPartnershipPage() {
           <div className="rounded-2xl bg-[#0a0a0a] text-white p-6 mb-6">
             <p className="text-[16px] font-bold mb-3">Każdy lokal Sphinx działa w innym kontekście</p>
             <p className="text-[13px] text-zinc-400 leading-relaxed">
-              Inaczej się reklamuje lokal w centrum dużego miasta, inaczej w małym miasteczku, inaczej obok hoteli, galerii czy uczelni. Jedna strategia reklamowa na wszystkie lokale oznacza, że żaden nie jest reklamowany optymalnie. Ale ręczne tworzenie strategii pod każdy lokal osobno — to za dużo roboty.
+              Inaczej się reklamuje lokal w centrum dużego miasta, inaczej w małym miasteczku, inaczej obok hoteli, galerii czy uczelni. Jedna strategia reklamowa na wszystkie lokale oznacza, że żaden nie jest reklamowany optymalnie. Ale ręczne tworzenie strategii pod każdy lokal osobno - to za dużo roboty.
             </p>
           </div>
 
@@ -95,7 +95,7 @@ export default function SphinxPartnershipPage() {
 
           <h2 className="text-[20px] font-extrabold text-[#0a0a0a] leading-tight mb-3">AI, które rozumie kontekst każdego lokalu</h2>
           <p className="text-[13px] text-zinc-600 leading-relaxed mb-5">
-            Nasz system automatycznie analizuje lokalizację, otoczenie i grupę docelową każdego lokalu — i na tej podstawie tworzy spersonalizowaną strategię reklamową. Inny przekaz, inne targetowanie, inny budżet. Automatycznie, bez ręcznej pracy.
+            Nasz system automatycznie analizuje lokalizację, otoczenie i grupę docelową każdego lokalu - i na tej podstawie tworzy spersonalizowaną strategię reklamową. Inny przekaz, inne targetowanie, inny budżet. Automatycznie, bez ręcznej pracy.
           </p>
 
           <div className="rounded-2xl border-2 border-[#0a0a0a] p-5">
@@ -111,7 +111,7 @@ export default function SphinxPartnershipPage() {
         <PageFooter />
       </div>
 
-      {/* ===== PAGE 2 — Jak to działa + Multi-location ===== */}
+      {/* ===== PAGE 2 - Jak to działa + Multi-location ===== */}
       <div className="a4-page">
         <PageHeader pageNum={2} totalPages={4} />
         <div className="flex-1 flex flex-col">
@@ -134,12 +134,12 @@ export default function SphinxPartnershipPage() {
               {
                 n: "03",
                 t: "Automatycznie tworzy reklamy i kreacje",
-                d: "AI generuje treści postów, grafiki i konfiguruje kampanie na Facebooku i Instagramie — dopasowane do kontekstu każdego lokalu. Bez ręcznej pracy.",
+                d: "AI generuje treści postów, grafiki i konfiguruje kampanie na Facebooku i Instagramie - dopasowane do kontekstu każdego lokalu. Bez ręcznej pracy.",
               },
               {
                 n: "04",
                 t: "Uczy się i optymalizuje",
-                d: "Algorytm na bieżąco analizuje wyniki i poprawia kampanie. Z czasem reklamy są coraz tańsze i skuteczniejsze — dla każdego lokalu osobno.",
+                d: "Algorytm na bieżąco analizuje wyniki i poprawia kampanie. Z czasem reklamy są coraz tańsze i skuteczniejsze - dla każdego lokalu osobno.",
               },
             ].map((item) => (
               <div key={item.n} className="flex items-start gap-4">
@@ -165,7 +165,7 @@ export default function SphinxPartnershipPage() {
             {[
               ["Jeden panel", "Wszystkie lokale, posty i kampanie w jednym miejscu"],
               ["Lokalne społeczności", "Każdy lokal buduje własną społeczność na IG i FB"],
-              ["Lepszy zasięg", "Algorytmy faworyzują lokalne treści — więcej osób widzi posty"],
+              ["Lepszy zasięg", "Algorytmy faworyzują lokalne treści - więcej osób widzi posty"],
             ].map(([title, desc], i) => (
               <div key={i} className="rounded-xl bg-zinc-50 border border-zinc-100 p-4">
                 <p className="text-[13px] font-bold text-zinc-800 mb-1">{title}</p>
@@ -177,7 +177,7 @@ export default function SphinxPartnershipPage() {
         <PageFooter />
       </div>
 
-      {/* ===== PAGE 3 — Lokalne strony + Strategia ===== */}
+      {/* ===== PAGE 3 - Lokalne strony + Strategia ===== */}
       <div className="a4-page">
         <PageHeader pageNum={3} totalPages={4} />
         <div className="flex-1 flex flex-col">
@@ -185,7 +185,7 @@ export default function SphinxPartnershipPage() {
           <p className="text-[11px] uppercase tracking-[0.2em] text-zinc-400 font-semibold mb-4">Dodatkowa wartość</p>
           <h2 className="text-[24px] font-extrabold text-[#0a0a0a] leading-tight mb-3">Lokalna strona dla każdego lokalu</h2>
           <p className="text-[13px] text-zinc-600 leading-relaxed mb-5">
-            Dla każdego Sphinxa tworzymy lokalną stronę w stylu Linktree — z menu, promocjami, wydarzeniami i linkami do zamówień. Każda strona ma własną analitykę: ile osób weszło, co kliknęło, skąd przyszło.
+            Dla każdego Sphinxa tworzymy lokalną stronę w stylu Linktree - z menu, promocjami, wydarzeniami i linkami do zamówień. Każda strona ma własną analitykę: ile osób weszło, co kliknęło, skąd przyszło.
           </p>
 
           <div className="grid grid-cols-2 gap-3 mb-6">
@@ -193,7 +193,7 @@ export default function SphinxPartnershipPage() {
               ["Konwersje z reklam", "Ile osób trafiło na stronę z kampanii FB/IG i co zrobiły"],
               ["Kliknięcia w wydarzenia", "Każdy klik w menu, event czy promocję jest zliczany"],
               ["Porównanie lokali", "Raporty pokazują które lokale mają lepsze wyniki i dlaczego"],
-              ["Źródła ruchu", "Reklama, post organiczny, Google czy link w bio — wiemy skąd"],
+              ["Źródła ruchu", "Reklama, post organiczny, Google czy link w bio - wiemy skąd"],
             ].map(([title, desc], i) => (
               <div key={i} className="rounded-xl bg-zinc-50 border border-zinc-100 p-4">
                 <p className="text-[13px] font-bold text-zinc-800 mb-1">{title}</p>
@@ -217,28 +217,28 @@ export default function SphinxPartnershipPage() {
 
           <div className="rounded-2xl bg-[#0a0a0a] text-white p-5 flex-shrink-0">
             <p className="text-[13px] leading-relaxed font-medium">
-              Każdy lokal ma własny profil, własne reklamy AI, własną stronę z analityką — a Sphinx widzi wszystko w jednym panelu i porównuje wyniki między lokalami.
+              Każdy lokal ma własny profil, własne reklamy AI, własną stronę z analityką - a Sphinx widzi wszystko w jednym panelu i porównuje wyniki między lokalami.
             </p>
           </div>
         </div>
         <PageFooter />
       </div>
 
-      {/* ===== PAGE 4 — Pilot + Kontakt ===== */}
+      {/* ===== PAGE 4 - Pilot + Kontakt ===== */}
       <div className="a4-page">
         <PageHeader pageNum={4} totalPages={4} />
         <div className="flex-1 flex flex-col">
 
           <p className="text-[11px] uppercase tracking-[0.2em] text-zinc-400 font-semibold mb-4">Propozycja pilota</p>
           <h2 className="text-[24px] font-extrabold text-[#0a0a0a] leading-tight mb-2">Przetestujmy to razem.</h2>
-          <p className="text-[15px] text-zinc-500 mb-8">Bez ryzyka, bez kosztów — 3 miesiące na 2–3 lokale.</p>
+          <p className="text-[15px] text-zinc-500 mb-8">Bez ryzyka, bez kosztów - 3 miesiące na 2-3 lokale.</p>
 
           <div className="rounded-2xl bg-[#0a0a0a] text-white p-6 mb-6">
             <p className="text-[11px] uppercase tracking-[0.15em] text-zinc-500 font-semibold mb-3">Co proponujemy</p>
             <div className="space-y-4">
               {[
-                ["3 miesiące za darmo", "Pełny dostęp do mysite.ai dla wybranych lokali — bez opłat, bez zobowiązań."],
-                ["2–3 lokale w różnych lokalizacjach", "Np. duże miasto + małe miasto + lokal przy hotelu — żeby zobaczyć różnicę w strategiach AI."],
+                ["3 miesiące za darmo", "Pełny dostęp do mysite.ai dla wybranych lokali - bez opłat, bez zobowiązań."],
+                ["2-3 lokale w różnych lokalizacjach", "Np. duże miasto + małe miasto + lokal przy hotelu - żeby zobaczyć różnicę w strategiach AI."],
                 ["Spersonalizowane kampanie dla każdego", "AI stworzy oddzielną strategię, treści i reklamy dopasowane do kontekstu każdego lokalu."],
                 ["Cotygodniowe raporty", "Przejrzyste wyniki: zasięg, zaangażowanie, kliknięcia, porównanie między lokalami."],
               ].map(([title, desc], i) => (
@@ -257,7 +257,7 @@ export default function SphinxPartnershipPage() {
           <div className="grid grid-cols-3 gap-3 mb-6">
             {[
               ["Personalizacja działa", "Reklamy dopasowane do lokalu mają lepsze wyniki niż generyczne kampanie"],
-              ["AI skaluje się", "Ten sam system obsłuży 3 lokale i 30 — bez dodatkowej pracy"],
+              ["AI skaluje się", "Ten sam system obsłuży 3 lokale i 30 - bez dodatkowej pracy"],
               ["Wiele profili = wzrost", "Osobne profile na IG/FB budują silniejsze lokalne społeczności"],
             ].map(([title, desc], i) => (
               <div key={i} className="rounded-xl border border-zinc-200 p-4">
@@ -272,10 +272,10 @@ export default function SphinxPartnershipPage() {
 
           <div className="grid grid-cols-4 gap-3">
             {[
-              "Krótki call — omawiamy szczegóły",
-              "Wybieramy 2–3 lokale do pilota",
+              "Krótki call - omawiamy szczegóły",
+              "Wybieramy 2-3 lokale do pilota",
               "Konfigurujemy system i startujemy",
-              "Po 3 miesiącach — wyniki i decyzja",
+              "Po 3 miesiącach - wyniki i decyzja",
             ].map((item, i) => (
               <Card key={i} className="border-zinc-100 shadow-none">
                 <CardContent className="p-3.5">
@@ -290,7 +290,7 @@ export default function SphinxPartnershipPage() {
         <div className="rounded-2xl bg-[#0a0a0a] text-white p-5 flex items-center justify-between flex-shrink-0 mt-4">
           <div>
             <MysiteLogo size="small" color="#ffffff" />
-            <p className="text-[10px] text-zinc-500 mt-1.5">Dokument poufny — mysite.ai &copy; 2026</p>
+            <p className="text-[10px] text-zinc-500 mt-1.5">Dokument poufny - mysite.ai &copy; 2026</p>
           </div>
           <div className="text-right">
             <p className="text-[11px] text-zinc-500 mb-0.5">Porozmawiajmy o szczegółach</p>

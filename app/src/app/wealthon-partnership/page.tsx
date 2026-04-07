@@ -40,7 +40,7 @@ function PageHeader({ pageNum, totalPages }: { pageNum: number; totalPages: numb
 function PageFooter() {
   return (
     <div className="mt-auto pt-3 flex items-center justify-between flex-shrink-0">
-      <span className="text-[10px] text-muted-foreground">Dokument poufny — przygotowany przez mysite.ai</span>
+      <span className="text-[10px] text-muted-foreground">Dokument poufny - przygotowany przez mysite.ai</span>
       <span className="text-[10px] text-muted-foreground">mysite.ai &copy; 2026</span>
     </div>
   );
@@ -60,16 +60,16 @@ export default function WealthonPage() {
         <script dangerouslySetInnerHTML={{ __html: `document.getElementById('printBtn').addEventListener('click', function() { window.print(); })` }} />
       </div>
 
-      {/* ===== PAGE 1 — Cover + Kim jestesmy ===== */}
+      {/* ===== PAGE 1 - Cover + Kim jestesmy ===== */}
       <div className="a4-page">
         <PageHeader pageNum={1} totalPages={6} />
         <div className="flex-1 flex flex-col">
-          {/* Hero — tytuł + zdjęcie zespołu */}
+          {/* Hero - tytuł + zdjęcie zespołu */}
           <Badge variant="secondary" className="text-xs font-medium px-3 py-1 mb-4 bg-zinc-100 text-zinc-600 rounded-full w-fit">Propozycja partnerstwa</Badge>
           <h1 className="text-[36px] font-extrabold leading-[1.1] tracking-tight text-[#0a0a0a] mb-2">
             <span className="gradient-text">mysite.ai</span> x Wealthon
           </h1>
-          <p className="text-[13px] text-zinc-500 leading-relaxed mb-5">Dwa produkty, jeden klient — razem domykamy cykl od reklamy do paragonu.</p>
+          <p className="text-[13px] text-zinc-500 leading-relaxed mb-5">Dwa produkty, jeden klient - razem domykamy cykl od reklamy do paragonu.</p>
 
           <Separator className="mb-5" />
 
@@ -81,7 +81,7 @@ export default function WealthonPage() {
                 "Automatyczne posty na FB i IG",
                 "Reklamy lokalne z hiper-targetowaniem",
                 "Generowanie grafik i treści AI",
-                "Klient tylko akceptuje — zero pracy",
+                "Klient tylko akceptuje - zero pracy",
               ].map((item, i) => (
                 <div key={i} className="flex items-start gap-2 text-[11px] text-zinc-600">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#c8b6ff] mt-1 flex-shrink-0" />
@@ -138,7 +138,7 @@ export default function WealthonPage() {
         {/* Wspólny klient */}
         <Card className="border-zinc-100 shadow-none bg-zinc-50/50 flex-shrink-0 mb-2">
           <CardContent className="p-2.5">
-            <p className="text-[11px] text-zinc-600"><span className="font-semibold text-zinc-800">Wspólny klient:</span> Celujemy w tę samą grupę — małe i średnie restauracje, bistro, kawiarnie, food trucki. Wealthon daje im POS i finansowanie. My dajemy marketing i klientów.</p>
+            <p className="text-[11px] text-zinc-600"><span className="font-semibold text-zinc-800">Wspólny klient:</span> Celujemy w tę samą grupę - małe i średnie restauracje, bistro, kawiarnie, food trucki. Wealthon daje im POS i finansowanie. My dajemy marketing i klientów.</p>
           </CardContent>
         </Card>
 
@@ -151,18 +151,18 @@ export default function WealthonPage() {
             </div>
             <div className="flex-1">
               <p className="text-[10px] font-bold text-zinc-800 mb-0.5">Budujemy też: trip.info.pl</p>
-              <p className="text-[10px] text-zinc-500 leading-relaxed">Równolegle rozwijamy platformę analityczną opartą o 67 źródeł danych — dane płatnicze, GSM, turystyczne, transportowe i eventowe. Analizujemy jak ludzie przemieszczają się po Polsce. Docelowo te dane pozwolą jeszcze precyzyjniej targetować reklamy i ściągać klientów do biznesów MŚP.</p>
+              <p className="text-[10px] text-zinc-500 leading-relaxed">Równolegle rozwijamy platformę analityczną opartą o 67 źródeł danych - dane płatnicze, GSM, turystyczne, transportowe i eventowe. Analizujemy jak ludzie przemieszczają się po Polsce. Docelowo te dane pozwolą jeszcze precyzyjniej targetować reklamy i ściągać klientów do biznesów MŚP.</p>
             </div>
           </CardContent>
         </Card>
         <PageFooter />
       </div>
 
-      {/* ===== PAGE 2 — Co robi aplikacja mysite.ai ===== */}
+      {/* ===== PAGE 2 - Co robi aplikacja mysite.ai ===== */}
       <div className="a4-page">
         <PageHeader pageNum={2} totalPages={6} />
         <div className="flex-1 min-h-0">
-          <h2 className="text-xl font-extrabold text-[#0a0a0a] mb-1">Aplikacja mysite.ai — co dostaje restaurator</h2>
+          <h2 className="text-xl font-extrabold text-[#0a0a0a] mb-1">Aplikacja mysite.ai - co dostaje restaurator</h2>
           <p className="text-[12px] text-zinc-500 mb-4">Kompletne narzędzie marketingowe stworzone specjalnie dla gastronomii. Zastępuje agencję.</p>
 
           <div className="flex gap-3 mb-4 items-start">
@@ -170,7 +170,7 @@ export default function WealthonPage() {
             <div className="flex-1 rounded-2xl bg-zinc-50 border border-zinc-100 p-2.5 flex flex-col items-center">
               <div className="w-[140px] rounded-2xl overflow-hidden mb-1.5 bg-white shadow-md border border-zinc-200">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src="/app-posts.png" alt="mysite.ai — tworzenie postów" className="w-full h-auto" />
+                <img src="/app-posts.png" alt="mysite.ai - tworzenie postów" className="w-full h-auto" />
               </div>
               <p className="text-[11px] font-semibold text-zinc-800 mt-1">Tworzenie postów</p>
               <p className="text-[10px] text-zinc-500 text-center leading-snug">AI pisze treść, tworzy grafikę, sugeruje promocje</p>
@@ -180,7 +180,7 @@ export default function WealthonPage() {
             <div className="flex-1 rounded-2xl bg-zinc-50 border border-zinc-100 p-2.5 flex flex-col items-center">
               <div className="w-[140px] rounded-2xl overflow-hidden mb-1.5 bg-white shadow-md border border-zinc-200">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src="/app-insights.png" alt="mysite.ai — analityka" className="w-full h-auto" />
+                <img src="/app-insights.png" alt="mysite.ai - analityka" className="w-full h-auto" />
               </div>
               <p className="text-[11px] font-semibold text-zinc-800 mt-1">Analityka</p>
               <p className="text-[10px] text-zinc-500 text-center leading-snug">Zasięg, zaangażowanie, nowi obserwujący</p>
@@ -190,11 +190,11 @@ export default function WealthonPage() {
           <h3 className="text-[13px] font-bold text-[#0a0a0a] mb-2">Co robi mysite.ai za restauratora?</h3>
           <div className="grid grid-cols-2 gap-x-4 gap-y-2 mb-4">
             {[
-              {t:"Generuje treści postów",d:"AI pisze posty dopasowane do restauracji — promocje, menu dnia, wydarzenia."},
+              {t:"Generuje treści postów",d:"AI pisze posty dopasowane do restauracji - promocje, menu dnia, wydarzenia."},
               {t:"Tworzy grafiki",d:"Gotowe materiały wizualne do Facebooka i Instagrama, bez grafika."},
               {t:"Sugeruje promocje",d:"Asystent AI podpowiada jakie promocje uruchomić i kiedy."},
-              {t:"Planuje publikacje",d:"Kalendarz postów z wyprzedzeniem — restaurator tylko akceptuje."},
-              {t:"Prowadzi reklamy",d:"Autopilot reklamowy — hiper-targetowane reklamy na FB i IG automatycznie."},
+              {t:"Planuje publikacje",d:"Kalendarz postów z wyprzedzeniem - restaurator tylko akceptuje."},
+              {t:"Prowadzi reklamy",d:"Autopilot reklamowy - hiper-targetowane reklamy na FB i IG automatycznie."},
               {t:"Raportuje wyniki",d:"Przejrzyste raporty: zasięg, kliknięcia, zaangażowanie, nowi obserwujący."},
             ].map((item, i) => (
               <div key={i} className="flex items-start gap-2 p-2 rounded-lg bg-zinc-50/50">
@@ -209,7 +209,7 @@ export default function WealthonPage() {
 
           <Card className="border-0 shadow-none bg-[#0a0a0a] text-white flex-shrink-0">
             <CardContent className="p-4">
-              <p className="text-[13px] leading-relaxed font-medium mb-2">Restaurator w jednej aplikacji ma <span className="gradient-text font-bold">ChatGPT, Canvę, Buffera i wsparcie agencji</span> — a sam skupia się na tym, co robi najlepiej: na kuchni i gościach.</p>
+              <p className="text-[13px] leading-relaxed font-medium mb-2">Restaurator w jednej aplikacji ma <span className="gradient-text font-bold">ChatGPT, Canvę, Buffera i wsparcie agencji</span> - a sam skupia się na tym, co robi najlepiej: na kuchni i gościach.</p>
               <p className="text-[11px] text-zinc-400">Dziś obsługujemy restauracje, hotele, kawiarnie i food trucki w całej Polsce.</p>
             </CardContent>
           </Card>
@@ -217,61 +217,61 @@ export default function WealthonPage() {
         <PageFooter />
       </div>
 
-      {/* ===== PAGE 3 — Atrybucja cz.1: Autopilot reklamowy ===== */}
+      {/* ===== PAGE 3 - Atrybucja cz.1: Autopilot reklamowy ===== */}
       <div className="a4-page">
         <PageHeader pageNum={3} totalPages={6} />
         <div className="flex-1 min-h-0">
           <h2 className="text-xl font-extrabold text-[#0a0a0a] mb-1">Jak działa nasz autopilot reklamowy</h2>
-          <p className="text-[12px] text-zinc-500 mb-4">Kluczowy obszar partnerstwa — atrybucja reklamowa od posta do paragonu</p>
+          <p className="text-[12px] text-zinc-500 mb-4">Kluczowy obszar partnerstwa - atrybucja reklamowa od posta do paragonu</p>
 
           <p className="text-[13px] text-zinc-700 font-medium mb-3">Restauracja publikuje post na Facebooku lub Instagramie. Dalej wszystko dzieje się automatycznie:</p>
 
-          <h3 className="text-[12px] font-bold text-[#0a0a0a] mb-2">Krok 1 — AI kategoryzuje post i dobiera strategię</h3>
+          <h3 className="text-[12px] font-bold text-[#0a0a0a] mb-2">Krok 1 - AI kategoryzuje post i dobiera strategię</h3>
           <MermaidDiagram className="mb-5 [&_svg]:max-w-full [&_svg]:h-auto [&_svg]:min-h-[120px]" chart={`flowchart LR
     A["Restauracja<br>publikuje post<br>np. Niedzielny obiad<br>rodzinny -20%"] --> B["AI analizuje tresc<br>i przypisuje kategorie:<br>Event / Lunch /<br>Promo / Brand"]
     B --> C["AI wybiera<br>zainteresowania<br>z bazy 50 000+<br>wyszukiwanie AI"]
     C --> D["Strategia reklamy:<br>geo 15-20 km<br>+ wiek + plec<br>+ zainteresowania"]`} />
 
-          <h3 className="text-[12px] font-bold text-[#0a0a0a] mb-2">Krok 2 — Hiper-targetowane reklamy na FB i IG</h3>
+          <h3 className="text-[12px] font-bold text-[#0a0a0a] mb-2">Krok 2 - Hiper-targetowane reklamy na FB i IG</h3>
           <MermaidDiagram className="mb-5 [&_svg]:max-w-full [&_svg]:h-auto [&_svg]:min-h-[120px]" chart={`flowchart LR
     D["Gotowa reklama<br>z precyzyjnym<br>targetowaniem"] --> FB["Facebook<br>Reklama"]
     D --> IG["Instagram<br>Reklama"]
     FB --> T["Mieszkancy okolicy<br>15-20 km od restauracji<br>widza reklame<br>dopasowana do nich"]
     IG --> T`} />
 
-          <h3 className="text-[12px] font-bold text-[#0a0a0a] mb-2">Krok 3 — Ruch kierowany na stronę restauracji</h3>
+          <h3 className="text-[12px] font-bold text-[#0a0a0a] mb-2">Krok 3 - Ruch kierowany na stronę restauracji</h3>
           <MermaidDiagram className="mb-5 [&_svg]:max-w-full [&_svg]:h-auto [&_svg]:min-h-[120px]" chart={`flowchart LR
     T["Klient klika<br>reklame"] --> U["Trafia na strone WWW<br>restauracji z unikalnym<br>linkiem sledzacym:<br>ID restauracji +<br>ID kampanii +<br>ID reklamy"]
     U --> W["Poznaje oferte,<br>menu, lokalizacje"]
     W --> V["Decyduje sie<br>na wizyte<br>w restauracji"]`} />
 
           <div className="gradient-bg rounded-lg px-4 py-2">
-            <p className="text-[12px] text-zinc-700 font-medium">Każdy krok jest automatyczny. Restaurator tylko publikuje post — resztą zajmuje się AI. System sam dobiera zainteresowania, targetowanie i budżet na podstawie strategii restauracji.</p>
+            <p className="text-[12px] text-zinc-700 font-medium">Każdy krok jest automatyczny. Restaurator tylko publikuje post - resztą zajmuje się AI. System sam dobiera zainteresowania, targetowanie i budżet na podstawie strategii restauracji.</p>
           </div>
         </div>
         <PageFooter />
       </div>
 
-      {/* ===== PAGE 3 — Atrybucja cz.2: QR + POS + Feedback Loop ===== */}
+      {/* ===== PAGE 3 - Atrybucja cz.2: QR + POS + Feedback Loop ===== */}
       <div className="a4-page">
         <PageHeader pageNum={4} totalPages={6} />
         <div className="flex-1 min-h-0">
-          <h2 className="text-xl font-extrabold text-[#0a0a0a] mb-1">Atrybucja — co daje integracja z Wealthon POS</h2>
-          <p className="text-[12px] text-zinc-500 mb-4">Tu zaczyna się rola Wealthon — domykamy pętlę od reklamy do paragonu</p>
+          <h2 className="text-xl font-extrabold text-[#0a0a0a] mb-1">Atrybucja - co daje integracja z Wealthon POS</h2>
+          <p className="text-[12px] text-zinc-500 mb-4">Tu zaczyna się rola Wealthon - domykamy pętlę od reklamy do paragonu</p>
 
-          <h3 className="text-[12px] font-bold text-[#0a0a0a] mb-2">Krok 4 — Klient dostaje QR z promocją na stronie restauracji</h3>
+          <h3 className="text-[12px] font-bold text-[#0a0a0a] mb-2">Krok 4 - Klient dostaje QR z promocją na stronie restauracji</h3>
           <MermaidDiagram className="mb-5 [&_svg]:max-w-full [&_svg]:h-auto [&_svg]:min-h-[120px]" chart={`flowchart LR
     A["Klient z reklamy<br>trafia na strone WWW<br>restauracji"] --> B["Widzi promocje<br>np. -20% na<br>niedzielny obiad"]
     B --> C["Dostaje unikalny<br>QR kod rabatowy<br>powiazany z kampania"]
     C --> D["Przychodzi do<br>restauracji i pokazuje<br>QR kod przy kasie"]
     D --> E["Wealthon POS<br>skanuje QR,<br>nalicza rabat<br>i rejestruje transakcje"]`} />
 
-          <h3 className="text-[12px] font-bold text-[#0a0a0a] mb-2">Krok 5 — Łączenie danych: reklama + paragon</h3>
+          <h3 className="text-[12px] font-bold text-[#0a0a0a] mb-2">Krok 5 - Łączenie danych: reklama + paragon</h3>
           <MermaidDiagram className="mb-5 [&_svg]:max-w-full [&_svg]:h-auto [&_svg]:min-h-[120px]" chart={`flowchart LR
     E["Wealthon POS<br>wysyla sygnal:<br>QR zeskanowany,<br>klient X, kwota Y"] --> F["mysite.ai laczy:<br>ten QR pochodzi<br>z reklamy Z<br>z kampanii W"]
     F --> G["Raport:<br>Reklama niedzielne<br>obiady przyniosla<br>23 klientow<br>i 4 200 zl przychodu"]`} />
 
-          <h3 className="text-[12px] font-bold text-[#0a0a0a] mb-2">Krok 6 — Algorytm Meta uczy się i poprawia reklamy</h3>
+          <h3 className="text-[12px] font-bold text-[#0a0a0a] mb-2">Krok 6 - Algorytm Meta uczy się i poprawia reklamy</h3>
           <MermaidDiagram className="mb-5 [&_svg]:max-w-full [&_svg]:h-auto [&_svg]:min-h-[120px]" chart={`flowchart LR
     G["Dane o konwersjach<br>przesylane do Meta<br>przez Pixel / API"] --> H["Algorytm Meta<br>uczy sie kto<br>naprawde kupuje"]
     H --> I["Kolejne reklamy<br>sa lepiej<br>targetowane"]
@@ -280,13 +280,13 @@ export default function WealthonPage() {
 
           <div className="gradient-bg rounded-lg px-4 py-2.5">
             <p className="text-[13px] text-zinc-700 font-bold mb-1">Dlaczego to zmienia grę?</p>
-            <p className="text-[12px] text-zinc-600">Dziś żadna restauracja w Polsce nie ma atrybucji reklam aż do paragonu. Łącząc mysite.ai z Wealthon POS, tworzymy pierwszy taki system — restaurator widzi dokładnie, ile przychodu przyniosła każda złotówka wydana na reklamę. A algorytm Meta dostaje realne dane i z czasem reklamy są coraz tańsze i skuteczniejsze.</p>
+            <p className="text-[12px] text-zinc-600">Dziś żadna restauracja w Polsce nie ma atrybucji reklam aż do paragonu. Łącząc mysite.ai z Wealthon POS, tworzymy pierwszy taki system - restaurator widzi dokładnie, ile przychodu przyniosła każda złotówka wydana na reklamę. A algorytm Meta dostaje realne dane i z czasem reklamy są coraz tańsze i skuteczniejsze.</p>
           </div>
         </div>
         <PageFooter />
       </div>
 
-      {/* ===== PAGE 4 — Pozostałe obszary współpracy ===== */}
+      {/* ===== PAGE 4 - Pozostałe obszary współpracy ===== */}
       <div className="a4-page">
         <PageHeader pageNum={5} totalPages={6} />
         <div className="flex-1 min-h-0">
@@ -294,7 +294,7 @@ export default function WealthonPage() {
 
           <div className="mb-4">
             <div className="flex items-start mb-2"><SN n="1"/><h3 className="text-[13px] font-bold text-[#0a0a0a] pt-1">Wspólne eventy Social → Table</h3></div>
-            <p className="text-[12px] text-zinc-600 ml-[38px] mb-2">mysite.ai organizuje cykl bezpłatnych spotkań dla restauratorów (Warszawa, Lublin, kolejne miasta). Wealthon jako partner — stoisko, dostęp do sceny, wspólna baza kontaktów z właścicielami lokali.</p>
+            <p className="text-[12px] text-zinc-600 ml-[38px] mb-2">mysite.ai organizuje cykl bezpłatnych spotkań dla restauratorów (Warszawa, Lublin, kolejne miasta). Wealthon jako partner - stoisko, dostęp do sceny, wspólna baza kontaktów z właścicielami lokali.</p>
           </div>
 
           <div className="mb-4">
@@ -303,9 +303,9 @@ export default function WealthonPage() {
           </div>
 
           <div className="mb-5">
-            <div className="flex items-start mb-2"><SN n="3"/><h3 className="text-[13px] font-bold text-[#0a0a0a] pt-1">Limity kredytowe na reklamy — przesunięcie ryzyka</h3></div>
-            <p className="text-[12px] text-zinc-600 ml-[38px] mb-1">Problem: restauracje często nie mają budżetu na reklamy i traktują je jako koszt, który się nie zwraca. Ale gdy zaczynają dostawać cotygodniowy raport ile ludzi przyszło z reklam — zmieniają zdanie.</p>
-            <p className="text-[12px] text-zinc-600 ml-[38px] mb-2">Dziś ryzyko za reklamy Meta Ads ponosi mysite.ai. Z limitem Wealthon to ryzyko przechodzi na produkt finansowy — a restaurator płaci z realnego obrotu, który reklamy generują.</p>
+            <div className="flex items-start mb-2"><SN n="3"/><h3 className="text-[13px] font-bold text-[#0a0a0a] pt-1">Limity kredytowe na reklamy - przesunięcie ryzyka</h3></div>
+            <p className="text-[12px] text-zinc-600 ml-[38px] mb-1">Problem: restauracje często nie mają budżetu na reklamy i traktują je jako koszt, który się nie zwraca. Ale gdy zaczynają dostawać cotygodniowy raport ile ludzi przyszło z reklam - zmieniają zdanie.</p>
+            <p className="text-[12px] text-zinc-600 ml-[38px] mb-2">Dziś ryzyko za reklamy Meta Ads ponosi mysite.ai. Z limitem Wealthon to ryzyko przechodzi na produkt finansowy - a restaurator płaci z realnego obrotu, który reklamy generują.</p>
             <MermaidDiagram className="ml-[38px] my-3 [&_svg]:max-w-full [&_svg]:h-auto [&_svg]:min-h-[120px]" chart={`flowchart LR
     A["Resto nie ma<br>budzetu na reklamy"] --> B["Wealthon daje<br>limit kredytowy<br>lub POSCASH"]
     B --> C["mysite.ai prowadzi<br>kampanie FB + IG"]
@@ -346,18 +346,18 @@ export default function WealthonPage() {
         <PageFooter />
       </div>
 
-      {/* ===== PAGE 4 — Podsumowanie + kontakt ===== */}
+      {/* ===== PAGE 4 - Podsumowanie + kontakt ===== */}
       <div className="a4-page">
         <PageHeader pageNum={6} totalPages={6} />
         <div className="flex-1 min-h-0">
-          <h2 className="text-xl font-extrabold text-[#0a0a0a] mb-4">Podsumowanie — co zyskujemy razem?</h2>
+          <h2 className="text-xl font-extrabold text-[#0a0a0a] mb-4">Podsumowanie - co zyskujemy razem?</h2>
 
           <div className="grid grid-cols-2 gap-3 mb-4">
             <Card className="border-zinc-100 shadow-none">
               <CardContent className="p-3">
                 <p className="text-[13px] font-bold text-zinc-800 mb-2">Wealthon zyskuje</p>
                 <div className="space-y-1.5">
-                  {["Wyższe obroty klientów POS — reklamy generują więcej zamówień", "Reklamy kierowane na zamawiarkę Wealthon — bezpośrednia konwersja", "Atrybucja jako dowód wartości POS — restaurator widzi ROI", "Moduł marketingowy w marketplace — więcej wartości, mniejszy churn", "Dostęp do sieci restauratorów przez eventy i cross-polecanie", "Przeniesienie ryzyka za reklamy z mysite.ai na limit kredytowy"].map((item, i) => (
+                  {["Wyższe obroty klientów POS - reklamy generują więcej zamówień", "Reklamy kierowane na zamawiarkę Wealthon - bezpośrednia konwersja", "Atrybucja jako dowód wartości POS - restaurator widzi ROI", "Moduł marketingowy w marketplace - więcej wartości, mniejszy churn", "Dostęp do sieci restauratorów przez eventy i cross-polecanie", "Przeniesienie ryzyka za reklamy z mysite.ai na limit kredytowy"].map((item, i) => (
                     <div key={i} className="flex items-start gap-1.5 text-[11px] text-zinc-600"><span className="w-1.5 h-1.5 rounded-full bg-[#a78bfa] mt-1.5 flex-shrink-0" />{item}</div>
                   ))}
                 </div>
@@ -367,7 +367,7 @@ export default function WealthonPage() {
               <CardContent className="p-3">
                 <p className="text-[13px] font-bold text-zinc-800 mb-2">mysite.ai zyskuje</p>
                 <div className="space-y-1.5">
-                  {["Kanał dystrybucji przez marketplace Wealthon", "Finansowanie reklam z limitu — ryzyko przechodzi na Wealthon", "Zamknięcie pętli: reklama → QR → paragon w POS", "Kierowanie ruchu na zamawiarkę — wyższy conversion rate", "Nowi klienci z polecenia Wealthon", "Wspólna marka na eventach gastronomicznych"].map((item, i) => (
+                  {["Kanał dystrybucji przez marketplace Wealthon", "Finansowanie reklam z limitu - ryzyko przechodzi na Wealthon", "Zamknięcie pętli: reklama → QR → paragon w POS", "Kierowanie ruchu na zamawiarkę - wyższy conversion rate", "Nowi klienci z polecenia Wealthon", "Wspólna marka na eventach gastronomicznych"].map((item, i) => (
                     <div key={i} className="flex items-start gap-1.5 text-[11px] text-zinc-600"><span className="w-1.5 h-1.5 rounded-full bg-[#93c5fd] mt-1.5 flex-shrink-0" />{item}</div>
                   ))}
                 </div>
@@ -380,7 +380,7 @@ export default function WealthonPage() {
               <p className="text-[12px] font-bold text-zinc-800 mb-1">Proponowane kolejne kroki</p>
               <div className="space-y-1">
                 {[
-                  "Spotkanie zespołów — omówienie szczegółów integracji",
+                  "Spotkanie zespołów - omówienie szczegółów integracji",
                   "Pilot: moduł mysite.ai dla 10-20 klientów Wealthon POS",
                   "Test kierowania reklam na zamawiarkę Wealthon",
                   "Wspólny event Social → Table z Wealthon jako partnerem",
@@ -400,7 +400,7 @@ export default function WealthonPage() {
             <p className="text-[13px] leading-relaxed font-medium">
               Razem domykamy cykl:{" "}
               <span className="gradient-text font-bold">od reklamy na Facebooku, przez wizytę w restauracji, aż po paragon w Wealthon POS</span>{" "}
-              — a restaurator widzi to wszystko w jednym miejscu.
+              - a restaurator widzi to wszystko w jednym miejscu.
             </p>
           </CardContent>
         </Card>
@@ -408,7 +408,7 @@ export default function WealthonPage() {
         <div className="mt-auto pt-3 flex items-end justify-between flex-shrink-0">
           <div>
             <MysiteLogo size="small" />
-            <p className="text-[10px] text-muted-foreground mt-1">Dokument poufny — przygotowany przez mysite.ai</p>
+            <p className="text-[10px] text-muted-foreground mt-1">Dokument poufny - przygotowany przez mysite.ai</p>
           </div>
           <div className="text-right">
             <p className="text-xs text-zinc-400">Porozmawiajmy o szczegółach</p>

@@ -38,7 +38,7 @@ function PageHeader({ pageNum, totalPages }: { pageNum: number; totalPages: numb
 function PageFooter() {
   return (
     <div className="mt-auto pt-4 flex items-center justify-between flex-shrink-0">
-      <span className="text-[10px] text-zinc-400">Dokument poufny — mysite.ai</span>
+      <span className="text-[10px] text-zinc-400">Dokument poufny - mysite.ai</span>
       <span className="text-[10px] text-zinc-400">mysite.ai &copy; 2026</span>
     </div>
   );
@@ -52,7 +52,7 @@ export default function WBCPartnershipPage() {
         <script dangerouslySetInnerHTML={{ __html: `document.getElementById('printBtn').addEventListener('click', function() { window.print(); })` }} />
       </div>
 
-      {/* ===== PAGE 1 — Co robimy razem ===== */}
+      {/* ===== PAGE 1 - Co robimy razem ===== */}
       <div className="a4-page">
         <PageHeader pageNum={1} totalPages={4} />
         <div className="flex-1 flex flex-col">
@@ -74,9 +74,9 @@ export default function WBCPartnershipPage() {
 
           <div className="space-y-3 mb-6">
             {[
-              {n: "01", t: "Reklamy per lokal + system QR kodów", d: "Spersonalizowane kampanie FB/IG na każdy lokal. Klient z reklamy dostaje unikalny QR z rabatem — skanuje w kawiarni, a my widzimy dokładnie kto przyszedł, z jakiej reklamy i ile wydał."},
-              {n: "02", t: "Stories dla franczyzobiorców", d: "Każdy franczyzobiorca dostaje prostą aplikację — robi zdjęcie z lokalu, AI poprawia i publikuje jako story na profilu IG danego lokalu."},
-              {n: "03", t: "Dashboard dla centrali", d: "Pełny monitoring sieci — kampanie, wykorzystanie QR kodów, transakcje POS, porównania lokali, koszt pozyskania klienta."},
+              {n: "01", t: "Reklamy per lokal + system QR kodów", d: "Spersonalizowane kampanie FB/IG na każdy lokal. Klient z reklamy dostaje unikalny QR z rabatem - skanuje w kawiarni, a my widzimy dokładnie kto przyszedł, z jakiej reklamy i ile wydał."},
+              {n: "02", t: "Stories dla franczyzobiorców", d: "Każdy franczyzobiorca dostaje prostą aplikację - robi zdjęcie z lokalu, AI poprawia i publikuje jako story na profilu IG danego lokalu."},
+              {n: "03", t: "Dashboard dla centrali", d: "Pełny monitoring sieci - kampanie, wykorzystanie QR kodów, transakcje POS, porównania lokali, koszt pozyskania klienta."},
             ].map((item) => (
               <div key={item.n} className="flex items-start gap-3">
                 <span className="text-[12px] font-black text-zinc-300 pt-0.5 flex-shrink-0 w-5">{item.n}</span>
@@ -88,15 +88,15 @@ export default function WBCPartnershipPage() {
             ))}
           </div>
 
-          <p className="text-[11px] uppercase tracking-[0.2em] text-zinc-400 font-semibold mb-3">Ścieżka lojalnościowa — jak zamieniamy lead w stałego gościa</p>
+          <p className="text-[11px] uppercase tracking-[0.2em] text-zinc-400 font-semibold mb-3">Ścieżka lojalnościowa - jak zamieniamy lead w stałego gościa</p>
 
           <div className="rounded-2xl bg-[#0a0a0a] text-white p-5 mb-5">
             <div className="grid grid-cols-4 gap-4">
               {[
                 {visit: "1. wizyta", reward: "50%", desc: "Nowy gość z reklamy dostaje 50% rabatu na napój"},
-                {visit: "2. wizyta", reward: "1+1", desc: "Przyprowadza kogoś ze sobą — dwa napoje w cenie jednego"},
-                {visit: "3. wizyta", reward: "30%", desc: "Ostatni rabat — 30% zniżki na napój"},
-                {visit: "Dalej", reward: "Apka", desc: "Zachęcamy do pobrania apki WBC — stały program lojalnościowy"},
+                {visit: "2. wizyta", reward: "1+1", desc: "Przyprowadza kogoś ze sobą - dwa napoje w cenie jednego"},
+                {visit: "3. wizyta", reward: "30%", desc: "Ostatni rabat - 30% zniżki na napój"},
+                {visit: "Dalej", reward: "Apka", desc: "Zachęcamy do pobrania apki WBC - stały program lojalnościowy"},
               ].map((item, i) => (
                 <div key={i} className="text-center">
                   <p className="text-[10px] text-zinc-500 mb-1">{item.visit}</p>
@@ -109,30 +109,30 @@ export default function WBCPartnershipPage() {
 
           <div className="rounded-2xl bg-zinc-50 border border-zinc-100 p-4 flex-shrink-0">
             <p className="text-[12px] text-zinc-600 leading-relaxed">
-              <span className="font-bold text-[#0a0a0a]">Podział ról:</span> Agnieszka zajmuje się contentem i brandem (posty, reelsy, TikTok). My zajmujemy się wyłącznie pozyskiwaniem gości — reklamy, QR kody, mierzenie wyników. Jeśli Agnieszka będzie chciała korzystać z naszego narzędzia do planowania — chętnie, ale to nie jest wymóg.
+              <span className="font-bold text-[#0a0a0a]">Podział ról:</span> Agnieszka zajmuje się contentem i brandem (posty, reelsy, TikTok). My zajmujemy się wyłącznie pozyskiwaniem gości - reklamy, QR kody, mierzenie wyników. Jeśli Agnieszka będzie chciała korzystać z naszego narzędzia do planowania - chętnie, ale to nie jest wymóg.
             </p>
           </div>
         </div>
         <PageFooter />
       </div>
 
-      {/* ===== PAGE 2 — QR system + Dashboard ===== */}
+      {/* ===== PAGE 2 - QR system + Dashboard ===== */}
       <div className="a4-page">
         <PageHeader pageNum={2} totalPages={4} />
         <div className="flex-1 flex flex-col">
 
           <p className="text-[11px] uppercase tracking-[0.2em] text-zinc-400 font-semibold mb-4">System QR</p>
-          <h2 className="text-[22px] font-extrabold text-[#0a0a0a] leading-tight mb-3">Od reklamy do paragonu — pełna atrybucja</h2>
+          <h2 className="text-[22px] font-extrabold text-[#0a0a0a] leading-tight mb-3">Od reklamy do paragonu - pełna atrybucja</h2>
           <p className="text-[13px] text-zinc-600 leading-relaxed mb-5">
             Każdy klient z reklamy dostaje unikalny QR kod powiązany z kampanią. Po zeskanowaniu w Forgastro widzimy dokładnie: z jakiej reklamy przyszedł, ile wydał, co kupił, czy wrócił. Dzięki temu znamy realny koszt pozyskania klienta i LTV z reklam.
           </p>
 
           <div className="grid grid-cols-2 gap-3 mb-6">
             {[
-              ["Koszt pozyskania klienta (CAC)", "Wiemy ile kosztuje pozyskanie jednego gościa z reklamy — per lokal, per kampania"],
-              ["LTV z reklam", "Śledzimy czy klient wraca i ile łącznie wydaje — integracja z Forgastro i apką WBC"],
-              ["Top produkty z reklam", "Wiemy które produkty sprzedają się najlepiej z której reklamy — dane do optymalizacji"],
-              ["Strategia per lokal", "Inna strategia obok hotelu, inna w centrum, inna w małym mieście — AI dopasowuje"],
+              ["Koszt pozyskania klienta (CAC)", "Wiemy ile kosztuje pozyskanie jednego gościa z reklamy - per lokal, per kampania"],
+              ["LTV z reklam", "Śledzimy czy klient wraca i ile łącznie wydaje - integracja z Forgastro i apką WBC"],
+              ["Top produkty z reklam", "Wiemy które produkty sprzedają się najlepiej z której reklamy - dane do optymalizacji"],
+              ["Strategia per lokal", "Inna strategia obok hotelu, inna w centrum, inna w małym mieście - AI dopasowuje"],
             ].map(([title, desc], i) => (
               <div key={i} className="rounded-xl bg-zinc-50 border border-zinc-100 p-3.5">
                 <p className="text-[12px] font-bold text-zinc-800 mb-0.5">{title}</p>
@@ -146,19 +146,19 @@ export default function WBCPartnershipPage() {
           <p className="text-[11px] uppercase tracking-[0.2em] text-zinc-400 font-semibold mb-4">Dashboard dla centrali</p>
 
           <p className="text-[13px] text-zinc-600 leading-relaxed mb-4">
-            Centrala dostaje pełny podgląd na całą sieć — kampanie, wykorzystanie kodów QR, transakcje POS, raporty i porównania między lokalizacjami. Koniec z Excelami.
+            Centrala dostaje pełny podgląd na całą sieć - kampanie, wykorzystanie kodów QR, transakcje POS, raporty i porównania między lokalizacjami. Koniec z Excelami.
           </p>
 
           <div className="rounded-xl border border-zinc-200 overflow-hidden mb-2">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/wbc-dashboard.png" alt="Dashboard mysite.ai — Eventy POS" className="w-full h-auto" />
+            <img src="/wbc-dashboard.png" alt="Dashboard mysite.ai - Eventy POS" className="w-full h-auto" />
           </div>
-          <p className="text-[11px] text-zinc-400 text-center">Dashboard mysite.ai — przychód, paragony, top produkty i ostatnie transakcje per lokal</p>
+          <p className="text-[11px] text-zinc-400 text-center">Dashboard mysite.ai - przychód, paragony, top produkty i ostatnie transakcje per lokal</p>
         </div>
         <PageFooter />
       </div>
 
-      {/* ===== PAGE 3 — Koszty ===== */}
+      {/* ===== PAGE 3 - Koszty ===== */}
       <div className="a4-page">
         <PageHeader pageNum={3} totalPages={4} />
         <div className="flex-1 flex flex-col">
@@ -169,7 +169,7 @@ export default function WBCPartnershipPage() {
 
           <div className="mb-6">
             <div className="flex items-center gap-2 mb-3">
-              <p className="text-[10px] uppercase tracking-[0.15em] text-zinc-400 font-semibold">Faza 1 — do końca kwietnia</p>
+              <p className="text-[10px] uppercase tracking-[0.15em] text-zinc-400 font-semibold">Faza 1 - do końca kwietnia</p>
               <span className="text-[9px] font-bold uppercase tracking-wider bg-[#0a0a0a] text-white px-2 py-0.5 rounded-full">Promocyjnie</span>
             </div>
             <div className="rounded-2xl border-2 border-[#0a0a0a] p-5">
@@ -185,7 +185,7 @@ export default function WBCPartnershipPage() {
           </div>
 
           <div className="mb-6">
-            <p className="text-[10px] uppercase tracking-[0.15em] text-zinc-400 font-semibold mb-3">Faza 2 — od maja</p>
+            <p className="text-[10px] uppercase tracking-[0.15em] text-zinc-400 font-semibold mb-3">Faza 2 - od maja</p>
             <div className="rounded-2xl bg-[#0a0a0a] text-white p-5">
               <div className="flex items-baseline gap-2 mb-1">
                 <span className="text-[32px] font-black leading-none">1 799 zł</span>
@@ -226,7 +226,7 @@ export default function WBCPartnershipPage() {
         <PageFooter />
       </div>
 
-      {/* ===== PAGE 4 — Rollout + Kontakt ===== */}
+      {/* ===== PAGE 4 - Rollout + Kontakt ===== */}
       <div className="a4-page">
         <PageHeader pageNum={4} totalPages={4} />
         <div className="flex-1 flex flex-col">
@@ -238,23 +238,23 @@ export default function WBCPartnershipPage() {
             {[
               {
                 n: "01",
-                t: "Marszałkowska — rozbudowany system od poniedziałku",
+                t: "Marszałkowska - rozbudowany system od poniedziałku",
                 d: "Ruszamy z nowym systemem QR ze ścieżką lojalnościową (50% → 1+1 → 30% → apka WBC). Testujemy, mierzymy, raportujemy.",
               },
               {
                 n: "02",
-                t: "2–3 kolejne lokale — Białystok, Suwałki, Warszawa",
+                t: "2-3 kolejne lokale - Białystok, Suwałki, Warszawa",
                 d: "Chętnie weźmiemy kolejne lokale w różnych miastach. Potrzebujemy dostęp do Facebook Page i Instagrama (tak jak Marszałkowska). Każdy lokal dostaje spersonalizowaną strategię.",
               },
               {
                 n: "03",
                 t: "Spotkanie z Agnieszką",
-                d: "Chcemy się poznać i ustalić jak współpracujemy — zaproponujcie proszę termin. Jeśli będzie chciała korzystać z naszego narzędzia, chętnie — jeśli nie, wymieniamy się planami.",
+                d: "Chcemy się poznać i ustalić jak współpracujemy - zaproponujcie proszę termin. Jeśli będzie chciała korzystać z naszego narzędzia, chętnie - jeśli nie, wymieniamy się planami.",
               },
               {
                 n: "04",
-                t: "Po kwietniu — podsumowanie i decyzja o sieci",
-                d: "Zbieramy wyniki, robimy podsumowanie. Jeśli działa — od czerwca wchodzimy w całą sieć.",
+                t: "Po kwietniu - podsumowanie i decyzja o sieci",
+                d: "Zbieramy wyniki, robimy podsumowanie. Jeśli działa - od czerwca wchodzimy w całą sieć.",
               },
             ].map((item) => (
               <div key={item.n} className="flex items-start gap-4">
@@ -273,7 +273,7 @@ export default function WBCPartnershipPage() {
                 <p className="text-[12px] font-bold text-zinc-800 mb-1.5">My robimy</p>
                 <div className="space-y-1">
                   {["Reklamy per lokal", "System QR ze ścieżką lojalnościową", "Dashboard z atrybucją", "Stories dla franczyzobiorców", "Raporty co tydzień"].map((item, i) => (
-                    <div key={i} className="flex items-start gap-1.5 text-[11px] text-zinc-600"><span className="text-zinc-300">—</span>{item}</div>
+                    <div key={i} className="flex items-start gap-1.5 text-[11px] text-zinc-600"><span className="text-zinc-300">-</span>{item}</div>
                   ))}
                 </div>
               </CardContent>
@@ -283,7 +283,7 @@ export default function WBCPartnershipPage() {
                 <p className="text-[12px] font-bold text-zinc-800 mb-1.5">Agnieszka robi</p>
                 <div className="space-y-1">
                   {["Content i branding", "Reelsy, TikTok", "Sesje zdjęciowe", "Budowanie konta głównego", "Trendy i życie kawiarni"].map((item, i) => (
-                    <div key={i} className="flex items-start gap-1.5 text-[11px] text-zinc-600"><span className="text-zinc-300">—</span>{item}</div>
+                    <div key={i} className="flex items-start gap-1.5 text-[11px] text-zinc-600"><span className="text-zinc-300">-</span>{item}</div>
                   ))}
                 </div>
               </CardContent>
@@ -294,7 +294,7 @@ export default function WBCPartnershipPage() {
         <div className="rounded-2xl bg-[#0a0a0a] text-white p-5 flex items-center justify-between flex-shrink-0">
           <div>
             <MysiteLogo size="small" color="#ffffff" />
-            <p className="text-[10px] text-zinc-500 mt-1.5">Dokument poufny — mysite.ai &copy; 2026</p>
+            <p className="text-[10px] text-zinc-500 mt-1.5">Dokument poufny - mysite.ai &copy; 2026</p>
           </div>
           <div className="text-right">
             <p className="text-[11px] text-zinc-500 mb-0.5">Porozmawiajmy o szczegółach</p>

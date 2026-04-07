@@ -8,7 +8,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Strategia mysite.ai — Cumulus Hotel & Restaurant",
+  title: "Strategia mysite.ai - Cumulus Hotel & Restaurant",
   description:
     "Strategia działań dla Cumulus Hotel & Restaurant z wykorzystaniem mysite.ai",
 };

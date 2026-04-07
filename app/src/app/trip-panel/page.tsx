@@ -56,7 +56,7 @@ function SlideHeader({ slideNum, totalSlides, criteria }: { slideNum: number; to
 function SlideFooter() {
   return (
     <div className="mt-auto pt-3 flex items-center justify-between flex-shrink-0">
-      <span className="text-[12px] text-zinc-400">Prezentacja panelowa — INFOSTRATEG VIII / NCBR</span>
+      <span className="text-[12px] text-zinc-400">Prezentacja panelowa - INFOSTRATEG VIII / NCBR</span>
       <span className="text-[12px] text-zinc-400">TRIP / JETLABS + SGGW &copy; 2026</span>
     </div>
   );
@@ -77,14 +77,14 @@ export default function TripPanelPage() {
         <script dangerouslySetInnerHTML={{ __html: `document.getElementById('printBtn').addEventListener('click', function() { window.print(); })` }} />
       </div>
 
-      {/* ===== SLIDE 1 — Tytul ===== */}
+      {/* ===== SLIDE 1 - Tytul ===== */}
       <div className="slide-16-9">
         <SlideHeader slideNum={1} totalSlides={TOTAL} criteria={[{ code: "KD1", name: "Zgodnosc z zakresem", type: "access" }]} />
         <div className="flex-1 flex gap-10 items-center min-h-0">
           <div className="flex-1 flex flex-col justify-center">
             <Badge variant="secondary" className="text-[13px] font-medium px-4 py-1.5 mb-4 bg-zinc-100 text-zinc-600 rounded-full w-fit">INFOSTRATEG VIII / NCBR</Badge>
             <h1 className="text-[40px] font-extrabold leading-[1.08] tracking-tight text-[#0a0a0a] mb-3">
-              <span className="gradient-text">TRIP</span> — Turystyczny<br/>Radar Informacji<br/>i Prognoz
+              <span className="gradient-text">TRIP</span> - Turystyczny<br/>Radar Informacji<br/>i Prognoz
             </h1>
             <p className="text-[18px] text-zinc-500 leading-relaxed mb-6">Ogolnopolska platforma danych i AI dla turystyki</p>
             <Separator className="mb-6 max-w-[80px]" />
@@ -108,11 +108,11 @@ export default function TripPanelPage() {
         <SlideFooter />
       </div>
 
-      {/* ===== SLIDE 2 — Problem i cel projektu ===== */}
+      {/* ===== SLIDE 2 - Problem i cel projektu ===== */}
       <div className="slide-16-9">
         <SlideHeader slideNum={2} totalSlides={TOTAL} criteria={[{ code: "KD1", name: "Zgodnosc z celami programu", type: "access" }]} />
         <div className="flex-1 min-h-0 flex flex-col">
-          <h2 className="text-[28px] font-extrabold text-[#0a0a0a] mb-1 leading-tight">Problem — fragmentarycznosc danych turystycznych</h2>
+          <h2 className="text-[28px] font-extrabold text-[#0a0a0a] mb-1 leading-tight">Problem - fragmentarycznosc danych turystycznych</h2>
           <p className="text-[15px] text-zinc-500 mb-5">Turystyka = <span className="font-bold text-zinc-700">144,5 mld PLN</span> (4% PKB), ale zarzadzana na podstawie opoznionych statystyk</p>
           <div className="flex gap-6 flex-1 min-h-0">
             <div className="flex-1 space-y-2.5">
@@ -121,7 +121,7 @@ export default function TripPanelPage() {
                 { src: "Operatorzy GSM", desc: "Dostepne, ale osobno i drogo" },
                 { src: "Karty platnicze", desc: "Agregaty bez kontekstu" },
                 { src: "Booking / Airbnb", desc: "Dane wycinkowe" },
-                { src: "Transport", desc: "PKP, GDDKiA, Flightradar — brak integracji" },
+                { src: "Transport", desc: "PKP, GDDKiA, Flightradar - brak integracji" },
               ].map((item) => (
                 <div key={item.src} className="flex items-center gap-3 p-3 rounded-xl bg-zinc-50 border border-zinc-100">
                   <span className="w-2.5 h-2.5 rounded-full bg-red-300 flex-shrink-0" />
@@ -154,11 +154,11 @@ export default function TripPanelPage() {
         <SlideFooter />
       </div>
 
-      {/* ===== SLIDE 3 — STAN WIEDZY (State of the Art) ===== */}
+      {/* ===== SLIDE 3 - STAN WIEDZY (State of the Art) ===== */}
       <div className="slide-16-9">
         <SlideHeader slideNum={3} totalSlides={TOTAL} criteria={[{ code: "K5", name: "Wartosc naukowa", type: "extra" }, { code: "K1", name: "Innowacyjnosc", type: "scored" }]} />
         <div className="flex-1 min-h-0 flex flex-col">
-          <h2 className="text-[28px] font-extrabold text-[#0a0a0a] mb-1 leading-tight">Stan wiedzy — co istnieje i gdzie sa luki</h2>
+          <h2 className="text-[28px] font-extrabold text-[#0a0a0a] mb-1 leading-tight">Stan wiedzy - co istnieje i gdzie sa luki</h2>
           <p className="text-[15px] text-zinc-500 mb-4">Analiza wg podrecznika Frascati: istniejacy zasob wiedzy w dziedzinie</p>
           <div className="flex gap-5 flex-1 min-h-0">
             <div className="flex-1 flex flex-col gap-3">
@@ -166,7 +166,7 @@ export default function TripPanelPage() {
               <div className="space-y-2">
                 {[
                   { area: "Prognozowanie popytu turystycznego", status: "Modele LSTM/TFT dzialaja na POJEDYNCZYCH zrodlach (np. same noclegi lub sam GSM). Brak fuzji wielomodalnej w skali krajowej." },
-                  { area: "Platformy destination intelligence", status: "Mabrian, Data Appeal, Mastercard TI — globalne, ale: drogo, zamkniete, brak granulacji do gmin, brak polskich danych." },
+                  { area: "Platformy destination intelligence", status: "Mabrian, Data Appeal, Mastercard TI - globalne, ale: drogo, zamkniete, brak granulacji do gmin, brak polskich danych." },
                   { area: "Statystyka publiczna (GUS)", status: "Opublikowana z opoznieniem 3-6 mies., brak poziomu dziennego, brak prognoz i alertow." },
                   { area: "Dane mobilne (GSM)", status: "Operatorzy oferuja agregaty, ale bez fuzji z innymi zrodlami i bez warstwy predykcyjnej." },
                   { area: "Asystenci konwersacyjni (RAG/LLM)", status: "Istnieja ogolne chatboty, ale brak RAG na danych turystycznych z baza wektorowa i walidacja domenowa." },
@@ -208,18 +208,18 @@ export default function TripPanelPage() {
         <SlideFooter />
       </div>
 
-      {/* ===== SLIDE 4 — PRZEJŚCIE DO NOWEJ WIEDZY ===== */}
+      {/* ===== SLIDE 4 - PRZEJŚCIE DO NOWEJ WIEDZY ===== */}
       <div className="slide-16-9">
         <SlideHeader slideNum={4} totalSlides={TOTAL} criteria={[{ code: "K5", name: "Wartosc naukowa", type: "extra" }, { code: "K1", name: "Innowacyjnosc", type: "scored" }]} />
         <div className="flex-1 min-h-0 flex flex-col">
-          <h2 className="text-[28px] font-extrabold text-[#0a0a0a] mb-1 leading-tight">Przejscie do nowej wiedzy — wklad naukowy TRIP</h2>
+          <h2 className="text-[28px] font-extrabold text-[#0a0a0a] mb-1 leading-tight">Przejscie do nowej wiedzy - wklad naukowy TRIP</h2>
           <p className="text-[15px] text-zinc-500 mb-4">Wg podrecznika Frascati: nowe elementy wnoszone ponad istniejacy stan wiedzy</p>
           <div className="flex gap-5 flex-1 min-h-0">
             <div className="flex-1 space-y-2.5">
               {[
                 { n: "1", from: "Pojedyncze zrodla (GSM LUB noclegi)", to: "Fuzja wielomodalna: GSM + karty + OTA + pogoda + transport w jednym modelu predykcyjnym", novelty: "Nowa metoda laczenia >5 klas danych dla turystyki na poziomie krajowym" },
                 { n: "2", from: "Prognozy punktowe bez miary pewnosci", to: "Kwantyfikacja niepewnosci: conformal prediction, MC-dropout, kalibracja CI 80%/90%", novelty: "Pierwsza implementacja prediction intervals dla prognoz turystycznych w skali kraju" },
-                { n: "3", from: "Brak benchmarku na polskich danych", to: "Systematyczny benchmark: 5 rodzin modeli x 4 horyzonty, jedno- vs wielozrodlowy, ΔMAPE ≥5%", novelty: "Nowy benchmark empiryczny — wklad kazdej modalnosci zmierzony" },
+                { n: "3", from: "Brak benchmarku na polskich danych", to: "Systematyczny benchmark: 5 rodzin modeli x 4 horyzonty, jedno- vs wielozrodlowy, ΔMAPE ≥5%", novelty: "Nowy benchmark empiryczny - wklad kazdej modalnosci zmierzony" },
                 { n: "4", from: "Ogolne chatboty bez domeny", to: "RAG turystyczny z lokalna baza wektorowa (HNSW), walidacja domenowa, zero danych na zewnatrz", novelty: "Pierwszy bezpieczny asystent konwersacyjny dla administracji turystycznej" },
                 { n: "5", from: "Pelne dane = pelny koszt", to: "Optymalizacja kosztow danych: 30-50% redukcja wolumenu, ≤10 p.p. wzrost MAPE", novelty: "Nowa metoda adaptacyjnego probkowania i degraded mode" },
               ].map((item) => (
@@ -238,18 +238,18 @@ export default function TripPanelPage() {
             </div>
           </div>
           <div className="gradient-bg rounded-xl px-5 py-2.5 mt-2">
-            <p className="text-[13px] text-zinc-700"><span className="font-bold">Wg podrecznika Frascati:</span> Projekt wnosi nowe elementy do stanu wiedzy — nowosc w ZASTOSOWANIU (fuzja danych, predykcja, RAG) i SKALI (caly kraj, wielozrodlowy, produkcyjny).</p>
+            <p className="text-[13px] text-zinc-700"><span className="font-bold">Wg podrecznika Frascati:</span> Projekt wnosi nowe elementy do stanu wiedzy - nowosc w ZASTOSOWANIU (fuzja danych, predykcja, RAG) i SKALI (caly kraj, wielozrodlowy, produkcyjny).</p>
           </div>
         </div>
         <SlideFooter />
       </div>
 
-      {/* ===== SLIDE 5 — Innowacyjnosc — konkurencja ===== */}
+      {/* ===== SLIDE 5 - Innowacyjnosc - konkurencja ===== */}
       <div className="slide-16-9">
         <SlideHeader slideNum={5} totalSlides={TOTAL} criteria={[{ code: "K1", name: "Innowacyjnosc rezultatow (0-5)", type: "scored" }]} />
         <div className="flex-1 min-h-0 flex flex-col">
-          <h2 className="text-[28px] font-extrabold text-[#0a0a0a] mb-1 leading-tight">Innowacyjnosc — kazdy ma cos, nikt nie ma wszystkiego</h2>
-          <p className="text-[15px] text-zinc-500 mb-3">Innowacja produktowa na skale europejska/swiatowa — potwierdzona analiza 8 platform</p>
+          <h2 className="text-[28px] font-extrabold text-[#0a0a0a] mb-1 leading-tight">Innowacyjnosc - kazdy ma cos, nikt nie ma wszystkiego</h2>
+          <p className="text-[15px] text-zinc-500 mb-3">Innowacja produktowa na skale europejska/swiatowa - potwierdzona analiza 8 platform</p>
           <div className="overflow-hidden rounded-xl border border-zinc-200 flex-1">
             <table className="w-full text-[13px]">
               <thead>
@@ -303,12 +303,12 @@ export default function TripPanelPage() {
         <SlideFooter />
       </div>
 
-      {/* ===== SLIDE 6 — Architektura i dane ===== */}
+      {/* ===== SLIDE 6 - Architektura i dane ===== */}
       <div className="slide-16-9">
         <SlideHeader slideNum={6} totalSlides={TOTAL} criteria={[{ code: "K3", name: "Zakres i adekwatnosc prac (0-5)", type: "scored" }]} />
         <div className="flex-1 min-h-0 flex flex-col">
           <h2 className="text-[28px] font-extrabold text-[#0a0a0a] mb-1 leading-tight">Architektura systemu i 67 zrodel danych</h2>
-          <p className="text-[15px] text-zinc-500 mb-3">Wspolny rdzen danych, na nim moduly operacyjne — jeden model dla wszystkich</p>
+          <p className="text-[15px] text-zinc-500 mb-3">Wspolny rdzen danych, na nim moduly operacyjne - jeden model dla wszystkich</p>
           <MermaidDiagram className="mb-3 [&_svg]:max-w-full [&_svg]:h-auto [&_svg]:max-h-[240px]" chart={`flowchart LR
     subgraph dane [67 zrodel danych]
       D1["GUS, CWOH, BDL"]
@@ -362,11 +362,11 @@ export default function TripPanelPage() {
         <SlideFooter />
       </div>
 
-      {/* ===== SLIDE 7 — Harmonogram i kamienie milowe ===== */}
+      {/* ===== SLIDE 7 - Harmonogram i kamienie milowe ===== */}
       <div className="slide-16-9">
         <SlideHeader slideNum={7} totalSlides={TOTAL} criteria={[{ code: "K3", name: "Wykonalnosc i kamienie milowe (0-5)", type: "scored" }]} />
         <div className="flex-1 min-h-0 flex flex-col">
-          <h2 className="text-[28px] font-extrabold text-[#0a0a0a] mb-1 leading-tight">3 fazy — kamienie milowe i kryteria przejscia</h2>
+          <h2 className="text-[28px] font-extrabold text-[#0a0a0a] mb-1 leading-tight">3 fazy - kamienie milowe i kryteria przejscia</h2>
           <p className="text-[15px] text-zinc-500 mb-3">40 miesiecy &middot; ~28 FTE &middot; JETLABS + SGGW rownoleglo</p>
           <div className="flex gap-0 flex-1 min-h-0 items-stretch">
             <div className="flex-1 rounded-l-xl border-l-4 border-l-purple-400 bg-purple-50/30 p-3 flex flex-col">
@@ -400,7 +400,7 @@ export default function TripPanelPage() {
               </div>
               <p className="text-[16px] font-bold text-zinc-800 mb-2">PoC i walidacja</p>
               <div className="space-y-1 mb-2">
-                {["Prototyp TRIP APP + 12 scenariuszy e2e", "Pipeline ingestion → Lakehouse", "5 rodzin modeli (LSTM, TFT, GNN, SSM...)", "TRIP MAP — mapa ciepla PoC", "18 scenariuszy co-jesli", "Benchmark: 60 wynikow, 48 porownan"].map((t) => (
+                {["Prototyp TRIP APP + 12 scenariuszy e2e", "Pipeline ingestion → Lakehouse", "5 rodzin modeli (LSTM, TFT, GNN, SSM...)", "TRIP MAP - mapa ciepla PoC", "18 scenariuszy co-jesli", "Benchmark: 60 wynikow, 48 porownan"].map((t) => (
                   <p key={t} className="text-[11px] text-zinc-600 flex items-start gap-1.5"><span className="text-blue-400 mt-0.5">&#10003;</span>{t}</p>
                 ))}
               </div>
@@ -444,11 +444,11 @@ export default function TripPanelPage() {
         <SlideFooter />
       </div>
 
-      {/* ===== SLIDE 8 — Metodologia ===== */}
+      {/* ===== SLIDE 8 - Metodologia ===== */}
       <div className="slide-16-9">
         <SlideHeader slideNum={8} totalSlides={TOTAL} criteria={[{ code: "K3", name: "Metodologia badawcza (0-5)", type: "scored" }]} />
         <div className="flex-1 min-h-0 flex flex-col">
-          <h2 className="text-[28px] font-extrabold text-[#0a0a0a] mb-1 leading-tight">Metodologia — DataOps, MLOps, wdrozenie</h2>
+          <h2 className="text-[28px] font-extrabold text-[#0a0a0a] mb-1 leading-tight">Metodologia - DataOps, MLOps, wdrozenie</h2>
           <p className="text-[15px] text-zinc-500 mb-4">Iteracyjny cykl z bramkami jakosci, kontraktami danych i odtwarzalnoscia</p>
           <div className="flex gap-6 flex-1 min-h-0">
             <div className="flex-1 space-y-3">
@@ -476,7 +476,7 @@ export default function TripPanelPage() {
               <Card className="border-0 shadow-none bg-[#0a0a0a] text-white flex-1">
                 <CardContent className="p-4 flex flex-col justify-center h-full">
                   <p className="text-[15px] font-bold mb-2">BPR vs EPR</p>
-                  <p className="text-[13px] text-zinc-300 leading-relaxed">Zad. 1-4 = <span className="gradient-text font-bold">badania przemyslowe</span> — nowa wiedza o laczeniu danych. Od Zad. 5 = prace rozwojowe budowane na tej wiedzy.</p>
+                  <p className="text-[13px] text-zinc-300 leading-relaxed">Zad. 1-4 = <span className="gradient-text font-bold">badania przemyslowe</span> - nowa wiedza o laczeniu danych. Od Zad. 5 = prace rozwojowe budowane na tej wiedzy.</p>
                 </CardContent>
               </Card>
               <Card className="border-zinc-200 shadow-none">
@@ -490,11 +490,11 @@ export default function TripPanelPage() {
         <SlideFooter />
       </div>
 
-      {/* ===== SLIDE 9 — Kompetencje zespolu ===== */}
+      {/* ===== SLIDE 9 - Kompetencje zespolu ===== */}
       <div className="slide-16-9">
         <SlideHeader slideNum={9} totalSlides={TOTAL} criteria={[{ code: "K2", name: "Kompetencje i potencjal (0-5)", type: "scored" }]} />
         <div className="flex-1 min-h-0 flex flex-col">
-          <h2 className="text-[28px] font-extrabold text-[#0a0a0a] mb-1 leading-tight">Zespol — dlaczego potrafimy to zrealizowac</h2>
+          <h2 className="text-[28px] font-extrabold text-[#0a0a0a] mb-1 leading-tight">Zespol - dlaczego potrafimy to zrealizowac</h2>
           <p className="text-[15px] text-zinc-500 mb-4">38 osob &middot; 28 FTE &middot; komplementarne kompetencje IT + nauka</p>
           <div className="flex gap-5 flex-1 min-h-0">
             <Card className="flex-1 border-purple-200 shadow-none bg-purple-50/30">
@@ -553,18 +553,18 @@ export default function TripPanelPage() {
         <SlideFooter />
       </div>
 
-      {/* ===== SLIDE 10 — Wdrozenie i korzysci ===== */}
+      {/* ===== SLIDE 10 - Wdrozenie i korzysci ===== */}
       <div className="slide-16-9">
         <SlideHeader slideNum={10} totalSlides={TOTAL} criteria={[{ code: "K4", name: "Korzysci z wdrozenia (0-1)", type: "extra" }]} />
         <div className="flex-1 min-h-0 flex flex-col">
-          <h2 className="text-[28px] font-extrabold text-[#0a0a0a] mb-1 leading-tight">Wdrozenie i korzysci — kto zyskuje i jak</h2>
+          <h2 className="text-[28px] font-extrabold text-[#0a0a0a] mb-1 leading-tight">Wdrozenie i korzysci - kto zyskuje i jak</h2>
           <p className="text-[15px] text-zinc-500 mb-3">Data wdrozenia: 2030 &middot; MSiT = Uprawniony &middot; Konsorcjum = produkty na TRIP API</p>
           <div className="flex gap-5 flex-1 min-h-0">
             <div className="flex-1 flex flex-col gap-3">
               <p className="text-[13px] text-zinc-400 uppercase tracking-widest font-bold">Korzysci spoleczne</p>
               <div className="space-y-1.5">
                 {[
-                  "Lepsze zarzadzanie ruchem — mniej przeciazen i konfliktow",
+                  "Lepsze zarzadzanie ruchem - mniej przeciazen i konfliktow",
                   "Evidence-based policy zamiast intuicji",
                   "Wieksza odpornosc sektora na kryzysy",
                 ].map((s) => (
@@ -584,8 +584,8 @@ export default function TripPanelPage() {
               <p className="text-[13px] text-zinc-400 uppercase tracking-widest font-bold mt-1">Korzysci srodowiskowe</p>
               <div className="space-y-1.5">
                 {[
-                  "Ograniczenie presji na wrazliwe obszary — parki, centra miast",
-                  "Efektywniejszy transport — redukcja CO2",
+                  "Ograniczenie presji na wrazliwe obszary - parki, centra miast",
+                  "Efektywniejszy transport - redukcja CO2",
                 ].map((s) => (
                   <p key={s} className="text-[12px] text-zinc-600 flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-full bg-purple-400 flex-shrink-0" />{s}</p>
                 ))}
@@ -617,18 +617,18 @@ export default function TripPanelPage() {
         <SlideFooter />
       </div>
 
-      {/* ===== SLIDE 11 — PWI, etyka AI, bezpieczenstwo ===== */}
+      {/* ===== SLIDE 11 - PWI, etyka AI, bezpieczenstwo ===== */}
       <div className="slide-16-9">
         <SlideHeader slideNum={11} totalSlides={TOTAL} criteria={[{ code: "KD3", name: "PWI", type: "access" }, { code: "KD4", name: "Etyka AI", type: "access" }]} />
         <div className="flex-1 min-h-0 flex flex-col">
           <h2 className="text-[28px] font-extrabold text-[#0a0a0a] mb-1 leading-tight">Bezpieczenstwo, etyka AI i prawa wlasnosci intelektualnej</h2>
-          <p className="text-[15px] text-zinc-500 mb-4">Trzy krytyczne tematy — proaktywna odpowiedz</p>
+          <p className="text-[15px] text-zinc-500 mb-4">Trzy krytyczne tematy - proaktywna odpowiedz</p>
           <div className="grid grid-cols-3 gap-5 flex-1 min-h-0">
             <Card className="shadow-none border-zinc-200">
               <CardContent className="p-4 flex flex-col h-full">
                 <p className="text-[17px] font-bold text-zinc-800 mb-3">PWI i czystosc patentowa</p>
                 <div className="space-y-2">
-                  {["Ochrona: prawo autorskie (nie patent)", "Analiza FTO: USPTO, EPO, WIPO — brak blokad", "NDA + kontrola publikacji + need-to-know", "Przeniesienie PWI na Uprawnionego (MSiT)", "Scenariusz bez fazy II/III: licencja nieodplatna"].map((s) => (
+                  {["Ochrona: prawo autorskie (nie patent)", "Analiza FTO: USPTO, EPO, WIPO - brak blokad", "NDA + kontrola publikacji + need-to-know", "Przeniesienie PWI na Uprawnionego (MSiT)", "Scenariusz bez fazy II/III: licencja nieodplatna"].map((s) => (
                     <p key={s} className="text-[12px] text-zinc-600 flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-full bg-green-400 flex-shrink-0" />{s}</p>
                   ))}
                 </div>
@@ -638,7 +638,7 @@ export default function TripPanelPage() {
               <CardContent className="p-4 flex flex-col h-full">
                 <p className="text-[17px] font-bold text-zinc-800 mb-3">Etyka AI</p>
                 <div className="space-y-2">
-                  {["AI Act: DSS, ograniczone ryzyko", "LLM dziala lokalnie — zero danych na zewnatrz", "100% przetwarzania w EOG", "Privacy-by-design: agregacja, anonimizacja", "k-anonimowsc: min. 50 osob", "DPIA od Fazy I"].map((s) => (
+                  {["AI Act: DSS, ograniczone ryzyko", "LLM dziala lokalnie - zero danych na zewnatrz", "100% przetwarzania w EOG", "Privacy-by-design: agregacja, anonimizacja", "k-anonimowsc: min. 50 osob", "DPIA od Fazy I"].map((s) => (
                     <p key={s} className="text-[12px] text-zinc-600 flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-full bg-blue-400 flex-shrink-0" />{s}</p>
                   ))}
                 </div>
@@ -652,7 +652,7 @@ export default function TripPanelPage() {
                   <p className="text-[17px] font-bold text-zinc-800">Bezpieczenstwo</p>
                 </div>
                 <div className="space-y-2">
-                  {["ISO 27001 — juz posiadane", "ISO 42001 — etapowo", "RBAC, szyfrowanie, audyt", "Izolacja srodowisk, zarzadzanie sekretami", "Monitoring end-to-end (Prometheus/Grafana)"].map((s) => (
+                  {["ISO 27001 - juz posiadane", "ISO 42001 - etapowo", "RBAC, szyfrowanie, audyt", "Izolacja srodowisk, zarzadzanie sekretami", "Monitoring end-to-end (Prometheus/Grafana)"].map((s) => (
                     <p key={s} className="text-[12px] text-zinc-600 flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-full bg-purple-400 flex-shrink-0" />{s}</p>
                   ))}
                 </div>
@@ -670,7 +670,7 @@ export default function TripPanelPage() {
         <SlideFooter />
       </div>
 
-      {/* ===== SLIDE 12 — Rownosc, zrownowazone, konsorcjum, dyfuzja ===== */}
+      {/* ===== SLIDE 12 - Rownosc, zrownowazone, konsorcjum, dyfuzja ===== */}
       <div className="slide-16-9">
         <SlideHeader slideNum={12} totalSlides={TOTAL} criteria={[
           { code: "KD5", name: "Dyfuzja", type: "access" },
@@ -680,7 +680,7 @@ export default function TripPanelPage() {
         ]} />
         <div className="flex-1 min-h-0 flex flex-col">
           <h2 className="text-[28px] font-extrabold text-[#0a0a0a] mb-1 leading-tight">Konsorcjum, rownosc szans, zrownowazony rozwoj i dyfuzja</h2>
-          <p className="text-[15px] text-zinc-500 mb-4">Kryteria TAK/NIE — spelnienie</p>
+          <p className="text-[15px] text-zinc-500 mb-4">Kryteria TAK/NIE - spelnienie</p>
           <div className="grid grid-cols-2 gap-5 flex-1 min-h-0">
             <Card className="shadow-none border-zinc-200">
               <CardContent className="p-4">
@@ -695,7 +695,7 @@ export default function TripPanelPage() {
               <CardContent className="p-4">
                 <p className="text-[16px] font-bold text-zinc-800 mb-3">KD5: Efekt dyfuzji</p>
                 <div className="space-y-2">
-                  <p className="text-[13px] text-zinc-600">Nie dotyczy (konsorcjum MŚP + uczelnia) — brak obowiazku.</p>
+                  <p className="text-[13px] text-zinc-600">Nie dotyczy (konsorcjum MŚP + uczelnia) - brak obowiazku.</p>
                   <p className="text-[13px] text-zinc-600">Jednoczesnie: wspolpraca z organizacjami (Lewiatan, KRGiC, ROT/LOT) zapewnia naturalny efekt dyfuzji.</p>
                 </div>
               </CardContent>
@@ -705,8 +705,8 @@ export default function TripPanelPage() {
                 <p className="text-[16px] font-bold text-zinc-800 mb-3">KD6: Rownosc szans</p>
                 <div className="space-y-2">
                   {[
-                    "TRIP APP/Mobile: WCAG 2.1 AA — dostepnosc dla osob z niepelnosprawnosciami",
-                    "Brak dyskryminacji w algorytmach — dane zagregowane, brak profilowania osobistego",
+                    "TRIP APP/Mobile: WCAG 2.1 AA - dostepnosc dla osob z niepelnosprawnosciami",
+                    "Brak dyskryminacji w algorytmach - dane zagregowane, brak profilowania osobistego",
                     "Rekrutacja kadry: rownosc plci i niedyskryminacja",
                     "Interfejs konwersacyjny: obniza bariery dla uzytkownikow nietechnicznych",
                   ].map((s) => (
@@ -722,8 +722,8 @@ export default function TripPanelPage() {
                   {[
                     "Ograniczenie presji na wrazliwe obszary przyrodnicze",
                     "Redukcja CO2 przez lepsze planowanie transportu turystycznego",
-                    "Wsparcie zrownowazonego rozlozenia ruchu — mniej przeciazen",
-                    "Optymalizacja kosztow danych — mniej zasobow obliczeniowych",
+                    "Wsparcie zrownowazonego rozlozenia ruchu - mniej przeciazen",
+                    "Optymalizacja kosztow danych - mniej zasobow obliczeniowych",
                   ].map((s) => (
                     <p key={s} className="text-[12px] text-zinc-600 flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-full bg-green-400 flex-shrink-0" />{s}</p>
                   ))}
@@ -735,12 +735,12 @@ export default function TripPanelPage() {
         <SlideFooter />
       </div>
 
-      {/* ===== SLIDE 13 — Podsumowanie ===== */}
+      {/* ===== SLIDE 13 - Podsumowanie ===== */}
       <div className="slide-16-9">
         <SlideHeader slideNum={13} totalSlides={TOTAL} criteria={[{ code: "KD2", name: "Budzet", type: "access" }]} />
         <div className="flex-1 flex gap-8 min-h-0">
           <div className="flex-1 flex flex-col justify-center">
-            <h2 className="text-[28px] font-extrabold text-[#0a0a0a] mb-5 leading-tight">Podsumowanie — karta wynikow eksperta</h2>
+            <h2 className="text-[28px] font-extrabold text-[#0a0a0a] mb-5 leading-tight">Podsumowanie - karta wynikow eksperta</h2>
             <div className="space-y-3 mb-5">
               {[
                 { code: "K1", name: "Innowacyjnosc", answer: "Produktowa, skala europejska/swiatowa. 67 zrodel, fuzja wielomodalna, krajowy system.", target: "5/5" },

@@ -28,7 +28,7 @@ const documents = [
   },
   {
     title: "Iwona Ulenberg",
-    desc: "Program partnerski — model prowizyjny, podział obowiązków",
+    desc: "Program partnerski - model prowizyjny, podział obowiązków",
     href: "/iwona-partnership",
     pages: 3,
     type: "Partner",
@@ -39,6 +39,34 @@ const documents = [
     href: "/sphinx-partnership",
     pages: 4,
     type: "Współpraca",
+  },
+  {
+    title: "Restaumatic",
+    desc: "Integracja narzędzia w panelu restauracji + oferta dla agencji",
+    href: "/restaumatica-partnership",
+    pages: 4,
+    type: "Współpraca",
+  },
+  {
+    title: "Global Tips",
+    desc: "Onepager: jak mysite.ai pomaga restauracjom - nie „za Was”",
+    href: "/global-tips-onepager",
+    pages: 1,
+    type: "Onepager",
+  },
+  {
+    title: "Przykład dla sales",
+    desc: "Materiał prezentacyjny mysite.ai dla handlowców, bez kodu promocyjnego",
+    href: "/global-tips-onepager-2",
+    pages: 1,
+    type: "Onepager",
+  },
+  {
+    title: "Slav Imperium",
+    desc: "Status projektu + oferta Concierge dla 6 restauracji Sławka",
+    href: "/slav-imperium",
+    pages: 8,
+    type: "Projekt",
   },
   {
     title: "Wealthon",
@@ -88,7 +116,7 @@ export default function Home() {
           ))}
         </div>
 
-        <p className="text-[11px] text-zinc-400 mt-8 text-center">mysite.ai &copy; 2026 — dokumenty poufne</p>
+        <p className="text-[11px] text-zinc-400 mt-8 text-center">mysite.ai &copy; 2026 - dokumenty poufne</p>
       </div>
     </div>
   );
