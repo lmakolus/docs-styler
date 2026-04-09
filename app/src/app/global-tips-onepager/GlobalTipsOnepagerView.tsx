@@ -1,8 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import { PrintPdfButton } from "./PrintPdfButton";
-
 function NavLogo() {
   return (
     <svg width={117} height={28} viewBox="0 0 117 36" fill="none" xmlns="http://www.w3.org/2000/svg" className="h-7 w-auto">
@@ -23,115 +21,42 @@ function NavLogo() {
 
 const displayClass = "[font-family:var(--font-global-tips-display),system-ui,sans-serif]";
 
-function MysiteCta({ className = "" }: { className?: string }) {
-  return (
-    <p className={`text-[15px] leading-relaxed text-[#5a5750] ${className}`}>
-      Wejdź na{" "}
-      <a
-        href="https://mysite.ai"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="font-semibold text-[#0a0a0a] underline decoration-[#c4c2bc] underline-offset-[3px]"
-      >
-        mysite.ai
-      </a>{" "}
-      i sprawdź.
-    </p>
-  );
-}
-
-export type GlobalTipsOnepagerVariant = "document" | "website" | "sales";
+export type GlobalTipsOnepagerVariant = "website" | "sales";
 
 export function GlobalTipsOnepagerView({ variant }: { variant: GlobalTipsOnepagerVariant }) {
-  const isDoc = variant === "document";
   const isSales = variant === "sales";
   const navBadgeWeb = isSales ? "Przykład dla sales" : "Global Tips";
-  const sectionGrid = isDoc ? "mx-auto grid w-full max-w-full" : "mx-auto grid w-full max-w-[1100px]";
-  const sectionBlock = isDoc ? "mx-auto w-full max-w-full" : "mx-auto w-full max-w-[1100px]";
+  const sectionGrid = "mx-auto grid w-full max-w-[1100px]";
+  const sectionBlock = "mx-auto w-full max-w-[1100px]";
 
   return (
-    <div
-      className={
-        isDoc
-          ? "global-tips-doc mx-auto min-h-screen max-w-[210mm] bg-white px-5 py-6 shadow-sm print:max-w-none print:px-2 print:py-3 print:shadow-none md:px-8 md:py-8"
-          : "min-h-screen bg-white text-[#0a0a0a] antialiased"
-      }
-    >
-      {isDoc ? (
-        <div className="mb-6 flex flex-col gap-3 border-b border-[#e4e2de] pb-4 print:hidden sm:flex-row sm:items-center sm:justify-between">
-          <div className="min-w-0 text-[12px] leading-relaxed text-[#9e9b95]">
-            <p className="font-medium text-[#5a5750]">Pobranie jako plik PDF</p>
-            <p className="mt-1">
-              Kliknij przycisk obok albo użyj skrótu{" "}
-              <kbd className="rounded border border-[#e4e2de] bg-[#f8f8f7] px-1.5 py-0.5 font-sans text-[11px] text-[#0a0a0a]">
-                Ctrl
-              </kbd>
-              {" + "}
-              <kbd className="rounded border border-[#e4e2de] bg-[#f8f8f7] px-1.5 py-0.5 font-sans text-[11px] text-[#0a0a0a]">
-                P
-              </kbd>
-              {" (Windows) lub "}
-              <kbd className="rounded border border-[#e4e2de] bg-[#f8f8f7] px-1.5 py-0.5 font-sans text-[11px] text-[#0a0a0a]">
-                ⌘
-              </kbd>
-              {" + "}
-              <kbd className="rounded border border-[#e4e2de] bg-[#f8f8f7] px-1.5 py-0.5 font-sans text-[11px] text-[#0a0a0a]">
-                P
-              </kbd>
-              {" (Mac). W oknie drukowania wybierz „Zapisz jako PDF”."}
-            </p>
-            <p className="mt-2 text-[11px] text-[#9e9b95]">
-              W Chrome i Edge włącz <span className="font-medium text-[#5a5750]">Grafika w tle</span>, żeby PDF miał kolory i szare tła jak na ekranie.
-            </p>
-            <p className="mt-2 text-[11px]">Global Tips · mysite.ai</p>
-          </div>
-          <PrintPdfButton />
-        </div>
-      ) : null}
+    <div className="min-h-screen bg-white text-[#0a0a0a] antialiased">
       {/* NAV */}
-      {isDoc ? (
-        <nav className="mb-10 flex flex-wrap items-center justify-between gap-4 border-b border-[#e4e2de] pb-6 print:mb-4 print:break-inside-avoid print:pb-3">
-          <Link href="/" className="flex items-center gap-2 no-underline print:text-black">
-            <NavLogo />
-          </Link>
-          <span className="rounded-full border border-[#e4e2de] bg-[#f8f8f7] px-3 py-1 text-xs font-medium text-[#5a5750]">
-            Global Tips
-          </span>
-          <MysiteCta className="text-right text-[13px] sm:text-left" />
-        </nav>
-      ) : (
-        <nav className="sticky top-0 z-[100] flex h-[60px] items-center justify-between border-b border-[#e4e2de] bg-white/90 px-5 backdrop-blur-md md:px-10">
-          <Link href="/" className="flex items-center gap-2 no-underline">
-            <NavLogo />
-          </Link>
-          <span
-            className={
-              isSales
-                ? "max-w-[min(100%,200px)] truncate rounded-full border border-[#e4e2de] bg-[#f8f8f7] px-3 py-1 text-center text-[11px] font-medium leading-tight text-[#5a5750] sm:text-xs"
-                : "hidden rounded-full border border-[#e4e2de] bg-[#f8f8f7] px-3 py-1 text-xs font-medium text-[#5a5750] sm:inline"
-            }
-          >
-            {navBadgeWeb}
-          </span>
-          <a
-            href="https://mysite.ai"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="rounded-lg bg-[#0a0a0a] px-5 py-2 text-[13px] font-semibold text-white no-underline transition-opacity hover:opacity-80"
-          >
-            mysite.ai ↗
-          </a>
-        </nav>
-      )}
+      <nav className="sticky top-0 z-[100] flex h-[60px] items-center justify-between border-b border-[#e4e2de] bg-white/90 px-5 backdrop-blur-md md:px-10">
+        <Link href="/" className="flex items-center gap-2 no-underline">
+          <NavLogo />
+        </Link>
+        <span
+          className={
+            isSales
+              ? "max-w-[min(100%,200px)] truncate rounded-full border border-[#e4e2de] bg-[#f8f8f7] px-3 py-1 text-center text-[11px] font-medium leading-tight text-[#5a5750] sm:text-xs"
+              : "hidden rounded-full border border-[#e4e2de] bg-[#f8f8f7] px-3 py-1 text-xs font-medium text-[#5a5750] sm:inline"
+          }
+        >
+          {navBadgeWeb}
+        </span>
+        <a
+          href="https://mysite.ai"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="rounded-lg bg-[#0a0a0a] px-5 py-2 text-[13px] font-semibold text-white no-underline transition-opacity hover:opacity-80"
+        >
+          mysite.ai ↗
+        </a>
+      </nav>
 
       {/* HERO */}
-      <div
-        className={
-          isDoc
-            ? "mx-auto grid w-full grid-cols-1 items-center gap-10 py-4 print:grid-cols-2 print:gap-6 print:py-4 md:grid-cols-2 md:gap-12 md:py-8 lg:gap-16"
-            : "mx-auto grid max-w-[1100px] items-center gap-10 px-5 py-16 md:grid-cols-2 md:gap-16 md:px-10 md:py-24"
-        }
-      >
+      <div className="mx-auto grid max-w-[1100px] items-center gap-10 px-5 py-16 md:grid-cols-2 md:gap-16 md:px-10 md:py-24">
         <div>
           <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#e4e2de] bg-[#f8f8f7] px-3 py-1.5 text-xs font-medium text-[#5a5750]">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
@@ -145,24 +70,18 @@ export function GlobalTipsOnepagerView({ variant }: { variant: GlobalTipsOnepage
             <strong className="font-semibold text-[#0a0a0a]">mysite.ai</strong> pomaga restauracjom wykorzystać social media, reklamy i stronę www -
             aplikacja i AI ułatwiają pracę, a <strong className="font-semibold text-[#0a0a0a]">decyzje zostają u Was</strong>.
           </p>
-          {isDoc ? (
-            <div className="mt-9">
-              <MysiteCta />
-            </div>
-          ) : (
-            <div className="mt-9 flex flex-wrap items-center gap-3">
-              <a
-                href="https://mysite.ai"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-[10px] bg-[#0a0a0a] px-7 py-3.5 text-sm font-semibold text-white no-underline shadow-lg transition hover:-translate-y-0.5 hover:shadow-xl"
-              >
-                Sprawdź mysite.ai ↗
-              </a>
-            </div>
-          )}
+          <div className="mt-9 flex flex-wrap items-center gap-3">
+            <a
+              href="https://mysite.ai"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-[10px] bg-[#0a0a0a] px-7 py-3.5 text-sm font-semibold text-white no-underline shadow-lg transition hover:-translate-y-0.5 hover:shadow-xl"
+            >
+              Sprawdź mysite.ai ↗
+            </a>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 rounded-[20px] border border-[#e4e2de] bg-[#f8f8f7] p-8 print:break-inside-avoid print:p-5">
+        <div className="flex flex-col gap-4 rounded-[20px] border border-[#e4e2de] bg-[#f8f8f7] p-8">
           <div className="grid grid-cols-2 gap-3">
             <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-5">
               <p className="text-3xl font-extrabold tracking-tight text-emerald-600">
@@ -211,15 +130,15 @@ export function GlobalTipsOnepagerView({ variant }: { variant: GlobalTipsOnepage
               <span className="rounded bg-[#0a0a0a] px-1.5 py-0.5 text-white">pomagamy restauracji</span>
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-base text-[#5a5750]">
-              Nie musicie być ekspertami od marketingu - dajemy narzędzia, AI i wsparcie, żebyście mogli działać szybciej i pewniej, bez oddawania decyzji „na outsourcing”.
+              Nie musicie być ekspertami od marketingu - dajemy narzędzia, AI i wsparcie, żebyście mogli działać szybciej i pewniej, bez oddawania decyzji {"\u201E"}na outsourcing{"\u201D"}.
             </p>
           </div>
-          <div className="grid gap-px overflow-hidden rounded-2xl border border-[#e4e2de] bg-[#e4e2de] print:grid-cols-3 md:grid-cols-3">
+          <div className="grid gap-px overflow-hidden rounded-2xl border border-[#e4e2de] bg-[#e4e2de] md:grid-cols-3">
             {[
               {
                 n: "1",
                 title: "Postowanie",
-                body: "AI podpowiada tematy i przygotowuje szkice grafik oraz tekstów - Ty zatwierdzasz i publikujesz (albo planujesz w kalendarzu). My nie „prowadzimy profilu za Ciebie”.",
+                body: "AI podpowiada tematy i przygotowuje szkice grafik oraz tekstów - Ty zatwierdzasz i publikujesz (albo planujesz w kalendarzu). My nie \u201Eprowadzimy profilu za Ciebie\u201D.",
                 detail: "Facebook + Instagram · Twoja akceptacja · AI jako wsparcie",
               },
               {
@@ -251,8 +170,8 @@ export function GlobalTipsOnepagerView({ variant }: { variant: GlobalTipsOnepage
       <hr className="border-0 border-t border-[#e4e2de]" />
 
       {/* FEATURE POSTING */}
-      <section className={`${sectionGrid} grid-cols-1 items-center gap-12 px-5 py-24 print:grid-cols-2 print:gap-8 print:py-12 md:grid-cols-2 md:gap-20 md:px-10`}>
-        <div className="print:break-inside-avoid">
+      <section className={`${sectionGrid} grid-cols-1 items-center gap-12 px-5 py-24 md:grid-cols-2 md:gap-20 md:px-10`}>
+        <div>
           <span className="mb-5 inline-block rounded-md border border-[#e4e2de] bg-[#f8f8f7] px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-[#5a5750]">
             Postowanie
           </span>
@@ -279,7 +198,7 @@ export function GlobalTipsOnepagerView({ variant }: { variant: GlobalTipsOnepage
             ))}
           </ul>
         </div>
-        <div className="grid grid-cols-2 items-start gap-0.5 overflow-hidden rounded-2xl border border-[#e4e2de] bg-[#0a0a0a] print:break-inside-avoid">
+        <div className="grid grid-cols-2 items-start gap-0.5 overflow-hidden rounded-2xl border border-[#e4e2de] bg-[#0a0a0a]">
           <figure className="relative aspect-[9/16] w-full overflow-hidden">
             <Image
               src="/global-tips/post-przed.png"
@@ -310,8 +229,8 @@ export function GlobalTipsOnepagerView({ variant }: { variant: GlobalTipsOnepage
       <hr className="border-0 border-t border-[#e4e2de]" />
 
       {/* FEATURE ADS */}
-      <section className={`${sectionGrid} grid-cols-1 items-center gap-12 px-5 py-24 print:grid-cols-2 print:gap-8 print:py-12 print:[direction:ltr] md:grid-cols-2 md:gap-20 md:px-10 md:[direction:rtl]`}>
-        <div className="print:break-inside-avoid md:[direction:ltr]">
+      <section className={`${sectionGrid} grid-cols-1 items-center gap-12 px-5 py-24 md:grid-cols-2 md:gap-20 md:px-10 md:[direction:rtl]`}>
+        <div className="md:[direction:ltr]">
           <span className="mb-5 inline-block rounded-md border border-[#e4e2de] bg-[#f8f8f7] px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-[#5a5750]">
             Reklamy i raporty
           </span>
@@ -337,9 +256,9 @@ export function GlobalTipsOnepagerView({ variant }: { variant: GlobalTipsOnepage
             ))}
           </ul>
         </div>
-        <div className="overflow-hidden rounded-2xl border border-[#e4e2de] bg-white print:break-inside-avoid md:[direction:ltr]">
-          <div className="flex items-center gap-2 bg-[#0a0a0a] px-5 py-4 text-[13px] font-semibold text-white print:px-4 print:py-3">
-            <span>📈</span> Tygodniowy raport · przykład
+        <div className="overflow-hidden rounded-2xl border border-[#e4e2de] bg-white md:[direction:ltr]">
+          <div className="flex items-center gap-2 bg-[#0a0a0a] px-5 py-4 text-[13px] font-semibold text-white">
+            <span>📈</span> Tygodniowy raport &middot; przykład
           </div>
           <div className="flex flex-col gap-3 p-5">
             <div className="overflow-hidden rounded-[10px] border border-[#f0efed] bg-[#f8f8f7]">
@@ -377,8 +296,8 @@ export function GlobalTipsOnepagerView({ variant }: { variant: GlobalTipsOnepage
       <hr className="border-0 border-t border-[#e4e2de]" />
 
       {/* FEATURE WEB */}
-      <section className={`${sectionGrid} grid-cols-1 items-center gap-12 px-5 py-24 print:grid-cols-2 print:gap-8 print:py-12 md:grid-cols-2 md:gap-20 md:px-10`}>
-        <div className="print:break-inside-avoid">
+      <section className={`${sectionGrid} grid-cols-1 items-center gap-12 px-5 py-24 md:grid-cols-2 md:gap-20 md:px-10`}>
+        <div>
           <span className="mb-5 inline-block rounded-md border border-[#e4e2de] bg-[#f8f8f7] px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-[#5a5750]">
             Strony www
           </span>
@@ -411,7 +330,7 @@ export function GlobalTipsOnepagerView({ variant }: { variant: GlobalTipsOnepage
             </a>
           </div>
         </div>
-        <div className="flex flex-col gap-3 print:break-inside-avoid">
+        <div className="flex flex-col gap-3">
           <div className="flex items-center gap-4 rounded-xl border border-[#e4e2de] bg-white p-4 md:p-5">
             <span className="text-2xl">🍣</span>
             <div>
@@ -451,44 +370,35 @@ export function GlobalTipsOnepagerView({ variant }: { variant: GlobalTipsOnepage
         </div>
       </section>
 
-      {!isSales ? (
-        <>
-          {/* PROMO GLOBALTIPS */}
-          <section className="border-t border-emerald-200/80 bg-gradient-to-b from-emerald-50 to-[#f0fdf4] px-5 py-14 print:break-inside-avoid md:px-10 md:py-16">
-            <div className="mx-auto max-w-[720px] text-center print:break-inside-avoid">
-              <span className="mb-4 inline-block rounded-full border border-emerald-200 bg-white px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-emerald-800">
-                Oferta Global Tips
-              </span>
-              <h2 className={`${displayClass} text-[clamp(1.5rem,3.5vw,2rem)] font-semibold leading-tight tracking-tight text-[#0a0a0a]`}>
-                Pierwszy miesiąc <span className="whitespace-nowrap">za darmo</span>
-              </h2>
-              <p className="mx-auto mt-3 max-w-md text-[15px] leading-relaxed text-[#5a5750]">
-                Podaj kod przy kontakcie z nami lub rejestracji - obniżymy pierwszy miesiąc do 0 zł.
-              </p>
-              <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center sm:gap-4">
-                <div className="w-full max-w-sm rounded-xl border-2 border-dashed border-emerald-300 bg-white px-6 py-4 shadow-sm">
-                  <p className="text-[11px] font-semibold uppercase tracking-wider text-[#9e9b95]">Kod rabatowy</p>
-                  <p className="mt-1 font-mono text-2xl font-bold tracking-[0.2em] text-[#0a0a0a] sm:text-3xl">GLOBALTIPS</p>
-                </div>
+      {!isSales && (
+        <section className="border-t border-emerald-200/80 bg-gradient-to-b from-emerald-50 to-[#f0fdf4] px-5 py-14 md:px-10 md:py-16">
+          <div className="mx-auto max-w-[720px] text-center">
+            <span className="mb-4 inline-block rounded-full border border-emerald-200 bg-white px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-emerald-800">
+              Oferta Global Tips
+            </span>
+            <h2 className={`${displayClass} text-[clamp(1.5rem,3.5vw,2rem)] font-semibold leading-tight tracking-tight text-[#0a0a0a]`}>
+              Pierwszy miesiąc <span className="whitespace-nowrap">za darmo</span>
+            </h2>
+            <p className="mx-auto mt-3 max-w-md text-[15px] leading-relaxed text-[#5a5750]">
+              Podaj kod przy kontakcie z nami lub rejestracji - obniżymy pierwszy miesiąc do 0 zł.
+            </p>
+            <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center sm:gap-4">
+              <div className="w-full max-w-sm rounded-xl border-2 border-dashed border-emerald-300 bg-white px-6 py-4 shadow-sm">
+                <p className="text-[11px] font-semibold uppercase tracking-wider text-[#9e9b95]">Kod rabatowy</p>
+                <p className="mt-1 font-mono text-2xl font-bold tracking-[0.2em] text-[#0a0a0a] sm:text-3xl">GLOBALTIPS</p>
               </div>
-              {isDoc ? (
-                <div className="mt-8 flex justify-center">
-                  <MysiteCta className="text-center" />
-                </div>
-              ) : (
-                <a
-                  href="https://mysite.ai"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-8 inline-flex items-center justify-center rounded-[10px] bg-[#0a0a0a] px-8 py-3.5 text-sm font-semibold text-white no-underline shadow-md transition hover:-translate-y-0.5 hover:shadow-lg"
-                >
-                  Skorzystaj na mysite.ai ↗
-                </a>
-              )}
             </div>
-          </section>
-        </>
-      ) : null}
+            <a
+              href="https://mysite.ai"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-8 inline-flex items-center justify-center rounded-[10px] bg-[#0a0a0a] px-8 py-3.5 text-sm font-semibold text-white no-underline shadow-md transition hover:-translate-y-0.5 hover:shadow-lg"
+            >
+              Skorzystaj na mysite.ai ↗
+            </a>
+          </div>
+        </section>
+      )}
 
       {/* PRICING */}
       <div className="border-t border-[#e4e2de] bg-[#f8f8f7]">
@@ -498,17 +408,12 @@ export function GlobalTipsOnepagerView({ variant }: { variant: GlobalTipsOnepage
             <h2 className={`${displayClass} text-[clamp(1.75rem,4vw,2.75rem)] font-semibold tracking-tight`}>
               Wybierz plan dla restauracji
             </h2>
-            <p className="mt-2 text-[15px] text-[#5a5750]">Zobowiązanie 12 miesięcy · płatność miesięczna</p>
-            {isDoc ? (
-              <div className="mx-auto mt-6 max-w-md">
-                <MysiteCta className="text-center" />
-              </div>
-            ) : null}
+            <p className="mt-2 text-[15px] text-[#5a5750]">Zobowiązanie 12 miesięcy &middot; płatność miesięczna</p>
           </div>
 
-          <div className="mb-12 grid grid-cols-1 gap-5 print:grid-cols-3 print:gap-3 md:grid-cols-3">
+          <div className="mb-12 grid grid-cols-1 gap-5 md:grid-cols-3">
             {/* Pro Lite */}
-            <div className="flex flex-col rounded-2xl border border-[#e4e2de] bg-white p-7 print:break-inside-avoid print:p-4 md:p-8">
+            <div className="flex flex-col rounded-2xl border border-[#e4e2de] bg-white p-7 md:p-8">
               <div className="mb-6">
                 <div className="mb-1.5 flex flex-wrap items-center gap-2">
                   <span className="text-lg font-bold">Pro Lite</span>
@@ -523,16 +428,14 @@ export function GlobalTipsOnepagerView({ variant }: { variant: GlobalTipsOnepage
                 </div>
                 <p className="mt-1 text-xs text-[#9e9b95]">Płatność miesięczna, zobowiązanie 12 mies.</p>
               </div>
-              {!isDoc ? (
-                <a
-                  href="https://mysite.ai"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mb-6 block rounded-[10px] bg-[#0a0a0a] py-3 text-center text-sm font-semibold text-white no-underline hover:opacity-90"
-                >
-                  Skontaktuj się z nami
-                </a>
-              ) : null}
+              <a
+                href="https://mysite.ai"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mb-6 block rounded-[10px] bg-[#0a0a0a] py-3 text-center text-sm font-semibold text-white no-underline hover:opacity-90"
+              >
+                Skontaktuj się z nami
+              </a>
               <ul className="flex flex-1 flex-col gap-2 text-[13px] text-[#5a5750]">
                 {["Posty na Facebooku i Instagramie", "Popraw zdjęcie jednym kliknięciem", "Grafiki i banery z AI", "Asystent do tekstu postów", "Kalendarz publikacji", "Reklamy Meta"].map((f) => (
                   <li key={f} className="flex gap-2">
@@ -552,7 +455,7 @@ export function GlobalTipsOnepagerView({ variant }: { variant: GlobalTipsOnepage
             </div>
 
             {/* Pro Unlimited */}
-            <div className="relative flex flex-col rounded-2xl border-2 border-[#0a0a0a] bg-white p-7 shadow-xl print:break-inside-avoid print:p-4 md:p-8">
+            <div className="relative flex flex-col rounded-2xl border-2 border-[#0a0a0a] bg-white p-7 shadow-xl md:p-8">
               <div className="mb-6">
                 <div className="mb-1.5 flex flex-wrap items-center gap-2">
                   <span className="text-lg font-bold">Pro Unlimited</span>
@@ -565,16 +468,14 @@ export function GlobalTipsOnepagerView({ variant }: { variant: GlobalTipsOnepage
                 </div>
                 <p className="mt-1 text-xs text-[#9e9b95]">Płatność miesięczna, zobowiązanie 12 mies.</p>
               </div>
-              {!isDoc ? (
-                <a
-                  href="https://mysite.ai"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mb-6 block rounded-[10px] bg-[#0a0a0a] py-3 text-center text-sm font-semibold text-white no-underline hover:opacity-90"
-                >
-                  Skontaktuj się z nami
-                </a>
-              ) : null}
+              <a
+                href="https://mysite.ai"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mb-6 block rounded-[10px] bg-[#0a0a0a] py-3 text-center text-sm font-semibold text-white no-underline hover:opacity-90"
+              >
+                Skontaktuj się z nami
+              </a>
               <ul className="flex flex-1 flex-col gap-2 text-[13px] text-[#5a5750]">
                 {["Wszystko z Pro Lite, plus:", "Nielimitowany dostęp", "Kilka profili FB/IG", "Strategie reklam per lokal", "Asystent prowadzi Cię krok po kroku", "Wsparcie specjalisty", "Moderacja komentarzy (wkrótce)"].map((f) => (
                   <li key={f} className="flex gap-2">
@@ -586,7 +487,7 @@ export function GlobalTipsOnepagerView({ variant }: { variant: GlobalTipsOnepage
             </div>
 
             {/* Concierge */}
-            <div className="flex flex-col rounded-2xl border border-[#e4e2de] bg-white p-7 print:break-inside-avoid print:p-4 md:p-8">
+            <div className="flex flex-col rounded-2xl border border-[#e4e2de] bg-white p-7 md:p-8">
               <div className="mb-6">
                 <div className="mb-1.5 flex flex-wrap items-center gap-2">
                   <span className="text-lg font-bold">Concierge</span>
@@ -599,16 +500,14 @@ export function GlobalTipsOnepagerView({ variant }: { variant: GlobalTipsOnepage
                 </div>
                 <p className="mt-1 text-xs text-[#9e9b95]">Płatność miesięczna, zobowiązanie 12 mies.</p>
               </div>
-              {!isDoc ? (
-                <a
-                  href="https://mysite.ai"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mb-6 block rounded-[10px] bg-[#0a0a0a] py-3 text-center text-sm font-semibold text-white no-underline hover:opacity-90"
-                >
-                  Skontaktuj się z nami
-                </a>
-              ) : null}
+              <a
+                href="https://mysite.ai"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mb-6 block rounded-[10px] bg-[#0a0a0a] py-3 text-center text-sm font-semibold text-white no-underline hover:opacity-90"
+              >
+                Skontaktuj się z nami
+              </a>
               <ul className="flex flex-1 flex-col gap-2 text-[13px] text-[#5a5750]">
                 {["Wszystko z Pro Unlimited, plus:", "Opiekun + specjalista od reklam", "15 propozycji postów / mc - Ty zatwierdzasz", "Możliwość kolejnych lokali", "Wsparcie przy stronie w pakiecie", "Wsparcie przy sesji zdjęciowej w pakiecie", "Raporty i rekomendacje - decyzje u Ciebie"].map((f) => (
                   <li key={f} className="flex gap-2">
@@ -621,7 +520,7 @@ export function GlobalTipsOnepagerView({ variant }: { variant: GlobalTipsOnepage
           </div>
 
           <h3 className="mb-5 text-center text-xl font-bold tracking-tight">Masz więcej lokali? Potrzebujesz więcej?</h3>
-          <div className="grid grid-cols-1 gap-3.5 print:grid-cols-2 md:grid-cols-2">
+          <div className="grid grid-cols-1 gap-3.5 md:grid-cols-2">
             {[
               {
                 title: "Dodatkowy Facebook + Instagram",
@@ -680,27 +579,20 @@ export function GlobalTipsOnepagerView({ variant }: { variant: GlobalTipsOnepage
         </div>
       </div>
 
-      {/* FOOTER - no partner CTAs */}
-      {isDoc ? (
-        <footer className="mt-12 flex flex-col gap-3 border-t border-[#e4e2de] pt-8 print:mt-8 print:pt-6">
-          <p className="text-[13px] text-[#9e9b95]">© 2026 mysite.ai · materiał dla Global Tips</p>
-          <MysiteCta className="text-[13px]" />
-        </footer>
-      ) : (
-        <footer className="flex flex-wrap items-center justify-between gap-4 border-t border-[#e4e2de] px-5 py-8 md:px-10">
-          <p className="text-[13px] text-[#9e9b95]">
-            © 2026 mysite.ai · {isSales ? "przykład materiału dla zespołu sprzedaży" : "materiał dla Global Tips"}
-          </p>
-          <a
-            href="https://mysite.ai"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-[13px] font-semibold text-[#0a0a0a] no-underline hover:underline"
-          >
-            mysite.ai ↗
-          </a>
-        </footer>
-      )}
+      {/* FOOTER */}
+      <footer className="flex flex-wrap items-center justify-between gap-4 border-t border-[#e4e2de] px-5 py-8 md:px-10">
+        <p className="text-[13px] text-[#9e9b95]">
+          &copy; 2026 mysite.ai &middot; {isSales ? "przykład materiału dla zespołu sprzedaży" : "materiał dla Global Tips"}
+        </p>
+        <a
+          href="https://mysite.ai"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-[13px] font-semibold text-[#0a0a0a] no-underline hover:underline"
+        >
+          mysite.ai ↗
+        </a>
+      </footer>
     </div>
   );
 }
