@@ -55,11 +55,11 @@ const documents = [
     type: "Onepager",
   },
   {
-    title: "Przykład dla sales",
-    desc: "Materiał prezentacyjny mysite.ai dla handlowców, bez kodu promocyjnego",
-    href: "/global-tips-onepager-2",
+    title: "Sales Example (EN)",
+    desc: "Interactive sales page in English with demo videos \u2014 for the sales team",
+    href: "/sales_ny",
     pages: 1,
-    type: "Onepager",
+    type: "Website",
   },
   {
     title: "Slav Imperium",
@@ -67,6 +67,13 @@ const documents = [
     href: "/slav-imperium",
     pages: 8,
     type: "Projekt",
+  },
+  {
+    title: "TheFork Partnership",
+    desc: "Partnership proposal in English - exclusive promo code for TheFork restaurant partners",
+    href: "/thefork-partnership",
+    pages: 3,
+    type: "Partnership",
   },
   {
     title: "Wealthon",
@@ -81,6 +88,13 @@ const documents = [
     href: "/trip-panel",
     pages: 6,
     type: "Prezentacja",
+  },
+  {
+    title: "Demo Video",
+    desc: "Screen recording - prezentacja platformy mysite.ai",
+    href: "/demo-video",
+    pages: 1,
+    type: "Video",
   },
 ];
 

@@ -373,9 +373,9 @@ export default function RestaumaticPartnershipPage() {
           </div>
           <div className="text-right">
             <p className="text-[11px] text-zinc-500 mb-0.5">Porozmawiajmy o szczegółach</p>
-            <p className="text-[13px] font-bold text-white mb-0.5">Łukasz Makolus</p>
-            <p className="text-[15px] font-bold text-white">l.makolus@mysite.ai</p>
-            <p className="text-[12px] text-zinc-400">+48 570 817 469</p>
+            <p className="text-[13px] font-bold text-white mb-0.5">Tadeusz Skutkiewicz</p>
+            <p className="text-[15px] font-bold text-white">t.skutkiewicz@mysite.ai</p>
+            <p className="text-[12px] text-zinc-400">+48 884 686 786</p>
           </div>
         </div>
       </div>

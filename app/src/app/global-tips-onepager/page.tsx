@@ -24,7 +24,7 @@ function MysiteLogo({ size = "default", color = "#171717" }: { size?: "default" 
 
 function PageHeader({ pageNum, totalPages }: { pageNum: number; totalPages: number }) {
   return (
-    <div className="flex items-center justify-between mb-6 flex-shrink-0">
+    <div className="flex items-center justify-between mb-5 flex-shrink-0">
       <MysiteLogo size="small" />
       <span className="text-xs text-zinc-400 font-medium">{pageNum} / {totalPages}</span>
     </div>
@@ -33,121 +33,116 @@ function PageHeader({ pageNum, totalPages }: { pageNum: number; totalPages: numb
 
 function PageFooter() {
   return (
-    <div className="mt-auto pt-4 flex items-center justify-between flex-shrink-0">
+    <div className="mt-auto pt-3 flex items-center justify-between flex-shrink-0">
       <span className="text-[10px] text-zinc-400">Dokument poufny - mysite.ai</span>
       <span className="text-[10px] text-zinc-400">mysite.ai &copy; 2026</span>
     </div>
   );
 }
 
-const TOTAL_PAGES = 5;
-const displayClass = "[font-family:var(--font-global-tips-display),system-ui,sans-serif]";
+const TOTAL_PAGES = 3;
+const dc = "[font-family:var(--font-global-tips-display),system-ui,sans-serif]";
 
 export default function GlobalTipsOnepagerPage() {
   return (
     <div className="min-h-screen bg-zinc-100 py-10 flex flex-col items-center gap-10 font-sans print-wrapper">
       <div className="no-print fixed top-6 right-6 z-50">
-        <button
-          className="bg-[#0a0a0a] text-white px-6 py-2.5 rounded-full text-sm font-medium shadow-lg hover:bg-zinc-800 transition-colors cursor-pointer"
-          id="printBtn"
-        >
-          Drukuj / Zapisz PDF
-        </button>
+        <button className="bg-[#0a0a0a] text-white px-6 py-2.5 rounded-full text-sm font-medium shadow-lg hover:bg-zinc-800 transition-colors cursor-pointer" id="printBtn">Drukuj / Zapisz PDF</button>
         <script dangerouslySetInnerHTML={{ __html: `document.getElementById('printBtn').addEventListener('click', function() { window.print(); })` }} />
       </div>
 
-      {/* ===== PAGE 1 - Hero ===== */}
+      {/* ===== PAGE 1 — Hero + Jak to działa ===== */}
       <div className="a4-page">
         <PageHeader pageNum={1} totalPages={TOTAL_PAGES} />
         <div className="flex-1 flex flex-col">
-          <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#e4e2de] bg-[#f8f8f7] px-3 py-1.5 text-[10px] font-medium text-[#5a5750] self-start">
-            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
-            Dla restauracji w Polsce &middot; Global Tips
-          </div>
-
-          <h1 className={`${displayClass} text-[28px] font-semibold leading-[1.15] tracking-tight mb-4`}>
-            Każdy post na Insta może dać{" "}
-            <span className="rounded bg-[#0a0a0a] px-1.5 py-0.5 text-white">150 zł</span> rachunek
-          </h1>
-
-          <p className="text-[13px] leading-relaxed text-[#5a5750] max-w-[420px] mb-8">
-            <strong className="font-semibold text-[#0a0a0a]">mysite.ai</strong> pomaga restauracjom
-            wykorzystać social media, reklamy i stronę www - aplikacja i AI ułatwiają pracę,
-            a <strong className="font-semibold text-[#0a0a0a]">decyzje zostają u Was</strong>.
-          </p>
-
-          <div className="flex flex-col gap-3 rounded-[16px] border border-[#e4e2de] bg-[#f8f8f7] p-6 mb-8">
-            <div className="grid grid-cols-2 gap-3">
-              <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-4">
-                <p className="text-2xl font-extrabold tracking-tight text-emerald-600">+30<span className="text-sm">%</span></p>
-                <p className="mt-1 text-[11px] text-[#5a5750]">więcej gości w 4 tygodnie</p>
+          <div className="grid grid-cols-[1fr,auto] gap-6 items-start mb-5">
+            <div>
+              <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-[#e4e2de] bg-[#f8f8f7] px-2.5 py-1 text-[9px] font-medium text-[#5a5750]">
+                <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+                Dla restauracji w Polsce &middot; Global Tips
               </div>
-              <div className="rounded-xl border border-[#e4e2de] bg-white p-4">
-                <p className="text-2xl font-extrabold tracking-tight">8h</p>
-                <p className="mt-1 text-[11px] text-[#9e9b95]">oszczędność tygodniowo</p>
-              </div>
+              <h1 className={`${dc} text-[26px] font-semibold leading-[1.12] tracking-tight mb-3`}>
+                Każdy post na Insta może dać{" "}
+                <span className="rounded bg-[#0a0a0a] px-1.5 py-0.5 text-white">150 zł</span> rachunek
+              </h1>
+              <p className="text-[12px] leading-relaxed text-[#5a5750] max-w-[380px]">
+                <strong className="font-semibold text-[#0a0a0a]">mysite.ai</strong> pomaga restauracjom wykorzystać social media, reklamy i stronę www - aplikacja i AI ułatwiają pracę, a <strong className="font-semibold text-[#0a0a0a]">decyzje zostają u&nbsp;Was</strong>.
+              </p>
             </div>
-            <div className="grid grid-cols-2 gap-3">
-              <div className="rounded-xl border border-[#e4e2de] bg-white p-4">
-                <p className="text-2xl font-extrabold tracking-tight">2041</p>
-                <p className="mt-1 text-[11px] text-[#9e9b95]">kliknięć w reklamy</p>
+            <div className="w-[185px] flex flex-col gap-2">
+              <div className="grid grid-cols-2 gap-2">
+                <div className="rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2.5">
+                  <p className="text-[18px] font-extrabold tracking-tight text-emerald-600 leading-none">+30<span className="text-[11px]">%</span></p>
+                  <p className="mt-1 text-[9px] text-[#5a5750]">więcej gości w 4 tyg.</p>
+                </div>
+                <div className="rounded-lg border border-[#e4e2de] bg-white px-3 py-2.5">
+                  <p className="text-[18px] font-extrabold tracking-tight leading-none">8h</p>
+                  <p className="mt-1 text-[9px] text-[#9e9b95]">oszczędność/tydz.</p>
+                </div>
               </div>
-              <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-4">
-                <p className="text-2xl font-extrabold tracking-tight text-emerald-600">442</p>
-                <p className="mt-1 text-[11px] text-[#5a5750]">nowe twarze</p>
+              <div className="grid grid-cols-2 gap-2">
+                <div className="rounded-lg border border-[#e4e2de] bg-white px-3 py-2.5">
+                  <p className="text-[18px] font-extrabold tracking-tight leading-none">2041</p>
+                  <p className="mt-1 text-[9px] text-[#9e9b95]">kliknięć w reklamy</p>
+                </div>
+                <div className="rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2.5">
+                  <p className="text-[18px] font-extrabold tracking-tight text-emerald-600 leading-none">442</p>
+                  <p className="mt-1 text-[9px] text-[#5a5750]">nowe twarze</p>
+                </div>
               </div>
-            </div>
-            <div className="rounded-xl bg-[#0a0a0a] p-4 text-[12px] leading-relaxed text-white">
-              Posty, Meta Ads, strona z atrybucją i raporty - pomagamy zobaczyć, co przynosi rachunek, bez przejmowania kontroli nad marką.
             </div>
           </div>
 
-          <div className="mt-auto border-t border-[#e4e2de] pt-4">
-            <p className="mb-2 text-[10px] font-medium uppercase tracking-wider text-[#9e9b95]">Używają nas już</p>
-            <div className="flex flex-wrap gap-x-6 gap-y-1 text-[12px] font-semibold text-[#9e9b95]">
+          <div className="rounded-lg bg-[#0a0a0a] px-4 py-3 text-[11px] leading-relaxed text-white mb-5">
+            Posty, Meta Ads, strona z atrybucją i raporty - pomagamy zobaczyć, co przynosi rachunek, bez przejmowania kontroli nad marką.
+          </div>
+
+          <div className="border-t border-[#e4e2de] pt-3 mb-5">
+            <p className="mb-1.5 text-[9px] font-medium uppercase tracking-wider text-[#9e9b95]">Używają nas już</p>
+            <div className="flex flex-wrap gap-x-5 gap-y-1 text-[11px] font-semibold text-[#9e9b95]">
               {["Soto Sushi", "Restauracja Avangarda", "El Patron Food Hall", "White Bear Coffee", "Kreska Mąki", "Żywiec Pub"].map((n) => (
                 <span key={n}>{n}</span>
               ))}
             </div>
           </div>
+
+          <div className="w-8 h-[2px] bg-[#0a0a0a] rounded-full mb-4" />
+
+          <p className="text-[9px] uppercase tracking-[0.2em] text-zinc-400 font-semibold mb-2">Jak to działa</p>
+          <h2 className={`${dc} text-[19px] font-semibold leading-tight tracking-tight mb-2`}>
+            Trzy obszary, w których{" "}
+            <span className="rounded bg-[#0a0a0a] px-1 py-0.5 text-white">pomagamy restauracji</span>
+          </h2>
+          <p className="text-[11px] text-[#5a5750] leading-relaxed mb-4 max-w-[460px]">
+            Nie musicie być ekspertami od marketingu - dajemy narzędzia, AI i wsparcie, żebyście mogli działać szybciej i pewniej.
+          </p>
+
+          <div className="grid grid-cols-3 gap-2.5 flex-1">
+            {[
+              { n: "1", title: "Postowanie", body: "AI podpowiada tematy i przygotowuje szkice grafik oraz tekst\u00F3w - Ty zatwierdzasz i publikujesz. My nie \u201Eprowadzimy profilu za Ciebie\u201D.", detail: "Facebook + Instagram \u00B7 Twoja akceptacja" },
+              { n: "2", title: "Reklamy i raporty", body: "Pomagamy skonfigurować i optymalizować kampanie Meta pod adres lokalu. Propozycje targetingu i budżetu - z Twoją decyzją.", detail: "Meta Ads \u00B7 rekomendacje AI \u00B7 raporty" },
+              { n: "3", title: "Strony www", body: "Wspieramy przy stronie z menu, rezerwacjami i śledzeniem konwersji z reklam - żebyście widzieli ścieżkę od kliknięcia do wizyty.", detail: "Atrybucja \u00B7 analityka \u00B7 wsparcie techniczne" },
+            ].map((s) => (
+              <div key={s.n} className="rounded-xl border border-[#e4e2de] bg-[#f8f8f7] p-3.5">
+                <div className="mb-2 flex h-6 w-6 items-center justify-center rounded-full border-2 border-[#e4e2de] text-[10px] font-bold text-[#9e9b95]">{s.n}</div>
+                <h3 className="mb-1 text-[12px] font-bold tracking-tight">{s.title}</h3>
+                <p className="text-[9px] leading-relaxed text-[#5a5750]">{s.body}</p>
+                <p className="mt-1 text-[8px] text-[#9e9b95]">{s.detail}</p>
+              </div>
+            ))}
+          </div>
         </div>
         <PageFooter />
       </div>
 
-      {/* ===== PAGE 2 - Jak to działa + Postowanie ===== */}
+      {/* ===== PAGE 2 — Postowanie + Reklamy i raporty ===== */}
       <div className="a4-page">
         <PageHeader pageNum={2} totalPages={TOTAL_PAGES} />
         <div className="flex-1 flex flex-col">
-          <p className="text-[10px] uppercase tracking-[0.2em] text-zinc-400 font-semibold mb-3">Jak to działa</p>
-          <h2 className={`${displayClass} text-[22px] font-semibold leading-tight tracking-tight mb-3`}>
-            Trzy obszary, w których{" "}
-            <span className="rounded bg-[#0a0a0a] px-1.5 py-0.5 text-white">pomagamy restauracji</span>
-          </h2>
-          <p className="text-[12px] text-[#5a5750] leading-relaxed mb-6 max-w-[480px]">
-            Nie musicie być ekspertami od marketingu - dajemy narzędzia, AI i wsparcie, żebyście mogli działać szybciej i pewniej.
-          </p>
-
-          <div className="grid grid-cols-3 gap-3 mb-8">
-            {[
-              { n: "1", title: "Postowanie", body: "AI podpowiada tematy i przygotowuje szkice grafik oraz tekstów - Ty zatwierdzasz i publikujesz. My nie \u201Eprowadzimy profilu za Ciebie\u201D.", detail: "Facebook + Instagram \u00B7 Twoja akceptacja" },
-              { n: "2", title: "Reklamy i raporty", body: "Pomagamy skonfigurować i optymalizować kampanie Meta pod adres lokalu. Propozycje targetingu i budżetu - z Twoją decyzją.", detail: "Meta Ads · rekomendacje AI · raporty" },
-              { n: "3", title: "Strony www", body: "Wspieramy przy stronie z menu, rezerwacjami i śledzeniem konwersji z reklam - żebyście widzieli ścieżkę od kliknięcia do wizyty.", detail: "Atrybucja · analityka · wsparcie techniczne" },
-            ].map((s) => (
-              <div key={s.n} className="rounded-xl border border-[#e4e2de] bg-[#f8f8f7] p-4">
-                <div className="mb-3 flex h-7 w-7 items-center justify-center rounded-full border-2 border-[#e4e2de] text-[11px] font-bold text-[#9e9b95]">{s.n}</div>
-                <h3 className="mb-1.5 text-[13px] font-bold tracking-tight">{s.title}</h3>
-                <p className="text-[10px] leading-relaxed text-[#5a5750]">{s.body}</p>
-                <p className="mt-1.5 text-[9px] text-[#9e9b95]">{s.detail}</p>
-              </div>
-            ))}
-          </div>
-
-          <div className="w-8 h-[2px] bg-[#0a0a0a] rounded-full mb-5" />
-
-          <div className="grid grid-cols-2 gap-6 items-start">
+          <div className="grid grid-cols-2 gap-5 items-start mb-7">
             <div>
-              <span className="mb-3 inline-block rounded-md border border-[#e4e2de] bg-[#f8f8f7] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-[#5a5750]">Postowanie</span>
-              <h3 className={`${displayClass} mb-2 text-[17px] font-semibold leading-tight tracking-tight`}>
+              <span className="mb-2 inline-block rounded-md border border-[#e4e2de] bg-[#f8f8f7] px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wide text-[#5a5750]">Postowanie</span>
+              <h3 className={`${dc} mb-2 text-[17px] font-semibold leading-tight tracking-tight`}>
                 Zarządzaj social mediami<br />
                 <span className="rounded bg-[#0a0a0a] px-1 py-0.5 text-white text-[15px]">z jednego miejsca</span>
               </h3>
@@ -171,18 +166,13 @@ export default function GlobalTipsOnepagerPage() {
               </figure>
             </div>
           </div>
-        </div>
-        <PageFooter />
-      </div>
 
-      {/* ===== PAGE 3 - Reklamy + Strony www ===== */}
-      <div className="a4-page">
-        <PageHeader pageNum={3} totalPages={TOTAL_PAGES} />
-        <div className="flex-1 flex flex-col">
-          <div className="grid grid-cols-2 gap-6 items-start mb-8">
+          <div className="w-full h-[1px] bg-[#e4e2de] mb-7" />
+
+          <div className="grid grid-cols-2 gap-5 items-start flex-1">
             <div>
-              <span className="mb-3 inline-block rounded-md border border-[#e4e2de] bg-[#f8f8f7] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-[#5a5750]">Reklamy i raporty</span>
-              <h3 className={`${displayClass} mb-2 text-[17px] font-semibold leading-tight tracking-tight`}>
+              <span className="mb-2 inline-block rounded-md border border-[#e4e2de] bg-[#f8f8f7] px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wide text-[#5a5750]">Reklamy i raporty</span>
+              <h3 className={`${dc} mb-2 text-[17px] font-semibold leading-tight tracking-tight`}>
                 Reklamy z{" "}
                 <span className="rounded bg-[#0a0a0a] px-1 py-0.5 text-white text-[15px]">mądrym wsparciem</span>
               </h3>
@@ -199,69 +189,70 @@ export default function GlobalTipsOnepagerPage() {
               <div className="flex items-center gap-2 bg-[#0a0a0a] px-4 py-3 text-[12px] font-semibold text-white">
                 <span>📈</span> Tygodniowy raport
               </div>
-              <div className="flex flex-col gap-2 p-4">
+              <div className="flex flex-col gap-2 p-3.5">
                 <div className="overflow-hidden rounded-lg border border-[#f0efed] bg-[#f8f8f7]">
                   {[
                     { v: "2 147 zł", k: "Przychód z reklam" },
                     { v: "483", k: "Kliknięcia", green: true },
                     { v: "19 zł", k: "Wydano na ads" },
                   ].map((x, i) => (
-                    <div key={x.k} className={`flex items-center justify-between px-3 py-2.5 ${i > 0 ? "border-t border-[#ebe9e6]" : ""}`}>
+                    <div key={x.k} className={`flex items-center justify-between px-3 py-2 ${i > 0 ? "border-t border-[#ebe9e6]" : ""}`}>
                       <span className="text-[11px] font-medium text-[#5a5750]">{x.k}</span>
                       <span className={`text-[14px] font-extrabold tabular-nums ${x.green ? "text-emerald-600" : "text-[#0a0a0a]"}`}>{x.v}</span>
                     </div>
                   ))}
                 </div>
-                <div className="flex items-center gap-2.5 rounded-lg border border-[#f0efed] bg-[#f8f8f7] px-3 py-2.5">
-                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#e4e2de] text-sm">📍</div>
+                <div className="flex items-center gap-2.5 rounded-lg border border-[#f0efed] bg-[#f8f8f7] px-3 py-2">
+                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#e4e2de] text-sm">📍</div>
                   <div>
                     <h4 className="text-[11px] font-semibold">Hipertargetowanie w okolicy</h4>
-                    <p className="text-[10px] text-[#9e9b95]">AI dopasowuje grupy do osób blisko lokalu</p>
+                    <p className="text-[9px] text-[#9e9b95]">AI dopasowuje grupy do osób blisko lokalu</p>
                   </div>
                 </div>
               </div>
             </div>
           </div>
+        </div>
+        <PageFooter />
+      </div>
 
-          <div className="w-8 h-[2px] bg-[#e4e2de] rounded-full mb-6" />
-
-          <div className="grid grid-cols-2 gap-6 items-start">
+      {/* ===== PAGE 3 — Strony www + Promo + Cennik + Kontakt ===== */}
+      <div className="a4-page">
+        <PageHeader pageNum={3} totalPages={TOTAL_PAGES} />
+        <div className="flex-1 flex flex-col">
+          <div className="grid grid-cols-2 gap-5 items-start mb-5">
             <div>
-              <span className="mb-3 inline-block rounded-md border border-[#e4e2de] bg-[#f8f8f7] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-[#5a5750]">Strony www</span>
-              <h3 className={`${displayClass} mb-2 text-[17px] font-semibold leading-tight tracking-tight`}>
+              <span className="mb-2 inline-block rounded-md border border-[#e4e2de] bg-[#f8f8f7] px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wide text-[#5a5750]">Strony www</span>
+              <h3 className={`${dc} mb-2 text-[16px] font-semibold leading-tight tracking-tight`}>
                 Strony, które{" "}
-                <span className="rounded bg-[#0a0a0a] px-1 py-0.5 text-white text-[15px]">pomagają zamienić kliknięcia</span> w&nbsp;gości
+                <span className="rounded bg-[#0a0a0a] px-1 py-0.5 text-white text-[14px]">pomagają zamienić kliknięcia</span> w&nbsp;gości
               </h3>
-              <p className="mb-3 text-[11px] leading-relaxed text-[#5a5750]">
+              <p className="mb-2 text-[11px] leading-relaxed text-[#5a5750]">
                 Pomagamy wdrożyć stronę z menu, rezerwacjami i śledzeniem kampanii.
               </p>
-              <ul className="flex flex-col gap-1.5 text-[11px] text-[#5a5750]">
+              <ul className="flex flex-col gap-1 text-[10px] text-[#5a5750]">
                 {["Konwersje i źródła ruchu", "Integracja z Meta Ads", "Cotygodniowa analityka", "Wydarzenia i rezerwacje ze strony"].map((t) => (
                   <li key={t} className="flex gap-2"><span className="font-bold text-[#0a0a0a]">✓</span>{t}</li>
                 ))}
               </ul>
-              <div className="mt-3 flex flex-wrap gap-3">
-                <span className="text-[11px] font-semibold text-[#0a0a0a] underline decoration-[#e4e2de] underline-offset-4">sotosushi.pl</span>
-                <span className="text-[11px] font-semibold text-[#0a0a0a] underline decoration-[#e4e2de] underline-offset-4">restauracja-awangarda-warszawa.pl</span>
-              </div>
             </div>
             <div className="flex flex-col gap-2">
-              <div className="flex items-center gap-3 rounded-xl border border-[#e4e2de] bg-white p-3">
-                <span className="text-xl">🍣</span>
+              <div className="flex items-center gap-2.5 rounded-lg border border-[#e4e2de] bg-white p-2.5">
+                <span className="text-lg">🍣</span>
                 <div>
-                  <h4 className="text-[12px] font-semibold">Soto Sushi</h4>
-                  <p className="text-[10px] text-[#9e9b95]">Śledzenie rezerwacji i kampanii</p>
+                  <h4 className="text-[11px] font-semibold">Soto Sushi</h4>
+                  <p className="text-[9px] text-[#9e9b95]">Śledzenie rezerwacji i kampanii</p>
                 </div>
               </div>
-              <div className="flex items-center gap-3 rounded-xl border border-[#e4e2de] bg-white p-3">
-                <span className="text-xl">🍽️</span>
+              <div className="flex items-center gap-2.5 rounded-lg border border-[#e4e2de] bg-white p-2.5">
+                <span className="text-lg">🍽️</span>
                 <div>
-                  <h4 className="text-[12px] font-semibold">Restauracja Avangarda</h4>
-                  <p className="text-[10px] text-[#9e9b95]">Meta Ads + cotygodniowe raporty</p>
+                  <h4 className="text-[11px] font-semibold">Restauracja Avangarda</h4>
+                  <p className="text-[9px] text-[#9e9b95]">Meta Ads + cotygodniowe raporty</p>
                 </div>
               </div>
-              <div className="rounded-xl bg-[#0a0a0a] p-4 text-white">
-                <h4 className="mb-2 text-[12px] font-semibold">📊 Cotygodniowe raporty</h4>
+              <div className="rounded-lg bg-[#0a0a0a] p-3 text-white">
+                <h4 className="mb-1.5 text-[11px] font-semibold">📊 Cotygodniowe raporty</h4>
                 <div className="grid grid-cols-2 gap-1.5">
                   {[
                     { v: "5 670", k: "odwiedzin/tydz." },
@@ -269,145 +260,88 @@ export default function GlobalTipsOnepagerPage() {
                     { v: "434 zł", k: "za 1000 kliknięć" },
                     { v: "40%", k: "wzrost wizyt" },
                   ].map((m) => (
-                    <div key={m.k} className="rounded-lg bg-white/10 px-2.5 py-2 text-center">
-                      <p className="text-[14px] font-extrabold">{m.v}</p>
-                      <p className="text-[9px] text-white/50">{m.k}</p>
+                    <div key={m.k} className="rounded-md bg-white/10 px-2 py-1.5 text-center">
+                      <p className="text-[13px] font-extrabold leading-none">{m.v}</p>
+                      <p className="mt-0.5 text-[8px] text-white/50">{m.k}</p>
                     </div>
                   ))}
                 </div>
               </div>
             </div>
           </div>
-        </div>
-        <PageFooter />
-      </div>
 
-      {/* ===== PAGE 4 - Promo + Cennik ===== */}
-      <div className="a4-page">
-        <PageHeader pageNum={4} totalPages={TOTAL_PAGES} />
-        <div className="flex-1 flex flex-col">
-          <div className="rounded-2xl border border-emerald-200 bg-gradient-to-b from-emerald-50 to-[#f0fdf4] p-6 mb-6 text-center">
-            <span className="mb-3 inline-block rounded-full border border-emerald-200 bg-white px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-emerald-800">
-              Oferta Global Tips
-            </span>
-            <h2 className={`${displayClass} text-[20px] font-semibold tracking-tight`}>
-              Pierwszy miesiąc <span className="whitespace-nowrap">za darmo</span>
-            </h2>
-            <p className="mx-auto mt-2 max-w-sm text-[12px] leading-relaxed text-[#5a5750]">
-              Podaj kod przy kontakcie z nami lub rejestracji - obniżymy pierwszy miesiąc do 0 zł.
+          <div className="rounded-xl border border-emerald-200 bg-gradient-to-r from-emerald-50 to-[#f0fdf4] p-4 mb-4 flex items-center gap-5">
+            <div className="flex-1">
+              <span className="text-[9px] font-semibold uppercase tracking-wider text-emerald-800">Oferta Global Tips</span>
+              <h3 className={`${dc} text-[16px] font-semibold tracking-tight mt-0.5`}>Pierwszy miesiąc za darmo</h3>
+              <p className="text-[10px] text-[#5a5750] mt-1">Podaj kod przy kontakcie z nami lub rejestracji - obniżymy pierwszy miesiąc do 0 zł.</p>
+            </div>
+            <div className="shrink-0 rounded-lg border-2 border-dashed border-emerald-300 bg-white px-4 py-2.5 text-center">
+              <p className="text-[8px] font-semibold uppercase tracking-wider text-[#9e9b95]">Kod rabatowy</p>
+              <p className="font-mono text-[18px] font-bold tracking-[0.15em] text-[#0a0a0a]">GLOBALTIPS</p>
+            </div>
+          </div>
+
+          <div className="w-full h-[1px] bg-[#e4e2de] mb-4" />
+
+          <p className="text-[9px] uppercase tracking-[0.2em] text-zinc-400 font-semibold mb-2">Cennik</p>
+          <h2 className={`${dc} text-[17px] font-semibold tracking-tight mb-0.5`}>Wybierz plan dla restauracji</h2>
+          <p className="text-[10px] text-[#5a5750] mb-3">Zobowiązanie 12 miesięcy &middot; płatność miesięczna</p>
+
+          <div className="grid grid-cols-3 gap-2.5 mb-4">
+            <div className="flex flex-col rounded-lg border border-[#e4e2de] bg-white p-3">
+              <div className="mb-1 flex items-center gap-1.5">
+                <span className="text-[12px] font-bold">Pro Lite</span>
+                <span className="rounded-full border border-[#e4e2de] bg-[#f8f8f7] px-1.5 py-0.5 text-[8px] font-semibold text-[#5a5750]">1 lokal</span>
+              </div>
+              <p className="text-[9px] text-[#9e9b95] mb-1.5">Jedna restauracja pod jednym adresem.</p>
+              <div className="text-red-500 line-through text-[10px]">499 zł</div>
+              <div className="text-[19px] font-extrabold tracking-tight leading-none">429 zł <span className="text-[9px] font-normal text-[#9e9b95]">/mc</span></div>
+              <ul className="mt-2 flex flex-col gap-0.5 text-[9px] text-[#5a5750]">
+                {["Posty na FB i IG", "Grafiki i banery z AI", "Asystent do tekstu", "Kalendarz publikacji", "Reklamy Meta"].map((f) => (
+                  <li key={f} className="flex gap-1"><span className="font-bold text-[#0a0a0a]">✓</span>{f}</li>
+                ))}
+                <li className="flex gap-1 text-red-500"><span className="font-bold">!</span>Limit: 20 postów/mc</li>
+              </ul>
+            </div>
+            <div className="flex flex-col rounded-lg border-2 border-[#0a0a0a] bg-white p-3">
+              <div className="mb-1 flex items-center gap-1.5">
+                <span className="text-[12px] font-bold">Pro Unlimited</span>
+                <span className="rounded-full bg-[#0a0a0a] px-1.5 py-0.5 text-[8px] font-semibold text-white">Popularny</span>
+              </div>
+              <p className="text-[9px] text-[#9e9b95] mb-1.5">Social bez limitów, kilka lokali.</p>
+              <div className="text-red-500 line-through text-[10px]">899 zł</div>
+              <div className="text-[19px] font-extrabold tracking-tight leading-none">799 zł <span className="text-[9px] font-normal text-[#9e9b95]">/mc</span></div>
+              <ul className="mt-2 flex flex-col gap-0.5 text-[9px] text-[#5a5750]">
+                {["Wszystko z Pro Lite, plus:", "Nielimitowany dostęp", "Kilka profili FB/IG", "Strategie reklam per lokal", "Asystent krok po kroku", "Wsparcie specjalisty"].map((f) => (
+                  <li key={f} className="flex gap-1"><span className="font-bold text-[#0a0a0a]">✓</span>{f}</li>
+                ))}
+              </ul>
+            </div>
+            <div className="flex flex-col rounded-lg border border-[#e4e2de] bg-white p-3">
+              <div className="mb-1 flex items-center gap-1.5">
+                <span className="text-[12px] font-bold">Concierge</span>
+                <span className="rounded-full bg-slate-900 px-1.5 py-0.5 text-[8px] font-semibold text-white">Premium</span>
+              </div>
+              <p className="text-[9px] text-[#9e9b95] mb-1.5">Zespół przygotowuje materiały i kampanie.</p>
+              <div className="text-red-500 line-through text-[10px]">1 799 zł</div>
+              <div className="text-[19px] font-extrabold tracking-tight leading-none">1 299 zł <span className="text-[9px] font-normal text-[#9e9b95]">/mc</span></div>
+              <ul className="mt-2 flex flex-col gap-0.5 text-[9px] text-[#5a5750]">
+                {["Wszystko z Pro Unlimited, plus:", "Opiekun + specjalista od reklam", "15 propozycji postów/mc", "Wsparcie przy stronie", "Wsparcie przy sesji zdjęciowej", "Raporty i rekomendacje"].map((f) => (
+                  <li key={f} className="flex gap-1"><span className="font-bold text-[#0a0a0a]">✓</span>{f}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          <div className="mt-auto rounded-xl border-2 border-[#0a0a0a] px-5 py-3.5 text-center">
+            <h3 className={`${dc} text-[16px] font-semibold tracking-tight mb-1`}>Chcesz zobaczyć, jak to działa?</h3>
+            <p className="text-[11px] text-[#5a5750]">
+              Wejdź na <span className="font-semibold text-[#0a0a0a]">mysite.ai</span> i sprawdź - albo skontaktuj się bezpośrednio:
             </p>
-            <div className="mt-4 mx-auto w-full max-w-xs rounded-xl border-2 border-dashed border-emerald-300 bg-white px-5 py-3">
-              <p className="text-[10px] font-semibold uppercase tracking-wider text-[#9e9b95]">Kod rabatowy</p>
-              <p className="mt-1 font-mono text-xl font-bold tracking-[0.2em] text-[#0a0a0a]">GLOBALTIPS</p>
-            </div>
-          </div>
-
-          <div className="w-8 h-[2px] bg-[#e4e2de] rounded-full mb-5" />
-
-          <p className="text-[10px] uppercase tracking-[0.2em] text-zinc-400 font-semibold mb-3">Cennik</p>
-          <h2 className={`${displayClass} text-[20px] font-semibold tracking-tight mb-1`}>Wybierz plan dla restauracji</h2>
-          <p className="text-[11px] text-[#5a5750] mb-5">Zobowiązanie 12 miesięcy &middot; płatność miesięczna</p>
-
-          <div className="grid grid-cols-3 gap-3 flex-1">
-            <div className="flex flex-col rounded-xl border border-[#e4e2de] bg-white p-4">
-              <div className="mb-3">
-                <div className="mb-1 flex items-center gap-1.5">
-                  <span className="text-[13px] font-bold">Pro Lite</span>
-                  <span className="rounded-full border border-[#e4e2de] bg-[#f8f8f7] px-2 py-0.5 text-[9px] font-semibold text-[#5a5750]">1 lokal</span>
-                </div>
-                <p className="text-[10px] leading-snug text-[#9e9b95] mb-2">Jedna restauracja pod jednym adresem.</p>
-                <div className="text-red-500 line-through text-[11px]">499 zł</div>
-                <div className="text-[22px] font-extrabold tracking-tight">429 zł <span className="text-[10px] font-normal text-[#9e9b95]">/mc</span></div>
-              </div>
-              <ul className="flex flex-col gap-1 text-[10px] text-[#5a5750]">
-                {["Posty na FB i IG", "Popraw zdjęcie jednym kliknięciem", "Grafiki i banery z AI", "Asystent do tekstu", "Kalendarz publikacji", "Reklamy Meta"].map((f) => (
-                  <li key={f} className="flex gap-1.5"><span className="font-bold text-[#0a0a0a]">✓</span>{f}</li>
-                ))}
-                <li className="flex gap-1.5 text-red-500"><span className="font-bold">!</span>Limit: 20 postów/mc</li>
-                <li className="flex gap-1.5 text-red-500"><span className="font-bold">!</span>Tylko 1 lokal</li>
-              </ul>
-            </div>
-            <div className="flex flex-col rounded-xl border-2 border-[#0a0a0a] bg-white p-4">
-              <div className="mb-3">
-                <div className="mb-1 flex items-center gap-1.5">
-                  <span className="text-[13px] font-bold">Pro Unlimited</span>
-                  <span className="rounded-full bg-[#0a0a0a] px-2 py-0.5 text-[9px] font-semibold text-white">Popularny</span>
-                </div>
-                <p className="text-[10px] leading-snug text-[#9e9b95] mb-2">Social bez limitów, kilka lokali.</p>
-                <div className="text-red-500 line-through text-[11px]">899 zł</div>
-                <div className="text-[22px] font-extrabold tracking-tight">799 zł <span className="text-[10px] font-normal text-[#9e9b95]">/mc</span></div>
-              </div>
-              <ul className="flex flex-col gap-1 text-[10px] text-[#5a5750]">
-                {["Wszystko z Pro Lite, plus:", "Nielimitowany dostęp", "Kilka profili FB/IG", "Strategie reklam per lokal", "Asystent krok po kroku", "Wsparcie specjalisty", "Moderacja komentarzy (wkrótce)"].map((f) => (
-                  <li key={f} className="flex gap-1.5"><span className="font-bold text-[#0a0a0a]">✓</span>{f}</li>
-                ))}
-              </ul>
-            </div>
-            <div className="flex flex-col rounded-xl border border-[#e4e2de] bg-white p-4">
-              <div className="mb-3">
-                <div className="mb-1 flex items-center gap-1.5">
-                  <span className="text-[13px] font-bold">Concierge</span>
-                  <span className="rounded-full bg-slate-900 px-2 py-0.5 text-[9px] font-semibold text-white">Premium</span>
-                </div>
-                <p className="text-[10px] leading-snug text-[#9e9b95] mb-2">Zespół przygotowuje materiały i kampanie.</p>
-                <div className="text-red-500 line-through text-[11px]">1 799 zł</div>
-                <div className="text-[22px] font-extrabold tracking-tight">1 299 zł <span className="text-[10px] font-normal text-[#9e9b95]">/mc</span></div>
-              </div>
-              <ul className="flex flex-col gap-1 text-[10px] text-[#5a5750]">
-                {["Wszystko z Pro Unlimited, plus:", "Opiekun + specjalista od reklam", "15 propozycji postów/mc", "Możliwość kolejnych lokali", "Wsparcie przy stronie", "Wsparcie przy sesji zdjęciowej", "Raporty i rekomendacje"].map((f) => (
-                  <li key={f} className="flex gap-1.5"><span className="font-bold text-[#0a0a0a]">✓</span>{f}</li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </div>
-        <PageFooter />
-      </div>
-
-      {/* ===== PAGE 5 - Dodatki + CTA ===== */}
-      <div className="a4-page">
-        <PageHeader pageNum={5} totalPages={TOTAL_PAGES} />
-        <div className="flex-1 flex flex-col">
-          <p className="text-[10px] uppercase tracking-[0.2em] text-zinc-400 font-semibold mb-3">Dodatki</p>
-          <h2 className={`${displayClass} text-[20px] font-semibold tracking-tight mb-1`}>Masz więcej lokali? Potrzebujesz więcej?</h2>
-          <p className="text-[11px] text-[#5a5750] mb-5">Rozszerzenia planu o dodatkowe lokale, reklamy, stronę i zdjęcia.</p>
-
-          <div className="grid grid-cols-2 gap-3 mb-8">
-            {[
-              { title: "Dodatkowy Facebook + Instagram", desc: "Drugi lokal z osobną stroną na FB i IG.", rows: [{ l: "Pro Unlimited", old: "199 zł", new: "149 zł/msc" }, { l: "Concierge", old: "399 zł", new: "299 zł/msc" }] },
-              { title: "Reklamy na kolejny lokal", desc: "Więcej adresów - osobne strategie reklam.", rows: [{ l: "Pro Unlimited", old: "99 zł", new: "79 zł/msc" }, { l: "Concierge", old: "149 zł", new: "99 zł/msc" }] },
-              { title: "Strona internetowa", desc: "Nowa strona albo podłączenie śledzenia.", rows: [{ l: "Nowa strona - od zera", old: "149 zł", new: "99 zł/msc" }, { l: "Nowa strona - szybka", old: "99 zł", new: "79 zł/msc" }, { l: "Mam stronę - śledzenie", old: "49 zł", new: "29 zł/msc" }] },
-              { title: "Zdjęcia lokalu i dań", desc: "Wsparcie przy profesjonalnej sesji u Was.", rows: [{ l: "Sesja co 3 miesiące", old: "129 zł", new: "99 zł/msc" }, { l: "Jednorazowa sesja", old: "499 zł", new: "299 zł" }] },
-            ].map((card) => (
-              <div key={card.title} className="flex gap-3 rounded-xl border border-[#e4e2de] bg-white p-4">
-                <span className="text-[14px]" aria-hidden>＋</span>
-                <div className="min-w-0 flex-1">
-                  <h4 className="text-[12px] font-semibold">{card.title}</h4>
-                  <p className="mt-0.5 text-[10px] leading-relaxed text-[#9e9b95]">{card.desc}</p>
-                  <div className="mt-2 flex flex-col gap-0.5">
-                    {card.rows.map((r) => (
-                      <div key={r.l} className="flex items-center justify-between gap-2 text-[10px]">
-                        <span className="text-[#5a5750]">{r.l}</span>
-                        <div className="shrink-0 text-right">
-                          <span className="mr-1 text-red-500 line-through">{r.old}</span>
-                          <span className="text-[11px] font-semibold text-[#0a0a0a]">{r.new}</span>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          <div className="mt-auto rounded-2xl border-2 border-[#0a0a0a] p-6 text-center">
-            <h2 className={`${displayClass} text-[20px] font-semibold tracking-tight mb-2`}>
-              Chcesz zobaczyć, jak to działa?
-            </h2>
-            <p className="text-[12px] text-[#5a5750] leading-relaxed">
-              Wejdź na <span className="font-semibold text-[#0a0a0a]">mysite.ai</span> i sprawdź - albo skontaktuj się z nami bezpośrednio.
+            <p className="mt-1.5 text-[13px] font-semibold text-[#0a0a0a]">
+              Łukasz &middot; <a href="tel:+48570817469" className="underline decoration-[#e4e2de] underline-offset-2">570 817 469</a>
             </p>
-            <p className="mt-3 text-[10px] text-[#9e9b95]">&copy; 2026 mysite.ai &middot; materiał dla Global Tips</p>
           </div>
         </div>
         <PageFooter />

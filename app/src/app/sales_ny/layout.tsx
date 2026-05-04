@@ -7,13 +7,13 @@ const display = Bricolage_Grotesque({
 });
 
 export const metadata: Metadata = {
-  title: "mysite.ai - Przykład dla sales",
-  description: "Przykładowy materiał o mysite.ai dla zespołu sprzedaży - restauracje, social media, reklamy, strona www.",
+  title: "mysite.ai - Sales Example",
+  description: "How mysite.ai helps restaurants grow through social media, ads and websites.",
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <div className={`${display.variable} min-h-screen bg-white text-[#0a0a0a]`}>
+    <div className={`${display.variable} text-[#0a0a0a]`}>
       {children}
     </div>
   );

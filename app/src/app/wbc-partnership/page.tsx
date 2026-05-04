@@ -4,7 +4,6 @@ import {
   Card,
   CardContent,
 } from "@/components/ui/card";
-import MermaidDiagram from "@/components/mermaid-diagram";
 
 function MysiteLogo({ size = "default", color = "#171717" }: { size?: "default" | "small"; color?: string }) {
   const w = size === "small" ? 93 : 117;
@@ -48,8 +47,7 @@ export default function WBCPartnershipPage() {
   return (
     <div className="min-h-screen bg-zinc-100 py-10 flex flex-col items-center gap-10 font-sans print-wrapper">
       <div className="no-print fixed top-6 right-6 z-50">
-        <button className="bg-[#0a0a0a] text-white px-6 py-2.5 rounded-full text-sm font-medium shadow-lg hover:bg-zinc-800 transition-colors cursor-pointer" id="printBtn">Drukuj / Zapisz PDF</button>
-        <script dangerouslySetInnerHTML={{ __html: `document.getElementById('printBtn').addEventListener('click', function() { window.print(); })` }} />
+        <button className="bg-[#0a0a0a] text-white px-6 py-2.5 rounded-full text-sm font-medium shadow-lg hover:bg-zinc-800 transition-colors cursor-pointer" onClick={() => { document.title = "White Bear Coffee x mysite.ai"; window.print(); }}>Drukuj / Zapisz PDF</button>
       </div>
 
       {/* ===== PAGE 1 - Co robimy razem ===== */}
